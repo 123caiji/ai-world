@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-28T23:48:49.246Z",
-  "since": "2026-11-14",
+  "generatedAt": "2026-11-29T02:34:17.375Z",
+  "since": "2026-11-15",
   "newRepos": [
     {
       "full": "alesha-pro/llm.asm",
       "url": "https://github.com/alesha-pro/llm.asm",
       "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
-      "stars": 2938,
+      "stars": 3033,
       "language": "Assembly",
       "createdAt": "2026-11-25T07:28:51Z",
       "pushedAt": "2026-11-28T18:24:45Z",
@@ -23,7 +23,7 @@
       "full": "sybil-solutions/inference-optimisation-skill",
       "url": "https://github.com/sybil-solutions/inference-optimisation-skill",
       "description": "Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization",
-      "stars": 2924,
+      "stars": 2928,
       "language": "Python",
       "createdAt": "2026-11-16T18:40:04Z",
       "pushedAt": "2026-11-28T14:44:33Z",
@@ -40,7 +40,7 @@
       "full": "pierridotite/mobile-agent-testers",
       "url": "https://github.com/pierridotite/mobile-agent-testers",
       "description": "20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bugs",
-      "stars": 2706,
+      "stars": 2715,
       "language": "Python",
       "createdAt": "2026-11-16T19:11:44Z",
       "pushedAt": "2026-11-28T21:03:31Z",
@@ -57,10 +57,10 @@
       "full": "w01fb0ss/PiBot",
       "url": "https://github.com/w01fb0ss/PiBot",
       "description": "Open-source, local-first AI agent team for your desktop: multi-agent group chats, computer use, browser, MCP, routines and approvals. macOS, Windows, Linux + Android. Built on pi.",
-      "stars": 715,
+      "stars": 718,
       "language": "TypeScript",
       "createdAt": "2026-11-21T06:54:24Z",
-      "pushedAt": "2026-11-28T17:04:18Z",
+      "pushedAt": "2026-11-29T02:28:50Z",
       "topics": [
         "agent",
         "ai-agent",
@@ -71,319 +71,250 @@
       ]
     },
     {
-      "full": "YellowLaborerMarket/Gemini-Config-Checker-",
-      "url": "https://github.com/YellowLaborerMarket/Gemini-Config-Checker-",
-      "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-      "stars": 454,
-      "language": "Makefile",
-      "createdAt": "2026-11-15T16:48:18Z",
-      "pushedAt": "2026-11-15T16:49:31Z",
+      "full": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+      "url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+      "description": "Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.",
+      "stars": 247,
+      "language": "Python",
+      "createdAt": "2026-11-24T02:39:01Z",
+      "pushedAt": "2026-11-24T11:13:51Z",
       "topics": [
-        "ai",
-        "ai-search",
-        "aichecker",
-        "chatgpt",
-        "cli",
-        "config-checker"
+        "biosignals",
+        "electrophysiology",
+        "godot",
+        "language-models",
+        "llm",
+        "llm-agents"
       ]
     },
     {
-      "full": "weightcashiercupola/Gemini-Config-Checker-",
-      "url": "https://github.com/weightcashiercupola/Gemini-Config-Checker-",
-      "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-      "stars": 453,
-      "language": "Makefile",
-      "createdAt": "2026-11-15T16:47:11Z",
-      "pushedAt": "2026-11-15T16:48:06Z",
+      "full": "LIUFelix2004/dsh-workbuddy",
+      "url": "https://github.com/LIUFelix2004/dsh-workbuddy",
+      "description": "Import WorkBuddy accounts into DeepSeek Harness as model providers: one route per account, full model list, per-account credit balance, and an automatic workaround for the gateway 11128 channel check.",
+      "stars": 242,
+      "language": "JavaScript",
+      "createdAt": "2026-11-20T11:22:44Z",
+      "pushedAt": "2026-11-21T08:21:43Z",
       "topics": [
-        "ai",
-        "ai-search",
-        "aichecker",
-        "chatgpt",
-        "cli",
-        "config-checker"
+        "codebuddy",
+        "deepseek-harness",
+        "dsh-plugin",
+        "llm",
+        "provider",
+        "workbuddy"
       ]
     },
     {
-      "full": "WinnerSpecialist/Gemini-Config-Checker-",
-      "url": "https://github.com/WinnerSpecialist/Gemini-Config-Checker-",
-      "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-      "stars": 451,
-      "language": "Makefile",
-      "createdAt": "2026-11-15T16:47:17Z",
-      "pushedAt": "2026-11-15T16:48:10Z",
+      "full": "Ndarrr07/pro-llm-api-hub",
+      "url": "https://github.com/Ndarrr07/pro-llm-api-hub",
+      "description": "Pro LLM API Hub: Structured Dataset of Large Language Model Interfaces",
+      "stars": 211,
+      "language": "HTML",
+      "createdAt": "2026-11-26T23:24:29Z",
+      "pushedAt": "2026-11-28T23:17:41Z",
       "topics": [
-        "ai",
-        "ai-search",
-        "aichecker",
-        "chatgpt",
-        "cli",
-        "config-checker"
+        "ai-api",
+        "api-list",
+        "awesome-list",
+        "dataset",
+        "free-api",
+        "free-apis"
       ]
     },
     {
-      "full": "VortexHostFeel/Gemini-Config-Checker-",
-      "url": "https://github.com/VortexHostFeel/Gemini-Config-Checker-",
-      "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-      "stars": 451,
-      "language": "Makefile",
-      "createdAt": "2026-11-15T16:46:07Z",
-      "pushedAt": "2026-11-15T16:47:03Z",
+      "full": "thebodytheory01-commits/final-round-ai-desktop",
+      "url": "https://github.com/thebodytheory01-commits/final-round-ai-desktop",
+      "description": "Final Round AI Desktop: Real-Time Interview Coaching, Speech Transcription, and Response Suggestions",
+      "stars": 211,
+      "language": "HTML",
+      "createdAt": "2026-11-26T21:37:37Z",
+      "pushedAt": "2026-11-28T21:27:44Z",
       "topics": [
         "ai",
-        "ai-search",
-        "aichecker",
-        "chatgpt",
-        "cli",
-        "config-checker"
+        "ai-agent",
+        "ai-agents",
+        "ai-tools",
+        "claude-code",
+        "claude-skills"
       ]
     },
     {
-      "full": "TurtleReside/Gemini-Config-Checker-",
-      "url": "https://github.com/TurtleReside/Gemini-Config-Checker-",
-      "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-      "stars": 451,
-      "language": "Go",
-      "createdAt": "2026-11-15T16:46:04Z",
-      "pushedAt": "2026-11-15T16:47:00Z",
+      "full": "w1ccc/sap-data-mcp",
+      "url": "https://github.com/w1ccc/sap-data-mcp",
+      "description": "Read-only MCP servers that let AI assistants query SAP S/4HANA through RFC/BAPI, private-cloud OData and public-cloud released APIs. Every call audited; credentials stay local.",
+      "stars": 192,
+      "language": "Python",
+      "createdAt": "2026-11-20T15:15:23Z",
+      "pushedAt": "2026-11-27T03:52:33Z",
       "topics": [
-        "ai",
-        "ai-search",
-        "aichecker",
-        "chatgpt",
-        "cli",
-        "config-checker"
+        "ai-agents",
+        "bapi",
+        "erp",
+        "llm",
+        "mcp",
+        "mcp-server"
       ]
     },
     {
-      "full": "WyrmClimberManacle/Gemini-Config-Checker-",
-      "url": "https://github.com/WyrmClimberManacle/Gemini-Config-Checker-",
-      "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-      "stars": 451,
-      "language": "Makefile",
-      "createdAt": "2026-11-15T16:48:18Z",
-      "pushedAt": "2026-11-15T16:49:29Z",
+      "full": "yijiejiang/kaogong-school",
+      "url": "https://github.com/yijiejiang/kaogong-school",
+      "description": "本地优先的考公（公务员考试 / 国考 / 省考）多智能体 AI 学习系统：资料解析、知识挖掘、技能地图、RAG 问答、AI 出卷改卷与学情闭环。Self-hosted AI tutor for Chinese civil service exam prep.",
+      "stars": 185,
+      "language": "Python",
+      "createdAt": "2026-11-16T10:01:26Z",
+      "pushedAt": "2026-11-28T04:02:36Z",
       "topics": [
-        "ai",
-        "ai-search",
-        "aichecker",
-        "chatgpt",
-        "cli",
-        "config-checker"
+        "ai-agents",
+        "ai-tutor",
+        "civil-service-exam",
+        "deepseek",
+        "edtech",
+        "education"
       ]
     },
     {
-      "full": "wisemeadowlarkspike/Gemini-Config-Checker-",
-      "url": "https://github.com/wisemeadowlarkspike/Gemini-Config-Checker-",
-      "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-      "stars": 451,
-      "language": "Go",
-      "createdAt": "2026-11-15T16:48:18Z",
-      "pushedAt": "2026-11-15T16:49:28Z",
+      "full": "ccarter01011/traxagent-claude-plugin",
+      "url": "https://github.com/ccarter01011/traxagent-claude-plugin",
+      "description": "Ask Claude, ChatGPT, Claude Code, Cursor or VS Code who spent your AI budget and what to fix. TraxAgent's read-only MCP server and Claude Code plugin.",
+      "stars": 171,
+      "language": "Python",
+      "createdAt": "2026-11-17T16:45:33Z",
+      "pushedAt": "2026-11-24T19:44:55Z",
       "topics": [
-        "ai",
-        "ai-search",
-        "aichecker",
+        "ai-cost",
+        "ai-governance",
+        "anthropic",
         "chatgpt",
-        "cli",
-        "config-checker"
+        "claude",
+        "claude-code"
       ]
     },
     {
-      "full": "Watchlespeed/Gemini-Config-Checker-",
-      "url": "https://github.com/Watchlespeed/Gemini-Config-Checker-",
-      "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-      "stars": 451,
-      "language": "Makefile",
-      "createdAt": "2026-11-15T16:47:11Z",
-      "pushedAt": "2026-11-15T16:48:08Z",
+      "full": "duzhenxun/pop-agent",
+      "url": "https://github.com/duzhenxun/pop-agent",
+      "description": "PopAgent local web UI for your coding agents: watch the reasoning stream, cut in with a correction mid-turn, manage models and tools. Works with pi, Codex, Claude Code, OpenCode and DSH. Sessions stay the engine's own files — no database, no account.",
+      "stars": 158,
+      "language": "TypeScript",
+      "createdAt": "2026-11-23T18:46:31Z",
+      "pushedAt": "2026-11-27T03:07:18Z",
       "topics": [
-        "ai",
-        "ai-search",
-        "aichecker",
-        "chatgpt",
-        "cli",
-        "config-checker"
+        "agent-ui",
+        "agentweb",
+        "agentwebui",
+        "codex",
+        "coding-agent",
+        "llm"
       ]
     },
     {
-      "full": "Visionbeyondtrack/Gemini-Config-Checker-",
-      "url": "https://github.com/Visionbeyondtrack/Gemini-Config-Checker-",
-      "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-      "stars": 451,
-      "language": "Makefile",
-      "createdAt": "2026-11-15T16:46:05Z",
-      "pushedAt": "2026-11-15T16:47:00Z",
+      "full": "google-deepmind/robotics-antigravity-plugin",
+      "url": "https://github.com/google-deepmind/robotics-antigravity-plugin",
+      "description": "GDM Robotics Skills for agentic robotics workflows across simulation and real robots.",
+      "stars": 424,
+      "language": "Python",
+      "createdAt": "2026-11-16T18:50:28Z",
+      "pushedAt": "2026-11-25T02:50:22Z",
       "topics": [
         "ai",
-        "ai-search",
-        "aichecker",
-        "chatgpt",
-        "cli",
-        "config-checker"
+        "antigravity",
+        "gemini",
+        "mujoco",
+        "robotics"
       ]
     },
     {
-      "full": "WindGatorRise37/Gemini-Config-Checker-",
-      "url": "https://github.com/WindGatorRise37/Gemini-Config-Checker-",
-      "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-      "stars": 451,
-      "language": "Makefile",
-      "createdAt": "2026-11-15T16:47:17Z",
-      "pushedAt": "2026-11-15T16:48:17Z",
+      "full": "piomin/ai-software-factory",
+      "url": "https://github.com/piomin/ai-software-factory",
+      "description": "AI Software Factory running on Kubernetes / OpenShift with Tekton and vLLM",
+      "stars": 227,
+      "language": "Dockerfile",
+      "createdAt": "2026-11-18T22:42:16Z",
+      "pushedAt": "2026-11-24T21:57:53Z",
       "topics": [
         "ai",
-        "ai-search",
-        "aichecker",
-        "chatgpt",
-        "cli",
-        "config-checker"
+        "claude-code",
+        "kubernetes",
+        "opencode",
+        "openshift",
+        "software-factory"
       ]
     },
     {
-      "full": "TypeTyrantScheme/Gemini-Config-Checker-",
-      "url": "https://github.com/TypeTyrantScheme/Gemini-Config-Checker-",
-      "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-      "stars": 451,
-      "language": "Makefile",
-      "createdAt": "2026-11-15T16:46:04Z",
-      "pushedAt": "2026-11-15T16:47:01Z",
+      "full": "SenpaiSpide664/ai-visual-prompt-cookbook",
+      "url": "https://github.com/SenpaiSpide664/ai-visual-prompt-cookbook",
+      "description": "AI Visual Prompt Cookbook: Reusable JSON Style Prompts for Consistent Image Generation",
+      "stars": 208,
+      "language": "HTML",
+      "createdAt": "2026-11-26T19:49:58Z",
+      "pushedAt": "2026-11-29T01:46:02Z",
       "topics": [
         "ai",
-        "ai-search",
-        "aichecker",
-        "chatgpt",
-        "cli",
-        "config-checker"
+        "ai-art",
+        "ai-prompts",
+        "design-resources",
+        "gemini",
+        "generative-ai"
       ]
     },
     {
-      "full": "WingDataVacuum/Gemini-Config-Checker-",
-      "url": "https://github.com/WingDataVacuum/Gemini-Config-Checker-",
-      "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-      "stars": 451,
-      "language": "Makefile",
-      "createdAt": "2026-11-15T16:47:17Z",
-      "pushedAt": "2026-11-15T16:48:21Z",
+      "full": "7wdn/7paws",
+      "url": "https://github.com/7wdn/7paws",
+      "description": "Windows 与 macOS 的 3D 桌面小猫桌宠：响应全局键鼠、敲键追光标、摸猫呼噜；支持照片取色或 AI（内置 MCP）定制专属猫咪，闲置后睡觉。",
+      "stars": 166,
+      "language": "Rust",
+      "createdAt": "2026-11-22T15:40:42Z",
+      "pushedAt": "2026-11-27T05:18:36Z",
       "topics": [
         "ai",
-        "ai-search",
-        "aichecker",
-        "chatgpt",
-        "cli",
-        "config-checker"
+        "cat",
+        "customization",
+        "desktop-pet",
+        "macos",
+        "mcp"
       ]
     },
     {
-      "full": "Violetnyudress/Gemini-Config-Checker-",
-      "url": "https://github.com/Violetnyudress/Gemini-Config-Checker-",
-      "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-      "stars": 451,
-      "language": "Go",
-      "createdAt": "2026-11-15T16:46:04Z",
-      "pushedAt": "2026-11-15T16:47:00Z",
+      "full": "phil-haderer/pxc",
+      "url": "https://github.com/phil-haderer/pxc",
+      "description": "Generative AI for PhotoCraft: text to image, expand, fill, remove, edit and upscale with local AI models through ComfyUI. Results arrive as new layers. Windows and Linux (tested on Linux Mint).",
+      "stars": 153,
+      "language": "Python",
+      "createdAt": "2026-11-17T11:03:38Z",
+      "pushedAt": "2026-11-28T18:10:04Z",
       "topics": [
         "ai",
-        "ai-search",
-        "aichecker",
-        "chatgpt",
-        "cli",
-        "config-checker"
+        "ai-art",
+        "comfyui",
+        "flux",
+        "generative-ai",
+        "image-editing"
       ]
     },
     {
-      "full": "weldbladesmithwharf/Gemini-Config-Checker-",
-      "url": "https://github.com/weldbladesmithwharf/Gemini-Config-Checker-",
-      "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-      "stars": 451,
-      "language": "Makefile",
-      "createdAt": "2026-11-15T16:47:11Z",
-      "pushedAt": "2026-11-15T16:48:07Z",
+      "full": "LofiSu/OfferHunter",
+      "url": "https://github.com/LofiSu/OfferHunter",
+      "description": "Open-source STAR resume skill for AI jobs. Use with Claude, ChatGPT, Codex, Grok, and other agents. Bilingual examples, real JD references, and HTML/LaTeX templates. 中文 AI 求职简历。",
+      "stars": 116,
+      "language": "TeX",
+      "createdAt": "2026-11-18T18:17:57Z",
+      "pushedAt": "2026-11-27T15:00:15Z",
       "topics": [
+        "agent-skills",
         "ai",
-        "ai-search",
-        "aichecker",
-        "chatgpt",
-        "cli",
-        "config-checker"
-      ]
-    },
-    {
-      "full": "VisionWormStudio/Gemini-Config-Checker-",
-      "url": "https://github.com/VisionWormStudio/Gemini-Config-Checker-",
-      "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-      "stars": 451,
-      "language": "Go",
-      "createdAt": "2026-11-15T16:46:04Z",
-      "pushedAt": "2026-11-15T16:47:02Z",
-      "topics": [
-        "ai",
-        "ai-search",
-        "aichecker",
-        "chatgpt",
-        "cli",
-        "config-checker"
-      ]
-    },
-    {
-      "full": "WestLocksmithSpout/Gemini-Config-Checker-",
-      "url": "https://github.com/WestLocksmithSpout/Gemini-Config-Checker-",
-      "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-      "stars": 451,
-      "language": "Go",
-      "createdAt": "2026-11-15T16:47:12Z",
-      "pushedAt": "2026-11-15T16:48:13Z",
-      "topics": [
-        "ai",
-        "ai-search",
-        "aichecker",
-        "chatgpt",
-        "cli",
-        "config-checker"
-      ]
-    },
-    {
-      "full": "WireProvostPucker/Gemini-Config-Checker-",
-      "url": "https://github.com/WireProvostPucker/Gemini-Config-Checker-",
-      "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-      "stars": 451,
-      "language": "Makefile",
-      "createdAt": "2026-11-15T16:48:15Z",
-      "pushedAt": "2026-11-15T16:49:25Z",
-      "topics": [
-        "ai",
-        "ai-search",
-        "aichecker",
-        "chatgpt",
-        "cli",
-        "config-checker"
-      ]
-    },
-    {
-      "full": "TrooperFilter/Gemini-Config-Checker-",
-      "url": "https://github.com/TrooperFilter/Gemini-Config-Checker-",
-      "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
-      "stars": 451,
-      "language": "Makefile",
-      "createdAt": "2026-11-15T16:46:04Z",
-      "pushedAt": "2026-11-15T16:47:04Z",
-      "topics": [
-        "ai",
-        "ai-search",
-        "aichecker",
-        "chatgpt",
-        "cli",
-        "config-checker"
+        "ai-jobs",
+        "ai-resume",
+        "bilingual",
+        "career-development"
       ]
     },
     {
       "full": "EL4CTEO/fast-anything",
       "url": "https://github.com/EL4CTEO/fast-anything",
       "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
-      "stars": 4696,
+      "stars": 4711,
       "language": "Rust",
       "createdAt": "2026-11-21T14:40:27Z",
-      "pushedAt": "2026-11-27T19:01:24Z",
+      "pushedAt": "2026-11-29T00:55:30Z",
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -397,7 +328,7 @@
       "full": "nexu-io/opengame",
       "url": "https://github.com/nexu-io/opengame",
       "description": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
-      "stars": 2957,
+      "stars": 3005,
       "language": "TypeScript",
       "createdAt": "2026-11-25T10:35:45Z",
       "pushedAt": "2026-11-28T19:58:42Z",
@@ -414,7 +345,7 @@
       "full": "boringmarketer/boring-marketing-skills",
       "url": "https://github.com/boringmarketer/boring-marketing-skills",
       "description": "32 free marketing skills for your AI agent: research, positioning, copy, pages, SEO, AI search, ads, email and content, plus a deep local-business pack. MIT.",
-      "stars": 899,
+      "stars": 901,
       "language": "Python",
       "createdAt": "2026-11-16T15:09:46Z",
       "pushedAt": "2026-11-17T22:53:58Z",
@@ -431,7 +362,7 @@
       "full": "erkamyaman/safe-anything",
       "url": "https://github.com/erkamyaman/safe-anything",
       "description": "Find the holes before someone else does. A fast, 100% Rust vulnerability scanner: XSS, SQL injection, leaked secrets, dependency CVEs and AI agent setups.",
-      "stars": 854,
+      "stars": 855,
       "language": "Rust",
       "createdAt": "2026-11-22T16:44:10Z",
       "pushedAt": "2026-11-28T21:21:44Z",
@@ -448,10 +379,10 @@
       "full": "JimLiu/open-artifact",
       "url": "https://github.com/JimLiu/open-artifact",
       "description": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
-      "stars": 737,
+      "stars": 743,
       "language": "TypeScript",
       "createdAt": "2026-11-17T02:25:25Z",
-      "pushedAt": "2026-11-28T18:45:58Z",
+      "pushedAt": "2026-11-29T00:03:29Z",
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -482,7 +413,7 @@
       "full": "clipy-recorder/clipy",
       "url": "https://github.com/clipy-recorder/clipy",
       "description": "The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.",
-      "stars": 576,
+      "stars": 590,
       "language": "Rust",
       "createdAt": "2026-11-22T16:08:49Z",
       "pushedAt": "2026-11-28T20:49:42Z",
@@ -499,7 +430,7 @@
       "full": "jackson-cmd/claude-multi-desktop",
       "url": "https://github.com/jackson-cmd/claude-multi-desktop",
       "description": "Run multiple Claude Desktop accounts at the same time on Mac: separate sign-ins, custom icons, one shared Claude Code setup, and sessions that message each other across accounts. brew install jackson-cmd/tap/claude-multi-desktop",
-      "stars": 559,
+      "stars": 562,
       "language": "Shell",
       "createdAt": "2026-11-16T04:23:02Z",
       "pushedAt": "2026-11-27T13:38:36Z",
@@ -532,10 +463,10 @@
       "full": "SamuelZ12/research-sources",
       "url": "https://github.com/SamuelZ12/research-sources",
       "description": "Lets AI agents read what web search misses on X, Reddit and more",
-      "stars": 329,
+      "stars": 346,
       "language": "Python",
       "createdAt": "2026-11-20T19:03:35Z",
-      "pushedAt": "2026-11-28T23:45:01Z",
+      "pushedAt": "2026-11-29T02:18:59Z",
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -549,10 +480,10 @@
       "full": "INK-Q/agy-fast",
       "url": "https://github.com/INK-Q/agy-fast",
       "description": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
-      "stars": 2412,
+      "stars": 2446,
       "language": "TypeScript",
       "createdAt": "2026-11-19T04:58:46Z",
-      "pushedAt": "2026-11-28T03:50:53Z",
+      "pushedAt": "2026-11-29T00:04:35Z",
       "topics": [
         "ai-agent",
         "ai-coding",
@@ -566,7 +497,7 @@
       "full": "qianyiai/KuroCat",
       "url": "https://github.com/qianyiai/KuroCat",
       "description": "KuroCat — Free open-source 3D/2D desktop typing cat & AI companion (Bongo Cat alternative · MCP · Win/Mac/Linux/Android) 开源3D桌面打字小黑猫",
-      "stars": 1935,
+      "stars": 1948,
       "language": "TypeScript",
       "createdAt": "2026-11-21T15:49:31Z",
       "pushedAt": "2026-11-28T17:23:43Z",
@@ -583,7 +514,7 @@
       "full": "sol1560/Captae",
       "url": "https://github.com/sol1560/Captae",
       "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
-      "stars": 622,
+      "stars": 704,
       "language": "Rust",
       "createdAt": "2026-11-26T17:28:47Z",
       "pushedAt": "2026-11-28T16:54:29Z",
@@ -600,10 +531,10 @@
       "full": "sresarehumantoo/ARTEX-CC",
       "url": "https://github.com/sresarehumantoo/ARTEX-CC",
       "description": "Autonomous penetration testing platform for Claude Code. 65 MCP tools, dual-graph architecture, multi-instance coordination, web UI, recording proxy, and evidence capture.",
-      "stars": 343,
+      "stars": 344,
       "language": "Go",
       "createdAt": "2026-11-21T15:59:34Z",
-      "pushedAt": "2026-11-28T23:46:49Z",
+      "pushedAt": "2026-11-29T01:49:29Z",
       "topics": [
         "ai-security",
         "autonomous-pentesting",
@@ -645,23 +576,6 @@
         "llama-cpp-python",
         "local-llm",
         "on-device-ai"
-      ]
-    },
-    {
-      "full": "yijiejiang/kaogong-school",
-      "url": "https://github.com/yijiejiang/kaogong-school",
-      "description": "本地优先的考公（公务员考试 / 国考 / 省考）多智能体 AI 学习系统：资料解析、知识挖掘、技能地图、RAG 问答、AI 出卷改卷与学情闭环。Self-hosted AI tutor for Chinese civil service exam prep.",
-      "stars": 182,
-      "language": "Python",
-      "createdAt": "2026-11-16T10:01:26Z",
-      "pushedAt": "2026-11-28T04:02:36Z",
-      "topics": [
-        "ai-agents",
-        "ai-tutor",
-        "civil-service-exam",
-        "deepseek",
-        "edtech",
-        "education"
       ]
     },
     {
@@ -722,7 +636,7 @@
       "stars": 60,
       "language": "Go",
       "createdAt": "2026-11-20T23:39:20Z",
-      "pushedAt": "2026-11-28T18:28:15Z",
+      "pushedAt": "2026-11-29T01:01:33Z",
       "topics": [
         "coding-agents",
         "mcp",
@@ -738,7 +652,7 @@
       "stars": 46,
       "language": "TypeScript",
       "createdAt": "2026-11-18T14:18:51Z",
-      "pushedAt": "2026-11-28T19:14:49Z",
+      "pushedAt": "2026-11-29T00:54:05Z",
       "topics": [
         "chat",
         "chatbot",
@@ -766,37 +680,18 @@
       ]
     },
     {
-      "full": "anandapurva55/agentic-claims-adjudication-aws",
-      "url": "https://github.com/anandapurva55/agentic-claims-adjudication-aws",
-      "description": "Full-stack multi-agent AI for motor claims adjudication on AWS: Bedrock, Strands agents, QLoRA, RAG, MCP, AgentCore memory, guardrails, human in the loop. React, FastAPI, CDK.",
-      "stars": 23,
+      "full": "K4-23/RiskCite",
+      "url": "https://github.com/K4-23/RiskCite",
+      "description": "RAG-based risk assessment for companies, findings cited from your own documents",
+      "stars": 20,
       "language": "Python",
-      "createdAt": "2026-11-15T09:32:06Z",
-      "pushedAt": "2026-11-23T23:50:30Z",
+      "createdAt": "2026-11-19T13:58:38Z",
+      "pushedAt": "2026-11-20T10:07:55Z",
       "topics": [
-        "agentic-ai",
-        "amazon-bedrock",
-        "aws",
-        "aws-bedrock",
-        "aws-cdk",
-        "aws-s3"
-      ]
-    },
-    {
-      "full": "YanNyeinHtet/EggLab",
-      "url": "https://github.com/YanNyeinHtet/EggLab",
-      "description": "Local AI image generation and editing for Windows - a design agent for PhotoCraft powered by Qwen-Image-2.1 (no ComfyUI, no Python, no cloud).",
-      "stars": 84,
-      "language": "JavaScript",
-      "createdAt": "2026-11-15T10:27:54Z",
-      "pushedAt": "2026-11-27T13:05:25Z",
-      "topics": [
-        "agent",
-        "ai",
-        "electron",
-        "image-generation",
-        "local-first",
-        "mit"
+        "chromadb",
+        "langgraph",
+        "rag",
+        "risk-assessment"
       ]
     },
     {
@@ -851,9 +746,9 @@
     {
       "full": "deepseek-ai/deepseek-harness",
       "url": "https://github.com/deepseek-ai/deepseek-harness",
-      "stars": 288422,
-      "delta": 368,
-      "deltaSince": "2026-11-28T01:41:48.245Z",
+      "stars": 288460,
+      "delta": 345,
+      "deltaSince": "2026-11-28T04:27:17.299Z",
       "pushedAt": "2026-11-28T12:36:09Z",
       "description": "DeepSeek Harness: Everything is a Plugin.",
       "language": "TypeScript",
@@ -865,181 +760,181 @@
     {
       "topic": "llm",
       "full": "affaan-m/ECC",
-      "stars": 312481,
+      "stars": 312533,
       "url": "https://github.com/affaan-m/ECC"
     },
     {
       "topic": "llm",
       "full": "NousResearch/hermes-agent",
-      "stars": 266768,
+      "stars": 266797,
       "url": "https://github.com/NousResearch/hermes-agent"
     },
     {
       "topic": "llm",
       "full": "firecrawl/firecrawl",
-      "stars": 212297,
+      "stars": 212364,
       "url": "https://github.com/firecrawl/firecrawl"
     },
     {
       "topic": "llm",
       "full": "DietrichGebert/ponytail",
-      "stars": 200805,
+      "stars": 200866,
       "url": "https://github.com/DietrichGebert/ponytail"
     },
     {
       "topic": "llm",
       "full": "ollama/ollama",
-      "stars": 188415,
+      "stars": 188426,
       "url": "https://github.com/ollama/ollama"
     },
     {
       "topic": "llm",
       "full": "Significant-Gravitas/AutoGPT",
-      "stars": 188211,
+      "stars": 188217,
       "url": "https://github.com/Significant-Gravitas/AutoGPT"
     },
     {
       "topic": "ai-agents",
       "full": "affaan-m/ECC",
-      "stars": 312481,
+      "stars": 312533,
       "url": "https://github.com/affaan-m/ECC"
     },
     {
       "topic": "ai-agents",
       "full": "deepseek-ai/deepseek-harness",
-      "stars": 288422,
+      "stars": 288460,
       "url": "https://github.com/deepseek-ai/deepseek-harness"
     },
     {
       "topic": "ai-agents",
       "full": "NousResearch/hermes-agent",
-      "stars": 266768,
+      "stars": 266797,
       "url": "https://github.com/NousResearch/hermes-agent"
     },
     {
       "topic": "ai-agents",
       "full": "firecrawl/firecrawl",
-      "stars": 212297,
+      "stars": 212364,
       "url": "https://github.com/firecrawl/firecrawl"
     },
     {
       "topic": "ai-agents",
       "full": "DietrichGebert/ponytail",
-      "stars": 200805,
+      "stars": 200866,
       "url": "https://github.com/DietrichGebert/ponytail"
     },
     {
       "topic": "ai-agents",
       "full": "Graphify-Labs/graphify",
-      "stars": 154613,
+      "stars": 154646,
       "url": "https://github.com/Graphify-Labs/graphify"
     },
     {
       "topic": "rag",
       "full": "open-webui/open-webui",
-      "stars": 159744,
+      "stars": 159754,
       "url": "https://github.com/open-webui/open-webui"
     },
     {
       "topic": "rag",
       "full": "Graphify-Labs/graphify",
-      "stars": 154613,
+      "stars": 154646,
       "url": "https://github.com/Graphify-Labs/graphify"
     },
     {
       "topic": "rag",
       "full": "langchain-ai/langchain",
-      "stars": 150109,
+      "stars": 150118,
       "url": "https://github.com/langchain-ai/langchain"
     },
     {
       "topic": "rag",
       "full": "Shubhamsaboo/awesome-llm-apps",
-      "stars": 146057,
+      "stars": 146067,
       "url": "https://github.com/Shubhamsaboo/awesome-llm-apps"
     },
     {
       "topic": "rag",
       "full": "thedotmack/claude-mem",
-      "stars": 120429,
+      "stars": 120449,
       "url": "https://github.com/thedotmack/claude-mem"
     },
     {
       "topic": "rag",
       "full": "infiniflow/ragflow",
-      "stars": 94871,
+      "stars": 94876,
       "url": "https://github.com/infiniflow/ragflow"
     },
     {
       "topic": "mcp",
       "full": "morluto/rea",
-      "stars": 482226,
+      "stars": 482321,
       "url": "https://github.com/morluto/rea"
     },
     {
       "topic": "mcp",
       "full": "affaan-m/ECC",
-      "stars": 312481,
+      "stars": 312533,
       "url": "https://github.com/affaan-m/ECC"
     },
     {
       "topic": "mcp",
       "full": "n8n-io/n8n",
-      "stars": 212390,
+      "stars": 212403,
       "url": "https://github.com/n8n-io/n8n"
     },
     {
       "topic": "mcp",
       "full": "langgenius/dify",
-      "stars": 162065,
+      "stars": 162068,
       "url": "https://github.com/langgenius/dify"
     },
     {
       "topic": "mcp",
       "full": "open-webui/open-webui",
-      "stars": 159744,
+      "stars": 159754,
       "url": "https://github.com/open-webui/open-webui"
     },
     {
       "topic": "mcp",
       "full": "Snailclimb/JavaGuide",
-      "stars": 159697,
+      "stars": 159701,
       "url": "https://github.com/Snailclimb/JavaGuide"
     },
     {
       "topic": "agentic-workflow",
       "full": "langgenius/dify",
-      "stars": 162065,
+      "stars": 162068,
       "url": "https://github.com/langgenius/dify"
     },
     {
       "topic": "agentic-workflow",
       "full": "bytedance/deer-flow",
-      "stars": 85905,
+      "stars": 85912,
       "url": "https://github.com/bytedance/deer-flow"
     },
     {
       "topic": "agentic-workflow",
       "full": "ruvnet/ruflo",
-      "stars": 82603,
+      "stars": 82610,
       "url": "https://github.com/ruvnet/ruflo"
     },
     {
       "topic": "agentic-workflow",
       "full": "daytonaio/daytona",
-      "stars": 71244,
+      "stars": 71245,
       "url": "https://github.com/daytonaio/daytona"
     },
     {
       "topic": "agentic-workflow",
       "full": "shanraisshan/claude-code-best-practice",
-      "stars": 69482,
+      "stars": 69485,
       "url": "https://github.com/shanraisshan/claude-code-best-practice"
     },
     {
       "topic": "agentic-workflow",
       "full": "Mintplex-Labs/anything-llm",
-      "stars": 68731,
+      "stars": 68736,
       "url": "https://github.com/Mintplex-Labs/anything-llm"
     }
   ],
@@ -1049,8 +944,8 @@
       "url": "https://github.com/123caiji/ai-world",
       "stars": 2,
       "delta": 0,
-      "deltaSince": "2026-11-28T01:41:48.245Z",
-      "pushedAt": "2026-11-28T21:06:44Z",
+      "deltaSince": "2026-11-28T04:27:17.299Z",
+      "pushedAt": "2026-11-28T23:52:14Z",
       "description": "AI 大世界 · 实时 AI 情报站：新闻/论文/新模型/GitHub 涨星/DSH 插件，61 个数据源每 165 分钟自动扫描（自愈链，无需人管），每条都带可核验来源",
       "language": "JavaScript",
       "mine": true
@@ -1060,7 +955,7 @@
       "url": "https://github.com/123caiji/dsh-memory-toolkit",
       "stars": 5,
       "delta": 0,
-      "deltaSince": "2026-11-28T01:41:48.245Z",
+      "deltaSince": "2026-11-28T04:27:17.299Z",
       "pushedAt": "2026-10-31T11:37:40Z",
       "description": "Memory and token-optimization plugin toolkit for DeepSeek Harness: cross-session knowledge graph memory + five-layer token-saving orchestration.",
       "language": "TypeScript",
@@ -1071,7 +966,7 @@
       "url": "https://github.com/123caiji/dsh-live",
       "stars": 0,
       "delta": 0,
-      "deltaSince": "2026-11-28T01:41:48.245Z",
+      "deltaSince": "2026-11-28T04:27:17.299Z",
       "pushedAt": "2026-10-29T12:10:05Z",
       "description": "Live cockpit for DeepSeek Harness: what this session is doing right now, what needs you, what it costs (host projection + right-sidebar panel).",
       "language": "JavaScript",
@@ -1082,8 +977,8 @@
       "url": "https://github.com/123caiji/awesome-agent-security",
       "stars": 1,
       "delta": 0,
-      "deltaSince": "2026-11-28T01:41:48.245Z",
-      "pushedAt": "2026-11-28T11:41:30Z",
+      "deltaSince": "2026-11-28T04:27:17.299Z",
+      "pushedAt": "2026-11-29T00:36:42Z",
       "description": "AI Agent security tooling + DeepSeek Harness plugin ecosystem, curated and auto-refreshed daily by GitHub Actions.",
       "language": "JavaScript",
       "mine": true
@@ -1093,7 +988,7 @@
       "url": "https://github.com/123caiji/AI-LLM-Agent-Learning",
       "stars": 9,
       "delta": 0,
-      "deltaSince": "2026-11-28T01:41:48.245Z",
+      "deltaSince": "2026-11-28T04:27:17.299Z",
       "pushedAt": "2026-10-29T12:11:31Z",
       "description": "中文 AI/LLM Agent 系统学习知识库:15 章从交互入口、MCP 协议、Agent 主体到构建自己的 Agent 全流程,附真实可运行的 LangGraph 实战项目。个人学习总结,欢迎斧正。",
       "language": "Python",
