@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-29T16:22:25.831Z",
-  "total": 7247,
+  "generatedAt": "2026-11-29T19:07:55.698Z",
+  "total": 7246,
   "newCount": 0,
   "firstRun": false,
   "categories": [
@@ -10,7 +10,7 @@
     },
     {
       "name": "tools",
-      "count": 1170
+      "count": 1169
     },
     {
       "name": "session",
@@ -128,7 +128,7 @@
       "url": "https://awesome-dsh-plugin.com/p/ChongCyrus/agent-team-playbook/",
       "repo": "https://github.com/ChongCyrus/agent-team-playbook",
       "category": "workflow",
-      "description": "把多智能体协作工作流（档位分流、六阶段流水线、审计门禁、经验库）以 AGENTS.md 加引用文档的形式装进工作区；配 /atp 命令与网页面板，逐项处理同名文件——覆盖、备份，或整份改名并同步改写文档内引用，全程原子安装、失败自动回滚。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。",
+      "description": "把多智能体协作工作流（档位分流、六阶段流水线、审计门禁、经验库）以 AGENTS.md 加引用文档的形式装进工作区；配 /atp 命令与网页面板，逐项处理同名文件——覆盖、备份，或整份改名并同步改写文档内引用，全程原子安装、失败自动回滚。另带 dsh-go 手机原生面板：输入框上方的「协作规程」胶囊可直接安装，并逐项处…",
       "version": "1.37.2",
       "publishedAt": "2026-11-29T02:08:13.000Z"
     },
@@ -258,7 +258,7 @@
       "url": "https://awesome-dsh-plugin.com/p/ViewWay/dsh-prompt-optimizer--packages-bundle/",
       "repo": "https://github.com/ViewWay/dsh-prompt-optimizer",
       "category": "ui",
-      "description": "DSH 输入框提示词优化器。一键对草稿执行「改写 → 自审」多轮优化，逐轮差异预览，被拒绝的结果作为上一次尝试进入下一轮；五个固定重跑方向（更精简／更详尽／更技术／结构化／强化验收）；包内自带 164 个角色的角色库，可按草稿推荐或显式指定；命中的已安装技能以精确名称约束并入元提示词；结果可存入提示词库（浏览、插入、再…",
+      "description": "DSH 输入框提示词优化器。一键对草稿执行「改写 → 自审」多轮优化，逐轮差异预览，被拒绝的结果作为上一次尝试进入下一轮；五个固定重跑方向（更精简／更详尽／更技术／结构化／强化验收）；包内自带 168 个角色的角色库，可按草稿推荐或显式指定；命中的已安装技能以精确名称约束并入元提示词；结果可存入提示词库（浏览、插入、再…",
       "version": "1.0.5",
       "publishedAt": "2026-11-29T00:26:46.000Z"
     },
