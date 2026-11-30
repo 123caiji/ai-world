@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T17:13:43.187Z",
+  "generatedAt": "2026-11-30T19:59:24.841Z",
   "total": 7331,
   "newCount": 0,
   "firstRun": false,
@@ -30,7 +30,7 @@
     },
     {
       "name": "usage",
-      "count": 362
+      "count": 363
     },
     {
       "name": "memory",
@@ -58,7 +58,7 @@
     },
     {
       "name": "security",
-      "count": 193
+      "count": 192
     }
   ],
   "recent": [
@@ -118,7 +118,7 @@
       "url": "https://awesome-dsh-plugin.com/p/yzzshanyin-rgb/dsh-niuma-timer/",
       "repo": "https://github.com/yzzshanyin-rgb/dsh-niuma-timer",
       "category": "ui",
-      "description": "挂在 DSH 输入框下方的「牛马费用计时器」手帐小卡——填好到手月薪与上下班时间，实时显示今天已挣多少、本月累计多少，附带日薪/时薪/秒薪、下班进度条、下班后的无偿加班时长、工作日打卡点阵与状态章。内置极简/完整/趣味三种单行显示方案，从只看到手金额到带倒计时红章都能选；可以自选显示哪些数字、隐藏全部金额只看进度、把胶…",
+      "description": "挂在 DSH 输入框下方的「牛马费用计时器」手帐小卡——填好到手月薪与上下班时间，按当前薪资和已经过的计划工时估算今天与本月的大概收入（是估算，不是工资条）。内置极简/完整/趣味三种单行方案与按字段开关、隐藏全部金额只看进度、可按月浏览并多选批量调整工作日与休息日的工作日历、只读的今日时间轴、带面板状态与测试按钮的下班…",
       "version": "1.8.0",
       "publishedAt": "2026-11-30T02:21:33.000Z"
     },
@@ -258,7 +258,7 @@
       "url": "https://awesome-dsh-plugin.com/p/julypjyt-creator/dsh-word-translate/",
       "repo": "https://github.com/julypjyt-creator/dsh-word-translate",
       "category": "ui",
-      "description": "在 DSH 对话里选中或指向任意英文单词，右键直接弹出「翻译成中文」卡片，中文释义就地显示，不用复制出去查。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。",
+      "description": "在 DSH 对话里选中或指向任意单词，右击弹出卡片：可翻译成中文、翻译成英文，英文单词还能听发音；不需要 API Key，也不消耗模型 token。它的 HTTP 路由只接受 DSH 桌面外壳与同源页面，其他来源在 CORS 预检阶段就会被拒绝。",
       "version": "0.2.0",
       "publishedAt": "2026-11-30T02:09:02.000Z"
     },
@@ -368,7 +368,7 @@
       "url": "https://awesome-dsh-plugin.com/p/jsnancy/dsh-shiliu-wechat-assistant/",
       "repo": "https://github.com/jsnancy/dsh-shiliu-wechat-assistant",
       "category": "docs",
-      "description": "学习一篇已发布公众号文章的字体、段落、标题、引用与图片装饰，把新内容排成同样的样子，预览后存进公众号草稿箱。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。",
+      "description": "学习一篇已发布公众号文章的字体、段落、标题、引用与图片装饰，把新内容排成同样的样子，预览后存进公众号草稿箱。",
       "version": "1.0.2",
       "publishedAt": "2026-11-30T01:42:57.000Z"
     },
@@ -388,7 +388,7 @@
       "url": "https://awesome-dsh-plugin.com/p/jsnancy/dsh-shiliu-cad-preview/",
       "repo": "https://github.com/jsnancy/dsh-shiliu-cad-preview",
       "category": "tools",
-      "description": "在 DSH 里直接查看和编辑 CAD 图纸：打开 DWG/DXF、滚轮缩放、拖动平移、单击拾取线段、删除与撤销、导出 PNG，解析与渲染由 shiliu-cad-core 提供。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。",
+      "description": "在 DSH 里直接查看和编辑 CAD 图纸：打开 DWG/DXF、滚轮缩放、拖动平移、单击拾取线段、删除与撤销、导出 PNG，解析与渲染由 shiliu-cad-core 提供。",
       "version": "0.1.10",
       "publishedAt": "2026-11-30T01:40:15.000Z"
     },
@@ -408,7 +408,7 @@
       "url": "https://awesome-dsh-plugin.com/p/mayufeng2595/dsh-commit-plugin/",
       "repo": "https://github.com/mayufeng2595/dsh-commit-plugin",
       "category": "git",
-      "description": "IDEA 风格 Git 提交面板：逐文件 diff、勾选提交、pull、push、fetch、merge、rebase、分支切换，以及带凭据校验的远程管理。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。",
+      "description": "IDEA 风格 Git 提交面板：逐文件 diff、勾选提交、pull、push、fetch、merge、rebase、分支切换，以及带凭据校验的远程管理。",
       "version": "0.1.1",
       "publishedAt": "2026-11-30T01:31:07.000Z"
     },
@@ -458,7 +458,7 @@
       "url": "https://awesome-dsh-plugin.com/p/ChongCyrus/agent-team-playbook/",
       "repo": "https://github.com/ChongCyrus/agent-team-playbook",
       "category": "workflow",
-      "description": "把多智能体协作工作流（档位分流、六阶段流水线、审计门禁、经验库）以 AGENTS.md 加引用文档的形式装进工作区；配 /atp 命令与网页面板，逐项处理同名文件——覆盖、备份，或整份改名并同步改写文档内引用，全程原子安装、失败自动回滚。另带 dsh-go 手机原生面板：输入框上方的「协作规程」胶囊可直接安装，并逐项处…",
+      "description": "反馈驱动的多智能体协作规程：总纲把每一轮工作都变成一次自我进化——持续获取反馈（负面、正向、优化方向等），据此消除或减弱障碍、调整做法，并把有效的固化下来；对象同时是「项目本身」与「工作流本身」。它把这条环落成档位分流、六阶段流水线、审计门禁与经验库，以 AGENTS.md 加引用文档装进工作区；配 /atp 命令与…",
       "version": "1.38.8",
       "publishedAt": "2026-11-30T01:19:54.000Z"
     }
