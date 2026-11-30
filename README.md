@@ -40,16 +40,16 @@
 | 订阅（RSS 2.0，热度前 40 条） | [`feed.xml`](https://123caiji.github.io/ai-world/feed.xml) |
 
 <!-- RADAR:START -->
-**最近一次采集**：2026/11/30 08:39:13 · 库内 900 条 · 本轮新增 588 条 · 数据源 59/59 正常（另有 2 个待配置凭据）
+**最近一次采集**：2026/11/30 11:25:20 · 库内 900 条 · 本轮新增 611 条 · 数据源 56/59 正常（另有 2 个待配置凭据）
 
 | 热度 | 条目 | 来源 |
 | ---: | --- | --- |
 | 200 | [google-labs-code/stitch-skills · 今日 +332 ⭐](https://github.com/google-labs-code/stitch-skills) | GitHub 每日趋势 |
+| 197 | [washer46/deepseek-r1-local-fp8-x64 · 216 stars](https://github.com/washer46/deepseek-r1-local-fp8-x64) | GitHub 新仓库 |
 | 196 | [zhouxiaoka/autoclip · 今日 +557 ⭐](https://github.com/zhouxiaoka/autoclip) | GitHub 每日趋势 |
-| 191 | [deepseek-ai/deepseek-harness 涨 315 星](https://github.com/deepseek-ai/deepseek-harness) | GitHub 涨星榜 |
+| 192 | [deepseek-ai/deepseek-harness 涨 353 星](https://github.com/deepseek-ai/deepseek-harness) | GitHub 涨星榜 |
+| 181 | [flagstoneharvest/onetrainer-portable-x64 · 257 stars](https://github.com/flagstoneharvest/onetrainer-portable-x64) | GitHub 新仓库 |
 | 180 | [openvinotoolkit/openvino · 今日 +101 ⭐](https://github.com/openvinotoolkit/openvino) | GitHub 每日趋势 |
-| 178 | [HKUDS/CLI-Anything · 今日 +622 ⭐](https://github.com/HKUDS/CLI-Anything) | GitHub 每日趋势 |
-| 178 | [mvanhorn/last30days-skill · 今日 +552 ⭐](https://github.com/mvanhorn/last30days-skill) | GitHub 每日趋势 |
 <!-- RADAR:END -->
 
 ## 一条情报长什么样
