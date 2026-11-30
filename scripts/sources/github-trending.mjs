@@ -1,5 +1,5 @@
 import { fetchText } from '../lib/http.mjs';
-import { makeItem } from '../lib/util.mjs';
+import { makeItem, stripHtml } from '../lib/util.mjs';
 
 const URL = 'https://github.com/trending?since=daily';
 const AI_RELEVANT = /\b(ai|llm|agent|agents|mcp|rag|gpt|nlp|transformer|diffusion|inference|embedding|deepseek|qwen|llama|claude|gemini|model|vision|speech|openai)\b/i;
@@ -12,7 +12,7 @@ function parseTrending(html) {
     if (!repoMatch) continue;
     const full = repoMatch[1].trim();
     const descMatch = block.match(/<p class="col-9[^"]*"[^>]*>([\s\S]*?)<\/p>/);
-    const desc = descMatch ? descMatch[1].replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim() : '';
+    const desc = descMatch ? stripHtml(descMatch[1]) : '';
     const langMatch = block.match(/itemprop="programmingLanguage">([^<]+)</);
     const starsMatch = block.match(/href="\/[^"]+\/stargazers"[^>]*>([\s\S]*?)<\/a>/);
     const todayMatch = block.match(/([\d,]+)\s+stars\s+today/);

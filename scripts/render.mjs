@@ -45,7 +45,12 @@ function zhTime(isoString) {
 }
 
 function cell(text) {
-  return String(text || '').replace(/\|/g, '\\|').replace(/\s+/g, ' ').trim();
+  // 先转义反斜杠，再转义竖线：否则输入里的 \\| 会被表格拆成两列
+  return String(text || '')
+    .replace(/\\/g, '\\\\')
+    .replace(/\|/g, '\\|')
+    .replace(/\s+/g, ' ')
+    .trim();
 }
 
 const topByHeat = [...items].sort((a, b) => (b.heat || 0) - (a.heat || 0)).slice(0, 10);
