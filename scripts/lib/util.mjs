@@ -15,8 +15,8 @@ export function decodeEntities(input) {
 export function stripHtml(html) {
   const decoded = decodeEntities(String(html || ''));
   const stripped = decoded
-    .replace(/<script\b[\s\S]*?<\/script\s*>/gi, ' ')
-    .replace(/<style\b[\s\S]*?<\/style\s*>/gi, ' ')
+    .replace(/<script\b[\s\S]*?<\/script[^>]*>/gi, ' ')
+    .replace(/<style\b[\s\S]*?<\/style[^>]*>/gi, ' ')
     .replace(/<br\s*\/?>/gi, ' ')
     .replace(/<[^>]+>/g, ' ');
   return decodeEntities(stripped).replace(/\s+/g, ' ').trim();

@@ -13,20 +13,15 @@ const TYPES = {
   '.svg': 'image/svg+xml',
 };
 
-/**
- * 把请求路径解析成 dist 内的绝对路径；越界（../ 逃逸）一律返回 null。
- * 预览服务器虽然只绑 127.0.0.1，但也不该能把仓库外的文件读出去。
- */
-function resolveInsideRoot(urlPath) {
-  const rel = urlPath.replace(/^[/\\]+/, '');
-  const abs = resolve(ROOT, rel);
-  if (abs !== ROOT && !abs.startsWith(ROOT + sep)) return null;
-  return abs;
-}
-
 createServer((req, res) => {
   const urlPath = decodeURIComponent((req.url || '/').split('?')[0]);
-  let file = resolveInsideRoot(urlPath);
+  // 只接受相对路径；路径里出现 .. 段一律 404，避免读到 dist 之外的文件
+  const rel = urlPath.replace(/^[/\\]+/, '');
+  const segments = rel.split(/[/\\]+/);
+  const unsafe = segments.some((seg) => seg === '..' || seg.includes('\0'));
+  let file = unsafe ? null : resolve(ROOT, rel);
+  // 再兜一次：解析结果必须仍在 ROOT 内
+  if (file && file !== ROOT && !file.startsWith(ROOT + sep)) file = null;
   if (file && (urlPath === '/' || (existsSync(file) && statSync(file).isDirectory()))) file = join(file, 'index.html');
   if (!file || !existsSync(file)) {
     res.writeHead(404, { 'content-type': 'text/plain; charset=utf-8' });
