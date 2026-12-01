@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-01T15:21:41.637Z",
-  "total": 7425,
+  "generatedAt": "2026-12-01T18:07:15.177Z",
+  "total": 7424,
   "newCount": 0,
   "firstRun": false,
   "categories": [
@@ -18,7 +18,7 @@
     },
     {
       "name": "workflow",
-      "count": 509
+      "count": 510
     },
     {
       "name": "dev",
@@ -30,11 +30,11 @@
     },
     {
       "name": "usage",
-      "count": 365
+      "count": 364
     },
     {
       "name": "memory",
-      "count": 318
+      "count": 316
     },
     {
       "name": "remote",
@@ -108,7 +108,7 @@
       "url": "https://awesome-dsh-plugin.com/p/MistRipple/dsh-rea-gate/",
       "repo": "https://github.com/MistRipple/dsh-rea-gate",
       "category": "tools",
-      "description": "按会话门控 REA 的逆向工具：REA 在宿主里只安装、注册一次，新会话默认看不到 mcp__rea__* 工具，在输入框工具条的开关上打开才出现，关掉即撤走且无需重启 DSH；agent 也可通过 rea_gate 工具切换，侧栏面板负责安装/更新 REA 与引擎状态。",
+      "description": "在输入框的 REA 下拉中按会话控制工具可见性，新会话默认关闭。打开侧栏「REA」可安装或更新 REA、检查本机引擎和依赖、核对引擎路径与 DSH 注册，并在同步失败时重试。",
       "version": "0.6.1",
       "publishedAt": "2026-12-01T02:37:19.000Z"
     },
@@ -138,7 +138,7 @@
       "url": "https://awesome-dsh-plugin.com/p/Slammingbang/dsh-lazy-mount--src/",
       "repo": "https://github.com/Slammingbang/dsh-lazy-mount",
       "category": "dev",
-      "description": "把选中的重型插件推迟到启动约五秒后再加载，避免它们拖住启动；设置面板逐包显示真实唤醒耗时，并可维护「不能懒加载」的白名单。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。",
+      "description": "把选中的重型插件推迟到启动约五秒后再加载，避免它们拖住启动；设置面板逐包显示真实唤醒耗时，并可维护「不能懒加载」的白名单。",
       "version": "1.3.2",
       "publishedAt": "2026-12-01T02:32:01.000Z"
     },
@@ -188,7 +188,7 @@
       "url": "https://awesome-dsh-plugin.com/p/monta-6969/dsh-composite-preset/",
       "repo": "https://github.com/monta-6969/dsh-composite-preset",
       "category": "workflow",
-      "description": "把 Codex 的操作模型做成一对外一个的 DeepSeek Harness 预设：调度层只读、只联网、只声明交付，靠 tools.guard 强制执行而不是靠提示词自律；执行层带 apply_patch 与 PTC 全工具。执行层提示词是设置里可编辑的十一段，每次保存只对改动的那段调一次模型，生成只供阅读的中文对照。…",
+      "description": "把 Codex 的操作模型做成一对外一个的 DeepSeek Harness 预设：调度层只读、只联网、只声明交付，靠 tools.guard 强制执行而不是靠提示词自律；执行层带 apply_patch 与 PTC 全工具。执行层提示词是设置里可编辑的十一段，每次保存只对改动的那段调一次模型，生成只供阅读的中文对照。",
       "version": "1.3.6",
       "publishedAt": "2026-12-01T02:23:57.000Z"
     },
@@ -428,7 +428,7 @@
       "url": "https://awesome-dsh-plugin.com/p/xiaomao361/dsh-hello84/",
       "repo": "https://github.com/xiaomao361/dsh-hello84",
       "category": "ui",
-      "description": "Hello '84（你好 84）：在 DeepSeek Harness 角落养一台活着的 1984 Macintosh，不绑定任何主题，支持多态复古屏保、InnerLife 自主琢磨冒泡、双模 Mini DSH 副脑、复古命令行终端、翻页便签、软盘 Markdown/长图导出、闹钟、MacPaint 与扫雷。",
+      "description": "在 DeepSeek Harness 角落养一台显示任务状态的 1984 Macintosh。Mini DSH 副脑和 InnerLife 思绪支持 OpenAI 与 Anthropic 接口，中英文控制面板可调节屏幕色调和环境音。内置翻页便签、会话 Markdown/PNG 导出及 60 秒呼吸练习。",
       "version": "0.4.0",
       "publishedAt": "2026-12-01T01:11:52.000Z"
     },
