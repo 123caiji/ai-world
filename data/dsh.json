@@ -1,76 +1,286 @@
 {
-  "generatedAt": "2026-12-02T05:09:41.922Z",
-  "total": 7424,
-  "newCount": 0,
+  "generatedAt": "2026-12-02T07:55:13.082Z",
+  "total": 7513,
+  "newCount": 90,
   "firstRun": false,
   "categories": [
     {
       "name": "ui",
-      "count": 1373
+      "count": 1384
     },
     {
       "name": "tools",
-      "count": 1203
+      "count": 1214
     },
     {
       "name": "session",
-      "count": 582
+      "count": 589
     },
     {
       "name": "workflow",
-      "count": 510
+      "count": 519
     },
     {
       "name": "dev",
-      "count": 422
+      "count": 428
     },
     {
       "name": "model",
-      "count": 391
+      "count": 394
     },
     {
       "name": "usage",
-      "count": 364
+      "count": 369
     },
     {
       "name": "memory",
-      "count": 316
+      "count": 320
     },
     {
       "name": "remote",
-      "count": 233
+      "count": 240
     },
     {
       "name": "theme",
-      "count": 231
+      "count": 233
     },
     {
       "name": "skill",
-      "count": 229
+      "count": 231
     },
     {
       "name": "notify",
-      "count": 223
+      "count": 225
     },
     {
       "name": "fun",
-      "count": 210
+      "count": 216
     },
     {
       "name": "security",
-      "count": 196
+      "count": 197
     }
   ],
   "recent": [
     {
-      "name": "dsh-commit-plugin",
-      "title": "mayufeng2595/dsh-commit-plugin",
-      "url": "https://awesome-dsh-plugin.com/p/mayufeng2595/dsh-commit-plugin/",
-      "repo": "https://github.com/mayufeng2595/dsh-commit-plugin",
-      "category": "git",
-      "description": "IDEA 风格 Git 提交面板：逐文件 diff、勾选提交、pull、push、fetch、merge、rebase、分支切换，以及带凭据校验的远程管理。",
+      "name": "dsh-preset-doctor",
+      "title": "drscrewdriver/dsh-preset-doctor",
+      "url": "https://awesome-dsh-plugin.com/p/drscrewdriver/dsh-preset-doctor/",
+      "repo": "https://github.com/drscrewdriver/dsh-preset-doctor",
+      "category": "dev",
+      "description": "Agent 预设医生：跨宿主线（0.1.0→0.2.0）扫描 home/profile `cordis.patch.yml` 声明与遗留 `.agent-presets/` 目录，把检测到的每个预设以官方同款卡片展示（来源/代际徽章、失效红边、逐条修复项明细、当前 DSH 版本与代际目录）；卡内「同步到当前版本」走显式…",
+      "version": "0.9.8",
+      "publishedAt": "2026-12-02T02:43:20.000Z"
+    },
+    {
+      "name": "dsh-qa-mode",
+      "title": "Congxiang1994/dsh-qa-mode",
+      "url": "https://awesome-dsh-plugin.com/p/Congxiang1994/dsh-qa-mode/",
+      "repo": "https://github.com/Congxiang1994/dsh-qa-mode",
+      "category": "tools",
+      "description": "新增一个「问答模式」预设，只挂检索、网页抓取与只读文件工具：没有终端、写文件、子代理、工作流和技能。",
+      "version": "1.1.1",
+      "publishedAt": "2026-12-02T02:39:43.000Z"
+    },
+    {
+      "name": "@240xu/dsh-websearch",
+      "title": "240xu/dsh-websearch",
+      "url": "https://awesome-dsh-plugin.com/p/240xu/dsh-websearch/",
+      "repo": "https://github.com/240xu/dsh-websearch",
+      "category": "browser",
+      "description": "聚合网络搜索插件：一次查询并发分发到 11 个引擎（Exa、Parallel、DuckDuckGo、SearXNG、Brave、Tavily、Serper、Mojeek、DeepSeek、Anthropic、OpenAI），URL 去重后合并结果。设置面板卡片可开关后端、将 API Key…",
+      "version": "2.42.0",
+      "publishedAt": "2026-12-02T02:33:00.000Z"
+    },
+    {
+      "name": "dsh-hgdb-convert-studio",
+      "title": "qiuzhenchao/hgdb-convert-studio",
+      "url": "https://awesome-dsh-plugin.com/p/qiuzhenchao/hgdb-convert-studio/",
+      "repo": "https://github.com/qiuzhenchao/hgdb-convert-studio",
+      "category": "tools",
+      "description": "把 Oracle 与 MySQL 的数据库对象按本地规则转换为瀚高 HGDB V9 可执行 SQL，SQL Server 走智能体改写。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。",
+      "version": "1.0.5",
+      "publishedAt": "2026-12-02T02:32:03.000Z"
+    },
+    {
+      "name": "dsh-external-toolbox",
+      "title": "9-bai/dsh-external-toolbox",
+      "url": "https://awesome-dsh-plugin.com/p/9-bai/dsh-external-toolbox/",
+      "repo": "https://github.com/9-bai/dsh-external-toolbox",
+      "category": "tools",
+      "description": "在任意 Windows 程序里选中文字，旁边冒出一个小胶囊：翻译、解释、引用到新的 DSH 会话、存入按遗忘曲线复习的生词本，或者直接复制。不用切窗口，浮窗也不抢焦点。",
+      "version": "0.3.7",
+      "publishedAt": "2026-12-02T02:31:55.000Z"
+    },
+    {
+      "name": "@morehao/dsh-skills-console",
+      "title": "morehao/dsh-skills-console",
+      "url": "https://awesome-dsh-plugin.com/p/morehao/dsh-skills-console/",
+      "repo": "https://github.com/morehao/dsh-skills-console",
+      "category": "skill",
+      "description": "汇总共享技能目录里的技能并标注来源与版本，可从 GitHub 仓库安装与更新，删除时先进保留 7 天的回收站，并控制每个技能对各 Agent 的可见性与模型可调用性。",
+      "version": "0.8.16",
+      "publishedAt": "2026-12-02T02:31:43.000Z"
+    },
+    {
+      "name": "dsh-mo-image",
+      "title": "CM-Silence/dsh-mo-image",
+      "url": "https://awesome-dsh-plugin.com/p/CM-Silence/dsh-mo-image/",
+      "repo": "https://github.com/CM-Silence/dsh-mo-image",
+      "category": "workflow",
+      "description": "在 DSH 对话中生成和编辑图片，支持云端和本地模型、提供商预设及自定义生图 API。",
+      "version": "1.0.8",
+      "publishedAt": "2026-12-02T02:28:44.000Z"
+    },
+    {
+      "name": "@mysterycode-liwen/dsh-credential-vault",
+      "title": "mysterycode-liwen/dsh-credential-vault",
+      "url": "https://awesome-dsh-plugin.com/p/mysterycode-liwen/dsh-credential-vault/",
+      "repo": "https://github.com/mysterycode-liwen/dsh-credential-vault",
+      "category": "security",
+      "description": "DeepSeek Harness 的侧边栏凭据保险箱，在本地保存账号、密码和 API Key，支持访问密码锁定与 Agent 读取工具，密钥默认脱敏。",
+      "version": "1.8.5",
+      "publishedAt": "2026-12-02T02:27:05.000Z"
+    },
+    {
+      "name": "dsh-plugin-mc-harness-ui",
+      "title": "CollinsLiu615/mc-harness-ui",
+      "url": "https://awesome-dsh-plugin.com/p/CollinsLiu615/mc-harness-ui/",
+      "repo": "https://github.com/CollinsLiu615/mc-harness-ui",
+      "category": "theme",
+      "description": "把 DeepSeek Harness 换成方块世界的皮肤：洞穴与平原两套色板、2px 硬边、内联像素字体，工作区是箱子、运行中的任务是会挥动的工具，状态条按权限亮出游戏模式，推理强度用矿物表示。",
+      "version": "0.3.33",
+      "publishedAt": "2026-12-02T02:26:23.000Z"
+    },
+    {
+      "name": "dsh-doubao-dock",
+      "title": "Jensen0925/dsh-doubao-dock",
+      "url": "https://awesome-dsh-plugin.com/p/Jensen0925/dsh-doubao-dock/",
+      "repo": "https://github.com/Jensen0925/dsh-doubao-dock",
+      "category": "model",
+      "description": "将豆包「工作」模式接入 DeepSeek Harness，支持浏览器登录、多账号管理、在线模型与额度查看，以及由 Harness 执行的工具交接。",
+      "version": "0.3.0",
+      "publishedAt": "2026-12-02T02:25:48.000Z"
+    },
+    {
+      "name": "dsh-soul-seed",
+      "title": "DGcoin0415/dsh-soul-seed",
+      "url": "https://awesome-dsh-plugin.com/p/DGcoin0415/dsh-soul-seed/",
+      "repo": "https://github.com/DGcoin0415/dsh-soul-seed",
+      "category": "identity",
+      "description": "给 DSH 里的 AI 装上人设、心情、长期记忆和按人账本，并支持把整套灵魂打包迁移到另一台机器。",
+      "version": "0.19.3",
+      "publishedAt": "2026-12-02T02:24:04.000Z"
+    },
+    {
+      "name": "dsh-yansu",
+      "title": "farmertzc-star/dsh-yansu",
+      "url": "https://awesome-dsh-plugin.com/p/farmertzc-star/dsh-yansu/",
+      "repo": "https://github.com/farmertzc-star/dsh-yansu",
+      "category": "workflow",
+      "description": "研序在 DeepSeek Harness 中读取 Git 工作区内的 Markdown，展示需求、设计、任务和验收状态，并在原生会话中准备交接草稿。",
+      "version": "0.2.1",
+      "publishedAt": "2026-12-02T02:23:35.000Z"
+    },
+    {
+      "name": "dsh-quiet-update",
+      "title": "xinming-chenniang/dsh-quiet-update",
+      "url": "https://awesome-dsh-plugin.com/p/xinming-chenniang/dsh-quiet-update/",
+      "repo": "https://github.com/xinming-chenniang/dsh-quiet-update",
+      "category": "market",
+      "description": "DSH 启动后在后台静默更新已装第三方插件，支持精确锁版的依赖；没有可装更新时完全不出声；装了通知插件时，只在开始安装前提醒一次、装完提醒重启。",
+      "version": "0.3.1",
+      "publishedAt": "2026-12-02T02:22:01.000Z"
+    },
+    {
+      "name": "dsh-recall-rebuild",
+      "title": "linkpain/dsh-recall-rebuild",
+      "url": "https://awesome-dsh-plugin.com/p/linkpain/dsh-recall-rebuild/",
+      "repo": "https://github.com/linkpain/dsh-recall-rebuild",
+      "category": "memory",
+      "description": "重建式回忆增强插件，附带「记忆识海」可视化面板：把记忆画成深空点云（点是记忆、线是联想），原始 / 巩固双数据源一键切换。核心能力：只读现有记忆插件的记忆库（内置 16 种记忆源适配，auto 模式多库 RRF 融合），在模型步骤前把检索到的记忆碎片重建为带语境与情绪的回忆片段再注入，替代生硬的原文注入。它的…",
+      "version": "0.1.28",
+      "publishedAt": "2026-12-02T02:18:35.000Z"
+    },
+    {
+      "name": "@240xu/dsh-message-ops",
+      "title": "240xu/dsh-message-ops",
+      "url": "https://awesome-dsh-plugin.com/p/240xu/dsh-message-ops/",
+      "repo": "https://github.com/240xu/dsh-message-ops",
+      "category": "session",
+      "description": "DSH 会话消息级回滚、单条删除与重放式恢复；操作以 append-only surface replace 实现，带确认提示和运行中会话保护。需 Node.js 23.5+。",
+      "version": "0.61.0",
+      "publishedAt": "2026-12-02T02:17:40.000Z"
+    },
+    {
+      "name": "@atorber/hitrading",
+      "title": "atorber/dsh-hitrading",
+      "url": "https://awesome-dsh-plugin.com/p/atorber/dsh-hitrading/",
+      "repo": "https://github.com/atorber/dsh-hitrading",
+      "category": "tools",
+      "description": "A股投资助手：13 个 Agent 工具 + 15 个 Tab 控制台——行情自选、量能与涨跌家数、强势股、涨停连板梯队、龙虎榜、快讯公告微博、带现金账户与成交流水的模拟仓、选股、回测与价格预警。纯分析不接券商、不下真实订单，结果仅供参考。",
+      "version": "1.3.1",
+      "publishedAt": "2026-12-02T02:14:39.000Z"
+    },
+    {
+      "name": "dsh-blockpilot",
+      "title": "limingzxc/BlockPilot#dsh-blockpilot",
+      "url": "https://awesome-dsh-plugin.com/p/limingzxc/BlockPilot--integrations-dsh-blockpilot/",
+      "repo": "https://github.com/limingzxc/BlockPilot",
+      "category": "tools",
+      "description": "DSH 里的 Minecraft 整合包工具：预检、崩溃日志归因、按 lock.json 校验已装文件、部署整合包与补装缺失模组，并生成启动命令（不代启动游戏）。",
       "version": "0.2.0",
-      "publishedAt": "2026-12-01T02:41:55.000Z"
+      "publishedAt": "2026-12-02T02:13:52.000Z"
+    },
+    {
+      "name": "dsh-agentloom",
+      "title": "Nowyousee1/agentloom#dsh-agentloom",
+      "url": "https://awesome-dsh-plugin.com/p/Nowyousee1/agentloom--packages-dsh-plugin/",
+      "repo": "https://github.com/Nowyousee1/agentloom",
+      "category": "memory",
+      "description": "把 DeepSeek Harness 与 Codex 接到共享的 ~/.agentloom：将共享记忆与被上下文预算截断的 AGENTS.md 条目注入系统提示，并提供 status、sync、记忆检索/列出/写入与技能列出的六个 loom_* 工具。需先安装 agentloom CLI 并执行一次…",
+      "version": "0.3.6",
+      "publishedAt": "2026-12-02T02:13:03.000Z"
+    },
+    {
+      "name": "dsh-sidebar-media-player",
+      "title": "loyalchiiina/dsh-sidebar-media-player",
+      "url": "https://awesome-dsh-plugin.com/p/loyalchiiina/dsh-sidebar-media-player/",
+      "repo": "https://github.com/loyalchiiina/dsh-sidebar-media-player",
+      "category": "ui",
+      "description": "把音视频播放器搬进 DSH 侧边栏：视频（mp4/webm/mov/m4v/ogv）与音频（mp3/wav/flac/ogg/opus/m4a/aac）在侧边栏页签里打开，自动加载同名字幕、进度条可拖动；面板分 QQ音乐 与本地音乐两个页签，上方是唱盘、实时频谱（完整柱状）、音准读数（音名、频率、音分）与歌词，有逐字时…",
+      "version": "1.1.0",
+      "publishedAt": "2026-12-02T02:12:01.000Z"
+    },
+    {
+      "name": "dsh-plugin-zotero",
+      "title": "peijiping/dsh-plugin-zotero",
+      "url": "https://awesome-dsh-plugin.com/p/peijiping/dsh-plugin-zotero/",
+      "repo": "https://github.com/peijiping/dsh-plugin-zotero",
+      "category": "tools",
+      "description": "把 Zotero 文献库映射进 DSH：用AI管理操作Zotero，读文献时让AI辅助你。右侧栏按分类与标签浏览，双击即在 DSH 内精读 PDF，划词摘录、标注、笔记或整篇文献一键引用进对话；从综述、方法对比、数据提取到检索整理、导入论文、回挂译文，都可由模型代劳。首次使用需在 Zotero 装集成 MCP…",
+      "version": "1.8.2",
+      "publishedAt": "2026-12-02T02:11:48.000Z"
+    },
+    {
+      "name": "dsh-ws-recency",
+      "title": "chyxhtc/dsh-ws-recency",
+      "url": "https://awesome-dsh-plugin.com/p/chyxhtc/dsh-ws-recency/",
+      "repo": "https://github.com/chyxhtc/dsh-ws-recency",
+      "category": "session",
+      "description": "DSH 侧栏会话管理：工作区分组按最近活跃排序，过期历史折叠成一个「展开历史」控件，所有置顶会话汇总到顶部置顶区，运行中/未读/需跟进三色标记，删除会话移入可恢复的回收站（面板同时管理已归档会话），按工具拆分、参数与结果分开的 token 消耗统计，把会话移动到另一个工作区，以及一键把游离会话重新挂回工作区。",
+      "version": "0.37.11",
+      "publishedAt": "2026-12-02T02:11:34.000Z"
+    },
+    {
+      "name": "dsh-net-hub",
+      "title": "yangdw2024/dsh-net-hub",
+      "url": "https://awesome-dsh-plugin.com/p/yangdw2024/dsh-net-hub/",
+      "repo": "https://github.com/yangdw2024/dsh-net-hub",
+      "category": "tools",
+      "description": "跨平台网络诊断与本地端口共享面板及 net_hub 工具：多 DNS 与直连/代理对比 X-Ray、监听端口雷达、内置 Bearer 令牌 L7 反向代理与离线 SVG 二维码、Cloudflare Quick Tunnel、Caddy v2 配置与重载、SSH 隧道片段、AI 端点 TTFT…",
+      "version": "3.0.0",
+      "publishedAt": "2026-12-02T02:11:27.000Z"
     },
     {
       "name": "feiyu-brain",
@@ -79,138 +289,28 @@
       "repo": "https://github.com/fangqiuci/feiyu-brain",
       "category": "memory",
       "description": "以人设为根的大脑内核，提供 9 个工具（status / wake / observe / tick / feel / app / lint / snapshot / diary）：带权重的命题随经历涨落、蜕皮成记忆，30 天回忆窗口，PAD 三维情绪，她自己的日记，手机/平板/电脑三具身体。",
-      "version": "2.4.8",
-      "publishedAt": "2026-12-01T02:40:16.000Z"
+      "version": "2.9.0",
+      "publishedAt": "2026-12-02T02:11:15.000Z"
     },
     {
-      "name": "@kirkchinese/harness-forge",
-      "title": "kirkchinese/harness-forge#plugin",
-      "url": "https://awesome-dsh-plugin.com/p/kirkchinese/harness-forge--packages-plugin/",
-      "repo": "https://github.com/kirkchinese/harness-forge",
-      "category": "dev",
-      "description": "装上它，Claude Code、Codex、OpenCode 的整个插件生态都将为你敞开：已经装着的，一键搬进来；市场里的，不装原工具也能直接装；接不住的，交给 DSH 自带的创造模式，写好适配器、自己验证。",
-      "version": "0.6.0",
-      "publishedAt": "2026-12-01T02:39:11.000Z"
+      "name": "dsh-router-core",
+      "title": "CARVIN94/dsh-router",
+      "url": "https://awesome-dsh-plugin.com/p/CARVIN94/dsh-router/",
+      "repo": "https://github.com/CARVIN94/dsh-router",
+      "category": "model",
+      "description": "以 DSH 插件形式运行的 AI 路由网关。侧边栏新增「路由系统」面板管理供应商、账号池、回退组合与 API 密钥，并在 http://localhost:3080/v1 提供 OpenAI 兼容端点。",
+      "version": "0.4.11",
+      "publishedAt": "2026-12-02T02:10:35.000Z"
     },
     {
-      "name": "dsh-document-view",
-      "title": "Frank-Fan-1058/dsh-document-view",
-      "url": "https://awesome-dsh-plugin.com/p/Frank-Fan-1058/dsh-document-view/",
-      "repo": "https://github.com/Frank-Fan-1058/dsh-document-view",
-      "category": "ui",
-      "description": "为 DeepSeek Harness 增加分栏文档视图：文档居中显示，当前会话保留在右侧，支持按会话保存的开关、可调分隔线、布局预设与窄窗口切换。仅调整布局，编辑与预览沿用宿主原生查看器。",
-      "version": "1.4.0",
-      "publishedAt": "2026-12-01T02:37:21.000Z"
-    },
-    {
-      "name": "dsh-rea-gate",
-      "title": "MistRipple/dsh-rea-gate",
-      "url": "https://awesome-dsh-plugin.com/p/MistRipple/dsh-rea-gate/",
-      "repo": "https://github.com/MistRipple/dsh-rea-gate",
-      "category": "tools",
-      "description": "在输入框的 REA 下拉中按会话控制工具可见性，新会话默认关闭。打开侧栏「REA」可安装或更新 REA、检查本机引擎和依赖、核对引擎路径与 DSH 注册，并在同步失败时重试。",
-      "version": "0.6.1",
-      "publishedAt": "2026-12-01T02:37:19.000Z"
-    },
-    {
-      "name": "@xiangyixie/dsh-superagent",
-      "title": "LittleChenLiya/dsh-superagent",
-      "url": "https://awesome-dsh-plugin.com/p/LittleChenLiya/dsh-superagent/",
-      "repo": "https://github.com/LittleChenLiya/dsh-superagent",
-      "category": "workflow",
-      "description": "把一个目标拆成并行子任务并合成一份报告，运行状态落盘、宿主重启后可继续；每个 run 有调用数与 token 硬上限，并打印成本。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。",
-      "version": "0.27.3",
-      "publishedAt": "2026-12-01T02:34:49.000Z"
-    },
-    {
-      "name": "dsh-zack-todocalendar",
-      "title": "fzjmaclearn/zack-calendar",
-      "url": "https://awesome-dsh-plugin.com/p/fzjmaclearn/zack-calendar/",
-      "repo": "https://github.com/fzjmaclearn/zack-calendar",
-      "category": "workflow",
-      "description": "DSH 的本地日程与待办面板：日、周、月三种视图围着每天六个固定时间块，支持目标拆解、分类盒、进度与卡点快照、只追加的进展时间线、笔记与合集、间隔复习、每日运动处方，以及只往空槽排程的 calendar_read/calendar_write 工具。数据保存在本地 JSON 文件，无网络请求与遥测。",
-      "version": "0.1.2",
-      "publishedAt": "2026-12-01T02:32:18.000Z"
-    },
-    {
-      "name": "dsh-lazy-mount",
-      "title": "Slammingbang/dsh-lazy-mount#src",
-      "url": "https://awesome-dsh-plugin.com/p/Slammingbang/dsh-lazy-mount--src/",
-      "repo": "https://github.com/Slammingbang/dsh-lazy-mount",
-      "category": "dev",
-      "description": "把选中的重型插件推迟到启动约五秒后再加载，避免它们拖住启动；设置面板逐包显示真实唤醒耗时，并可维护「不能懒加载」的白名单。",
-      "version": "1.3.2",
-      "publishedAt": "2026-12-01T02:32:01.000Z"
-    },
-    {
-      "name": "dsh-freecad-draft",
-      "title": "monta-6969/dsh-freecad-draft",
-      "url": "https://awesome-dsh-plugin.com/p/monta-6969/dsh-freecad-draft/",
-      "repo": "https://github.com/monta-6969/dsh-freecad-draft",
-      "category": "tools",
-      "description": "在 DeepSeek Harness 里画机械草稿：一句话描述零件就长成真实的轮廓（齿轮长齿、斜齿轮扭出螺旋面），右栏实时预览，每版写一个 .draftboard 文件。六个 draft 工具负责画、看、机构查表、转速推演、穿模与配合检查、STEP/STL 导出；只有「freecad 草稿」这一个预设会拿到它们。",
-      "version": "0.7.6",
-      "publishedAt": "2026-12-01T02:26:56.000Z"
-    },
-    {
-      "name": "dsh-session-path-export",
-      "title": "monta-6969/dsh-session-path-export",
-      "url": "https://awesome-dsh-plugin.com/p/monta-6969/dsh-session-path-export/",
-      "repo": "https://github.com/monta-6969/dsh-session-path-export",
-      "category": "session",
-      "description": "在会话头部「…」菜单和左侧会话行「…」菜单里各加一行：把会话导出成一个目录并复制绝对路径。目录里是官方 Markdown 全文（图片标签改写成相对链接）加上被引用的图片原字节，超过三天的导出自动清理；点击瞬间就占住剪贴板槽，导出再慢也复制得到。",
-      "version": "1.1.3",
-      "publishedAt": "2026-12-01T02:26:45.000Z"
-    },
-    {
-      "name": "dsh-eplan",
-      "title": "monta-6969/dsh-eplan",
-      "url": "https://awesome-dsh-plugin.com/p/monta-6969/dsh-eplan/",
-      "repo": "https://github.com/monta-6969/dsh-eplan",
-      "category": "tools",
-      "description": "给 DeepSeek Harness 加一个 EPLAN Electric P8 绘图模式，唯一直接工具是 run_code：12 个 mcp__eplan__* 工具建页、放符号与图元、连线并校验、导出预览、回滚操作、沉淀经验；录屏发进对话会先被切成阶段并附整页截图。仅 Windows，需本机已装 EPLAN…",
-      "version": "0.16.4",
-      "publishedAt": "2026-12-01T02:24:37.000Z"
-    },
-    {
-      "name": "dsh-compact-panel",
-      "title": "monta-6969/dsh-compact-panel",
-      "url": "https://awesome-dsh-plugin.com/p/monta-6969/dsh-compact-panel/",
-      "repo": "https://github.com/monta-6969/dsh-compact-panel",
-      "category": "session",
-      "description": "补上「什么时候压」：轮末判定上下文占用，等 agent 真正空闲时执行官方 /compact，goal 继续时抢在下一轮之前。对话页面板多了按预设分别保存的阈值滑条、「立即压缩」与累计压缩次数，偏好存在 profile 边车文件里，拖动滑条不重启插件；压缩后端与 /compact 命令仍是官方的。",
-      "version": "0.5.3",
-      "publishedAt": "2026-12-01T02:24:21.000Z"
-    },
-    {
-      "name": "dsh-composite-preset",
-      "title": "monta-6969/dsh-composite-preset",
-      "url": "https://awesome-dsh-plugin.com/p/monta-6969/dsh-composite-preset/",
-      "repo": "https://github.com/monta-6969/dsh-composite-preset",
-      "category": "workflow",
-      "description": "把 Codex 的操作模型做成一对外一个的 DeepSeek Harness 预设：调度层只读、只联网、只声明交付，靠 tools.guard 强制执行而不是靠提示词自律；执行层带 apply_patch 与 PTC 全工具。执行层提示词是设置里可编辑的十一段，每次保存只对改动的那段调一次模型，生成只供阅读的中文对照。",
-      "version": "1.3.6",
-      "publishedAt": "2026-12-01T02:23:57.000Z"
-    },
-    {
-      "name": "dsh-cross-memory",
-      "title": "CooperZhuang/dsh-plugins-cooper-custom#dsh-cross-memory",
-      "url": "https://awesome-dsh-plugin.com/p/CooperZhuang/dsh-plugins-cooper-custom--packages-dsh-cross-memory/",
-      "repo": "https://github.com/CooperZhuang/dsh-plugins-cooper-custom",
-      "category": "memory",
-      "description": "DeepSeek Harness 的跨会话记忆：后台从会话中抽取耐久事实，按需召回相关记忆，维护分层摘要、persona 快照与承诺台账；数据默认留在本机，可选同步到自己的私有 Git 仓库。",
-      "version": "0.2.13",
-      "publishedAt": "2026-12-01T02:23:07.000Z"
-    },
-    {
-      "name": "@jayyuen66/dsh-zvec-grep",
-      "title": "JayYuen666/dsh-zvec-grep",
-      "url": "https://awesome-dsh-plugin.com/p/JayYuen666/dsh-zvec-grep/",
-      "repo": "https://github.com/JayYuen666/dsh-zvec-grep",
-      "category": "tools",
-      "description": "工作区语义检索：三个模型工具（`zg_search` / `zg_index` / `zg_status`）驱动 `zg` CLI 做 BM25 + 向量 + RRF 混合检索；已建索引的工作区里，`grep`/`rg` 需要先成功检索一次来续上一个时间窗配额；设置卡管理嵌入模型、门禁参数，并可把索引重建作为宿主作业运…",
-      "version": "0.1.23",
-      "publishedAt": "2026-12-01T02:21:44.000Z"
+      "name": "@nz_in_dva/dsh-conch",
+      "title": "4Nz/dsh-agent-relay",
+      "url": "https://awesome-dsh-plugin.com/p/4Nz/dsh-agent-relay/",
+      "repo": "https://github.com/4Nz/dsh-agent-relay",
+      "category": "notify",
+      "description": "大肥鱼吹响海螺 🐚，Claude Code、Codex、Antigravity 应声浮出水面——消息是回声，进度是吐泡，任务接力一浪推一浪。",
+      "version": "0.3.1",
+      "publishedAt": "2026-12-02T02:05:14.000Z"
     },
     {
       "name": "dsh-codearts-dock",
@@ -219,78 +319,28 @@
       "repo": "https://github.com/Jensen0925/dsh-codearts-dock",
       "category": "model",
       "description": "将华为云码道模型接入 DeepSeek Harness，提供手动账号切换、积分提醒、模型预设、本机请求记录和密码加密配置备份。注册 codearts provider，同一时间仅启用一个码道接入插件。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。",
-      "version": "1.7.0",
-      "publishedAt": "2026-12-01T02:19:22.000Z"
+      "version": "1.8.1",
+      "publishedAt": "2026-12-02T02:04:16.000Z"
     },
     {
-      "name": "dsh-aoci-panel",
-      "title": "donyue7/dsh-aoci-panel",
-      "url": "https://awesome-dsh-plugin.com/p/donyue7/dsh-aoci-panel/",
-      "repo": "https://github.com/donyue7/dsh-aoci-panel",
-      "category": "ui",
-      "description": "DSH 的 AOCI 认知面板：多工作区总览、单仓库索引与治理视图、MCP 绑定诊断，以及引导式/批量初始化。治理、校验与引导式/批量初始化需宿主机装有 aoci CLI；仅浏览索引不需要。",
-      "version": "0.11.1",
-      "publishedAt": "2026-12-01T02:19:14.000Z"
-    },
-    {
-      "name": "dsh-workbuddy-theme",
-      "title": "elegant01/dsh-workbuddy-theme",
-      "url": "https://awesome-dsh-plugin.com/p/elegant01/dsh-workbuddy-theme/",
-      "repo": "https://github.com/elegant01/dsh-workbuddy-theme",
+      "name": "dsh-plugin-wallpaper-engine",
+      "title": "elysia395/dsh-wallpaper-engine",
+      "url": "https://awesome-dsh-plugin.com/p/elysia395/dsh-wallpaper-engine/",
+      "repo": "https://github.com/elysia395/dsh-wallpaper-engine",
       "category": "theme",
-      "description": "把 DSH Web GUI 改成腾讯 WorkBuddy 桌面的样子：薄荷绿品牌色 #00c29a、灰阶侧栏、24px 圆角输入框配单层细描边、对话栏 848px。取值逐项取自 WorkBuddy v5.0.2 安装包里的设计令牌，不是照着照片调；只做浅色，纯 CSS，移除注入的样式即还原。",
-      "version": "1.2.0",
-      "publishedAt": "2026-12-01T02:16:24.000Z"
+      "description": "前置要求：DeepSeek Harness 0.1.5-rc.1+（DSH Desktop ≥ 2.0.7）且 dsh-better-sidebar ≥ 0.19.0，安装或更新本插件前请先更新两者。把本机 Wallpaper Engine 的 Video/Web 壁纸实时播放到聊天界面后方，Scene…",
+      "version": "1.5.0",
+      "publishedAt": "2026-12-02T02:03:55.000Z"
     },
     {
-      "name": "@qiniu/dsh-agentapi",
-      "title": "qiniu/dsh-agentapi",
-      "url": "https://awesome-dsh-plugin.com/p/qiniu/dsh-agentapi/",
-      "repo": "https://github.com/qiniu/dsh-agentapi",
-      "category": "tools",
-      "description": "将七牛 AgentAPI 接入 DeepSeek Harness，以原生子智能体分派云端任务、查看实时消息并继续对话。",
-      "version": "0.1.2",
-      "publishedAt": "2026-12-01T02:16:21.000Z"
-    },
-    {
-      "name": "dsh-ide-database",
-      "title": "qwq1999/dsh-ide-database",
-      "url": "https://awesome-dsh-plugin.com/p/qwq1999/dsh-ide-database/",
-      "repo": "https://github.com/qwq1999/dsh-ide-database",
-      "category": "dev",
-      "description": "仿 JetBrains Database 的数据源树与 SQL/Redis 控制台，附 15 个 agent 工具。SQL 需本机 Java 8+，Redis 不需要。",
-      "version": "0.4.5",
-      "publishedAt": "2026-12-01T02:14:50.000Z"
-    },
-    {
-      "name": "dsh-qianwen",
-      "title": "moqiaoduo/dsh-qianwen",
-      "url": "https://awesome-dsh-plugin.com/p/moqiaoduo/dsh-qianwen/",
-      "repo": "https://github.com/moqiaoduo/dsh-qianwen",
-      "category": "model",
-      "description": "把 platform.qianwenai.com 接入 DSH：Token Plan 与按量付费双通道、模型目录与定价、Credits 额度查询与思考模式控制。",
-      "version": "0.1.2",
-      "publishedAt": "2026-12-01T02:10:08.000Z"
-    },
-    {
-      "name": "@mars-sea/dsh-commandcode-provider",
-      "title": "Mars-Sea/dsh-commandcode-provider",
-      "url": "https://awesome-dsh-plugin.com/p/Mars-Sea/dsh-commandcode-provider/",
-      "repo": "https://github.com/Mars-Sea/dsh-commandcode-provider",
-      "category": "model",
-      "description": "非官方 Command Code 模型接入插件：注册 `commandcode` 路由，带实时模型目录与推理强度支持。",
-      "version": "0.19.3",
-      "publishedAt": "2026-12-01T02:09:50.000Z"
-    },
-    {
-      "name": "dsh-supersede",
-      "title": "ximi-chen/dsh-supersede",
-      "url": "https://awesome-dsh-plugin.com/p/ximi-chen/dsh-supersede/",
-      "repo": "https://github.com/ximi-chen/dsh-supersede",
-      "category": "ui",
-      "description": "输入框工具行左侧的按会话「接替」开关：运行中发送消息会中止当前轮，并由这条消息开启下一轮；空闲发送不受影响，需要忙碌回车为「排队」。",
-      "version": "0.1.0",
-      "publishedAt": "2026-12-01T02:05:27.000Z"
+      "name": "@paipaipai666/dsh-pstack",
+      "title": "paipaipai666/dsh-pstack",
+      "url": "https://awesome-dsh-plugin.com/p/paipaipai666/dsh-pstack/",
+      "repo": "https://github.com/paipaipai666/dsh-pstack",
+      "category": "workflow",
+      "description": "l246804/dsh-pstack 的社区 fork（与上游不能同装：插件 id 与工具名相同），把 pstack 工作流体系移植到 dsh 并补齐可用性：58 个技能、5 个 preset、不依赖 PATH 里 node 的脚本运行器、脚本前置检查，以及 Cursor 词汇的翻译层。",
+      "version": "0.5.9",
+      "publishedAt": "2026-12-02T02:00:24.000Z"
     },
     {
       "name": "@chenkai114/dsh-daemon",
@@ -299,58 +349,68 @@
       "repo": "https://github.com/chenkai2/dsh-daemon",
       "category": "dev",
       "description": "将 DeepSeek Harness 的 web 服务（dsh web）注册为自启动、自愈的后台服务：LaunchAgent / systemd / cron 加 30 秒健康检查 watchdog，并提供 7 个 dsh_daemon_* 工具（安装/卸载/重装/状态/启动/停止/更新）。",
-      "version": "0.1.37",
-      "publishedAt": "2026-12-01T01:57:26.000Z"
+      "version": "0.1.38",
+      "publishedAt": "2026-12-02T01:59:24.000Z"
     },
     {
-      "name": "@wjj865-code/dsh-orchestrator",
-      "title": "wjj865-code/dsh-orchestrator",
-      "url": "https://awesome-dsh-plugin.com/p/wjj865-code/dsh-orchestrator/",
-      "repo": "https://github.com/wjj865-code/dsh-orchestrator",
-      "category": "agi",
-      "description": "给 DeepSeek Harness 加一位协调者和一组子任务会话：主会话只拆活、用 task_create 派子会话、读 task_report 回报；每条任务进持久 SQLite 台账，带依赖、分组、写域与优先级队列。子会话报 done 落「已交付待确认」，追问窗口保留到你确认或超时收尾；其上还有把经验蒸馏进后续任…",
-      "version": "0.50.0",
-      "publishedAt": "2026-12-01T01:51:45.000Z"
+      "name": "@qianhaoq/dsh-dota2ai",
+      "title": "qianhaoq/dota2.ai#dsh",
+      "url": "https://awesome-dsh-plugin.com/p/qianhaoq/dota2.ai--packages-dsh/",
+      "repo": "https://github.com/qianhaoq/dota2.ai",
+      "category": "fun",
+      "description": "在 DSH 侧边栏提供独立的 Dota 2 赛后复盘页（10 人记分板、经事实核查的录像证据卡、10 英雄逐秒走位与眼位小地图回放、教练追问栏、下局训练目标追踪）及 7 个 dota2ai_* 教练工具与 dota2ai 技能，基于从 dota2.ai 获取并缓存在本地的录像轨迹调用你配置的 DSH…",
+      "version": "0.2.116",
+      "publishedAt": "2026-12-02T01:55:56.000Z"
     },
     {
-      "name": "@geml/gemworks",
-      "title": "geml-spec/gemworks",
-      "url": "https://awesome-dsh-plugin.com/p/geml-spec/gemworks/",
-      "repo": "https://github.com/geml-spec/gemworks",
-      "category": "workflow",
-      "description": "用 GEML 流程带 agent 干活：工作项按流程一步步走，做法记在它所属的那一步，右侧栏的看板页签显示每件事走到哪了。同时挂上 GEML 的 MCP 服务和技能；项目里有固化流程时，监督器按流程当前状态把关工具调用。需要 Node.js 22+；GEML MCP 服务器在会话启动时经…",
-      "version": "0.4.16",
-      "publishedAt": "2026-12-01T01:46:55.000Z"
+      "name": "@scottlc/dsh-columbina-theme",
+      "title": "scottlc211/dsh-columbina-theme",
+      "url": "https://awesome-dsh-plugin.com/p/scottlc211/dsh-columbina-theme/",
+      "repo": "https://github.com/scottlc211/dsh-columbina-theme",
+      "category": "theme",
+      "description": "DSH 主题与皮肤插件：支持多套调色板、WebGL 液态玻璃与高斯模糊壁纸、可调时长的启动动画（支持提前跳过），以及本地 Steam Wallpaper Engine 壁纸联动。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。",
+      "version": "0.1.1",
+      "publishedAt": "2026-12-02T01:52:49.000Z"
     },
     {
-      "name": "dsh-sub2api",
-      "title": "pscly/dsh-sub2api",
-      "url": "https://awesome-dsh-plugin.com/p/pscly/dsh-sub2api/",
-      "repo": "https://github.com/pscly/dsh-sub2api",
-      "category": "model",
-      "description": "在设置页用邮箱和密码登录 Sub2API 中转站，不用手动粘贴密钥：插件自动创建密钥、同步模型目录，并把余额、用量与充值放在同一个面板。自带 deepseek-flash 并设为默认模型。",
-      "version": "0.11.1",
-      "publishedAt": "2026-12-01T01:43:04.000Z"
+      "name": "dsh-qqbot-muu",
+      "title": "wuwo1979/dsh-qqbot-muu",
+      "url": "https://awesome-dsh-plugin.com/p/wuwo1979/dsh-qqbot-muu/",
+      "repo": "https://github.com/wuwo1979/dsh-qqbot-muu",
+      "category": "identity",
+      "description": "独立的 QQ 机器人扩展包（DeepSeek Harness 桌面端插件，无需安装其他本体）。访问默认拒绝：私聊与群聊都走 care 模式，出厂名单为空时谁都不会被回复（只记录、不回复）；主人在桌面端面板按名字加入，或在配置里填完整 OpenID 之后她才会开口，README 写清了在哪里填这个 OpenID。也支持…",
+      "version": "0.1.20",
+      "publishedAt": "2026-12-02T01:44:04.000Z"
     },
     {
-      "name": "dsh-plugin-overview",
-      "title": "LTao96/dsh-plugin-overview",
-      "url": "https://awesome-dsh-plugin.com/p/LTao96/dsh-plugin-overview/",
-      "repo": "https://github.com/LTao96/dsh-plugin-overview",
+      "name": "dsh-skills-mcp-group-manager",
+      "title": "SeverusZh/dsh-skills-mcp-group-manager",
+      "url": "https://awesome-dsh-plugin.com/p/SeverusZh/dsh-skills-mcp-group-manager/",
+      "repo": "https://github.com/SeverusZh/dsh-skills-mcp-group-manager",
       "category": "ui",
-      "description": "本地已装插件总览：不下载插件，和插件市场搭配；一键收纳第三方插件设置，AI 整理备注与分组，配合健康诊断和启停，让插件不再乱而不知。",
-      "version": "0.2.6",
-      "publishedAt": "2026-12-01T01:33:45.000Z"
+      "description": "将已安装的技能分组管理、独立开关 MCP 服务器：按启用分组过滤模型可见的技能目录（并集去重），全部操作集中在左侧面板。",
+      "version": "0.5.0",
+      "publishedAt": "2026-12-02T01:43:58.000Z"
     },
     {
-      "name": "dsh-compact-manager",
-      "title": "tony92921/dsh-compact-manager",
-      "url": "https://awesome-dsh-plugin.com/p/tony92921/dsh-compact-manager/",
-      "repo": "https://github.com/tony92921/dsh-compact-manager",
-      "category": "session",
-      "description": "接管上下文压缩：手动与自动压缩都可选用模型压缩（支持备用模型兜底或直接使用备用模型），或选用机械折页——在本地把旧历史整理成摘要卡，不调用模型、不消耗 token；折页走官方压缩事务，被替换的原始事件仍以原序号留在只追加的会话日志里。代码改编自 dsh-compact-saviour、折页算法取自…",
-      "version": "1.0.3",
-      "publishedAt": "2026-12-01T01:28:51.000Z"
+      "name": "dsh-db-tool",
+      "title": "mengqi1436/dsh-db-tool",
+      "url": "https://awesome-dsh-plugin.com/p/mengqi1436/dsh-db-tool/",
+      "repo": "https://github.com/mengqi1436/dsh-db-tool",
+      "category": "tools",
+      "description": "DeepSeek Harness 社区插件：在对话中直接管理多数据库（MySQL、PostgreSQL、GaussDB、MongoDB、Redis、Oracle、达梦、SQLite），支持项目级 ro/rw 授权、侧边栏管理面板、结构浏览与数据预览，危险操作需确认后执行。",
+      "version": "1.9.34",
+      "publishedAt": "2026-12-02T01:42:11.000Z"
+    },
+    {
+      "name": "@copylee/dsh-computer-use",
+      "title": "copylee711/dsh-computer-use",
+      "url": "https://awesome-dsh-plugin.com/p/copylee711/dsh-computer-use/",
+      "repo": "https://github.com/copylee711/dsh-computer-use",
+      "category": "tools",
+      "description": "Windows 电脑控制：截图、鼠标、键盘、剪贴板和窗口工具，按应用授权并经 DSH 审批；操控期间屏幕显示橙色光晕和提示条，按 Esc 暂停或继续。",
+      "version": "0.12.0",
+      "publishedAt": "2026-12-02T01:41:08.000Z"
     },
     {
       "name": "gongwen-skill",
@@ -359,108 +419,48 @@
       "repo": "https://github.com/linhut/gongwen-skill",
       "category": "skill",
       "description": "中文公文全流程处理工具：GB/T 9704 格式检查、自动修复、内容修订（红色标注+删除线）、模板生成、Markdown 转公文、版头/版记/页码注入，覆盖通知/请示/报告/函/会议纪要等 24 类公文。",
-      "version": "2.22.0",
-      "publishedAt": "2026-12-01T01:26:22.000Z"
+      "version": "2.24.0",
+      "publishedAt": "2026-12-02T01:39:42.000Z"
     },
     {
-      "name": "@finogeeks2026/finshield-dsh",
-      "title": "finogeeks/finsafe#finshield",
-      "url": "https://awesome-dsh-plugin.com/p/finogeeks/finsafe--integrations-dsh-windows/",
-      "repo": "https://github.com/finogeeks/finsafe",
-      "category": "security",
-      "description": "Windows x64 安全沙箱，为 DSH Desktop 提供安全防护、进程隔离和权限控制。文件保护、目录保护：防误删，限制指定目录的读取、覆盖与删除；隐私保护：限制截屏、录屏、摄像头和麦克风访问；系统保护：约束进程、服务、注册表及桌面干扰。FinShield 首次启用需下载原生组件并经 Windows…",
-      "version": "0.11.84",
-      "publishedAt": "2026-12-01T01:25:58.000Z"
+      "name": "dsh-browser-use-automation",
+      "title": "laoyingfuhuole/dsh-browser-use-automation",
+      "url": "https://awesome-dsh-plugin.com/p/laoyingfuhuole/dsh-browser-use-automation/",
+      "repo": "https://github.com/laoyingfuhuole/dsh-browser-use-automation",
+      "category": "browser",
+      "description": "完全后台静默运行的浏览器自动化：每个对话一个离屏浏览器窗口，提供真实 CDP 输入与截图，像 headless 一样工作却不抢焦点、不弹窗。基于 Electron 运行，cookie 保存在持久化的用户数据目录里，登录过的页面在之后的会话里仍保持登录。",
+      "version": "0.9.0",
+      "publishedAt": "2026-12-02T01:39:40.000Z"
     },
     {
-      "name": "dsh-niuma-timer",
-      "title": "yzzshanyin-rgb/dsh-niuma-timer",
-      "url": "https://awesome-dsh-plugin.com/p/yzzshanyin-rgb/dsh-niuma-timer/",
-      "repo": "https://github.com/yzzshanyin-rgb/dsh-niuma-timer",
-      "category": "ui",
-      "description": "挂在 DSH 输入框下方的「牛马费用计时器」手帐小卡——填好到手月薪与上下班时间，按当前薪资和已经过的计划工时估算今天与本月的大概收入（是估算，不是工资条）。内置极简/完整/趣味三种单行方案与按字段开关、隐藏全部金额只看进度、可按月浏览并多选批量调整工作日与休息日的工作日历、只读的今日时间轴、带面板状态与测试按钮的下班…",
-      "version": "1.8.1",
-      "publishedAt": "2026-12-01T01:22:27.000Z"
+      "name": "dsh-pulse-overview",
+      "title": "Aliuyanfeng/dsh-pulse",
+      "url": "https://awesome-dsh-plugin.com/p/Aliuyanfeng/dsh-pulse/",
+      "repo": "https://github.com/Aliuyanfeng/dsh-pulse",
+      "category": "usage",
+      "description": "会话欢迎页的活动概览与活跃度热力图：八项指标（会话数、消息数、总 Token、活跃天数、当前与最长连续、活跃时段、常用模型），支持全部／365／30／7 天四个范围；下方是最近一年的每日网格，可在会话数与 Token 用量间切换，另把 Token 总量折算成「相当于多少部书」。全部在本地从会话文件推导，不解析对话正文。…",
+      "version": "0.3.4",
+      "publishedAt": "2026-12-02T01:38:19.000Z"
     },
     {
-      "name": "@lylgj/dsh-remote-suite",
-      "title": "Lylgj/dsh-remote-suite",
-      "url": "https://awesome-dsh-plugin.com/p/Lylgj/dsh-remote-suite/",
-      "repo": "https://github.com/Lylgj/dsh-remote-suite",
+      "name": "@sputnikzaychik/dsh-qq-bot",
+      "title": "dsh-qq-bot",
+      "url": "https://awesome-dsh-plugin.com/p/arrow1031-dev/dsh-qq-bot/",
+      "repo": "https://github.com/arrow1031-dev/dsh-qq-bot",
       "category": "remote",
-      "description": "本机、WSL、SSH、Docker 工作区统一到一个列表，右侧栏的文件与终端面板由本插件接管，并提供统一的 remote 工具。",
-      "version": "0.1.7",
-      "publishedAt": "2026-12-01T01:19:13.000Z"
+      "description": "把 DeepSeek Harness 接到 QQ。支持 OneBot 11/12、Satori、Milky 与 QQ 官方机器人接口，群聊和私聊各有一条独立会话；内置九个工具：群管理、聊天记录与图片理解、联网搜索、网页抓取、图片反搜、生图等，另有按间隔自主接话的主动发言（判断与发言可分用两个模型）。模型、代理、白名单等…",
+      "version": "0.14.4",
+      "publishedAt": "2026-12-02T01:38:18.000Z"
     },
     {
-      "name": "@iridensity_gray/dsh-session-notify",
-      "title": "IridensityGray/dsh-session-notify",
-      "url": "https://awesome-dsh-plugin.com/p/IridensityGray/dsh-session-notify/",
-      "repo": "https://github.com/IridensityGray/dsh-session-notify",
-      "category": "notify",
-      "description": "会话暂停或结束时提醒你：Windows 通知、提示音和可点击的屏幕卡片。",
-      "version": "2.0.1",
-      "publishedAt": "2026-12-01T01:17:35.000Z"
-    },
-    {
-      "name": "dsh-codearts",
-      "title": "elegant01/dsh-codearts",
-      "url": "https://awesome-dsh-plugin.com/p/elegant01/dsh-codearts/",
-      "repo": "https://github.com/elegant01/dsh-codearts",
-      "category": "model",
-      "description": "把华为云 CodeArts 接入 DeepSeek Harness：内置华为云 OAuth2 登录（PKCE + DPoP），也支持粘贴 token；登录后即可在 DSH 对话窗口使用 CodeArts 提供的模型。积分余额、即将过期额度与每日签到读 CodeArts 自己的积分接口，请求数与 token…",
-      "version": "1.4.17",
-      "publishedAt": "2026-12-01T01:16:34.000Z"
-    },
-    {
-      "name": "dsh-daily-token",
-      "title": "cwett00865/dsh-daily-token",
-      "url": "https://awesome-dsh-plugin.com/p/cwett00865/dsh-daily-token/",
-      "repo": "https://github.com/cwett00865/dsh-daily-token",
-      "category": "usage",
-      "description": "在 DSH 侧边栏显示每日 Token 用量和实时生成速度（估算）。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。",
-      "version": "1.3.0",
-      "publishedAt": "2026-12-01T01:13:54.000Z"
-    },
-    {
-      "name": "dsh-hello84",
-      "title": "xiaomao361/dsh-hello84",
-      "url": "https://awesome-dsh-plugin.com/p/xiaomao361/dsh-hello84/",
-      "repo": "https://github.com/xiaomao361/dsh-hello84",
-      "category": "ui",
-      "description": "在 DeepSeek Harness 角落养一台显示任务状态的 1984 Macintosh。Mini DSH 副脑和 InnerLife 思绪支持 OpenAI 与 Anthropic 接口，中英文控制面板可调节屏幕色调和环境音。内置翻页便签、会话 Markdown/PNG 导出及 60 秒呼吸练习。",
-      "version": "0.4.0",
-      "publishedAt": "2026-12-01T01:11:52.000Z"
-    },
-    {
-      "name": "dsh-context",
-      "title": "bowenliang123/dsh-context",
-      "url": "https://awesome-dsh-plugin.com/p/bowenliang123/dsh-context/",
-      "repo": "https://github.com/bowenliang123/dsh-context",
-      "category": "usage",
-      "description": "DSH 上下文洞察面板：Context 仪表盘 + /context命令 + Context 浏览器，查看 Context的分类组成、内容详情、演进趋势、压缩/注入事件、统计等一站式 Context 全生命周期管理。",
-      "version": "0.90.0",
-      "publishedAt": "2026-12-01T01:10:39.000Z"
-    },
-    {
-      "name": "dsh-quadrant-todo",
-      "title": "ZIYE-JK/dsh-quadrant-todo",
-      "url": "https://awesome-dsh-plugin.com/p/ZIYE-JK/dsh-quadrant-todo/",
-      "repo": "https://github.com/ZIYE-JK/dsh-quadrant-todo",
-      "category": "workflow",
-      "description": "DSH 侧栏的四象限待办管理器，带月/周日历视图、周期完成率统计、系统通知与飞书通知（飞书需已装 DSH 飞书集成），以及中国法定工作日和艾宾浩斯记忆曲线等重复规则。基于 Natte/dsh-sidebar-todo 0.2.3 大幅改写；不要与上游同装——两者注册同一个 /todo/api 路由并共用同一份…",
-      "version": "1.8.3",
-      "publishedAt": "2026-12-01T01:07:44.000Z"
-    },
-    {
-      "name": "deepseek-servant",
-      "title": "Tests4gptplay/deepseek-servant",
-      "url": "https://awesome-dsh-plugin.com/p/Tests4gptplay/deepseek-servant/",
-      "repo": "https://github.com/Tests4gptplay/deepseek-servant",
-      "category": "agi",
-      "description": "DSH 自主 AI 助理与多 Agent 协作：通过前台对话明确目标，后台规划、多 Worker 执行与结果验收，支持暂停接续、故障恢复、任务历史与成果记录、工作记忆和技能积累，提供标准本地模式及可选的实验性私有 Git 协作。",
-      "version": "0.6.0",
-      "publishedAt": "2026-12-01T01:06:02.000Z"
+      "name": "dsh-d365-kit",
+      "title": "iTanzhao/dsh-d365-kit",
+      "url": "https://awesome-dsh-plugin.com/p/iTanzhao/dsh-d365-kit/",
+      "repo": "https://github.com/iTanzhao/dsh-d365-kit",
+      "category": "tools",
+      "description": "面向 Dynamics 365 CE / Dataverse 的 DSH 工具箱：15 个工具，支持跨环境查询元数据与解决方案层、快照与差异、字段影响面反查、迁移风险评估、GitLab MR 检查、契约漂移、环境健康，以及需人工确认的元数据写入。",
+      "version": "0.45.0",
+      "publishedAt": "2026-12-02T01:35:40.000Z"
     }
   ]
 }
