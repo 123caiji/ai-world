@@ -40,16 +40,16 @@
 | 订阅（RSS 2.0，热度前 40 条） | [`feed.xml`](https://123caiji.github.io/ai-world/feed.xml) |
 
 <!-- RADAR:START -->
-**最近一次采集**：2026/12/3 02:58:21 · 库内 900 条 · 本轮新增 496 条 · 数据源 59/59 正常（另有 2 个待配置凭据）
+**最近一次采集**：2026/12/3 05:43:57 · 库内 900 条 · 本轮新增 489 条 · 数据源 59/59 正常（另有 2 个待配置凭据）
 
 | 热度 | 条目 | 来源 |
 | ---: | --- | --- |
-| 203 | [ollama/ollama 涨 120 星](https://github.com/ollama/ollama) | GitHub 涨星榜 |
 | 202 | [google-labs-code/stitch-skills · 今日 +399 ⭐](https://github.com/google-labs-code/stitch-skills) | GitHub 每日趋势 |
-| 196 | [openvinotoolkit/openvino · 今日 +157 ⭐](https://github.com/openvinotoolkit/openvino) | GitHub 每日趋势 |
 | 196 | [zhouxiaoka/autoclip · 今日 +793 ⭐](https://github.com/zhouxiaoka/autoclip) | GitHub 每日趋势 |
-| 194 | [deepseek-ai/deepseek-harness 涨 425 星](https://github.com/deepseek-ai/deepseek-harness) | GitHub 涨星榜 |
-| 190 | [HKUDS/CLI-Anything · 今日 +578 ⭐](https://github.com/HKUDS/CLI-Anything) | GitHub 每日趋势 |
+| 194 | [deepseek-ai/deepseek-harness 涨 441 星](https://github.com/deepseek-ai/deepseek-harness) | GitHub 涨星榜 |
+| 191 | [ollama/ollama 涨 122 星](https://github.com/ollama/ollama) | GitHub 涨星榜 |
+| 184 | [openvinotoolkit/openvino · 今日 +157 ⭐](https://github.com/openvinotoolkit/openvino) | GitHub 每日趋势 |
+| 178 | [HKUDS/CLI-Anything · 今日 +578 ⭐](https://github.com/HKUDS/CLI-Anything) | GitHub 每日趋势 |
 <!-- RADAR:END -->
 
 ## 一条情报长什么样
