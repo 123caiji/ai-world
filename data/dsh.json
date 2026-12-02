@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T16:12:05.588Z",
-  "total": 7513,
+  "generatedAt": "2026-12-02T18:58:06.437Z",
+  "total": 7509,
   "newCount": 0,
   "firstRun": false,
   "categories": [
@@ -26,7 +26,7 @@
     },
     {
       "name": "model",
-      "count": 394
+      "count": 393
     },
     {
       "name": "usage",
@@ -46,11 +46,11 @@
     },
     {
       "name": "skill",
-      "count": 231
+      "count": 229
     },
     {
       "name": "notify",
-      "count": 225
+      "count": 224
     },
     {
       "name": "fun",
@@ -98,7 +98,7 @@
       "url": "https://awesome-dsh-plugin.com/p/qiuzhenchao/hgdb-convert-studio/",
       "repo": "https://github.com/qiuzhenchao/hgdb-convert-studio",
       "category": "tools",
-      "description": "把 Oracle 与 MySQL 的数据库对象按本地规则转换为瀚高 HGDB V9 可执行 SQL，SQL Server 走智能体改写。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。",
+      "description": "数据库迁移工具：把其他数据库（例如 Oracle、MySQL 等）的建表脚本、DDL、PL/SQL、视图、存储过程、函数、触发器与包转换为瀚高 HGDB V9 或 PostgreSQL 可执行 SQL，可规则化的改写由本地规则完成，需要语义判断的交给智能体。",
       "version": "1.0.5",
       "publishedAt": "2026-12-02T02:32:03.000Z"
     },
@@ -168,7 +168,7 @@
       "url": "https://awesome-dsh-plugin.com/p/DGcoin0415/dsh-soul-seed/",
       "repo": "https://github.com/DGcoin0415/dsh-soul-seed",
       "category": "identity",
-      "description": "给 DSH 里的 AI 装上人设、心情、长期记忆和按人账本，并支持把整套灵魂打包迁移到另一台机器。",
+      "description": "给 DSH 里的 AI 装上人设、心情、长期记忆和按人账本，另附上下文省钱工具、主动推送、自检和鱼世界模拟。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。",
       "version": "0.19.3",
       "publishedAt": "2026-12-02T02:24:04.000Z"
     },
@@ -248,7 +248,7 @@
       "url": "https://awesome-dsh-plugin.com/p/loyalchiiina/dsh-sidebar-media-player/",
       "repo": "https://github.com/loyalchiiina/dsh-sidebar-media-player",
       "category": "ui",
-      "description": "把音视频播放器搬进 DSH 侧边栏：视频（mp4/webm/mov/m4v/ogv）与音频（mp3/wav/flac/ogg/opus/m4a/aac）在侧边栏页签里打开，自动加载同名字幕、进度条可拖动；面板分 QQ音乐 与本地音乐两个页签，上方是唱盘、实时频谱（完整柱状）、音准读数（音名、频率、音分）与歌词，有逐字时…",
+      "description": "把音视频播放器搬进 DSH 侧边栏：视频（mp4/webm/mov/m4v/ogv）与音频（mp3/wav/flac/ogg/opus/m4a/aac）在侧边栏页签里打开，自动加载同名字幕、进度条可拖动（整文件 Blob，桌面端外壳剥掉 content-length 也照样能拖）；面板分 QQ音乐…",
       "version": "1.1.0",
       "publishedAt": "2026-12-02T02:12:01.000Z"
     },
@@ -301,16 +301,6 @@
       "description": "以 DSH 插件形式运行的 AI 路由网关。侧边栏新增「路由系统」面板管理供应商、账号池、回退组合与 API 密钥，并在 http://localhost:3080/v1 提供 OpenAI 兼容端点。",
       "version": "0.4.11",
       "publishedAt": "2026-12-02T02:10:35.000Z"
-    },
-    {
-      "name": "@nz_in_dva/dsh-conch",
-      "title": "4Nz/dsh-agent-relay",
-      "url": "https://awesome-dsh-plugin.com/p/4Nz/dsh-agent-relay/",
-      "repo": "https://github.com/4Nz/dsh-agent-relay",
-      "category": "notify",
-      "description": "大肥鱼吹响海螺 🐚，Claude Code、Codex、Antigravity 应声浮出水面——消息是回声，进度是吐泡，任务接力一浪推一浪。",
-      "version": "0.3.1",
-      "publishedAt": "2026-12-02T02:05:14.000Z"
     },
     {
       "name": "dsh-codearts-dock",
@@ -418,7 +408,7 @@
       "url": "https://awesome-dsh-plugin.com/p/linhut/gongwen-skill/",
       "repo": "https://github.com/linhut/gongwen-skill",
       "category": "skill",
-      "description": "中文公文全流程处理工具：GB/T 9704 格式检查、自动修复、内容修订（红色标注+删除线）、模板生成、Markdown 转公文、版头/版记/页码注入，覆盖通知/请示/报告/函/会议纪要等 24 类公文。",
+      "description": "中文公文全流程处理工具：GB/T 9704 格式检查、自动修复、内容修订（红色标注+删除线）、模板生成、Markdown 转公文、版头/版记/页码注入、样式学习、事实核验、大模型润色与字体嵌入，覆盖通知/请示/报告/函/会议纪要等 27 类公文。",
       "version": "2.24.0",
       "publishedAt": "2026-12-02T01:39:42.000Z"
     },
@@ -438,7 +428,7 @@
       "url": "https://awesome-dsh-plugin.com/p/Aliuyanfeng/dsh-pulse/",
       "repo": "https://github.com/Aliuyanfeng/dsh-pulse",
       "category": "usage",
-      "description": "会话欢迎页的活动概览与活跃度热力图：八项指标（会话数、消息数、总 Token、活跃天数、当前与最长连续、活跃时段、常用模型），支持全部／365／30／7 天四个范围；下方是最近一年的每日网格，可在会话数与 Token 用量间切换，另把 Token 总量折算成「相当于多少部书」。全部在本地从会话文件推导，不解析对话正文。…",
+      "description": "会话欢迎页的活动概览与活跃度热力图：八项指标（会话数、消息数、总 Token、活跃天数、当前与最长连续、活跃时段、常用模型），支持全部／365／30／7 天四个范围；下方是最近一年的每日网格，可在会话数与 Token 用量间切换，另把 Token 总量折算成「相当于多少部书」。全部在本地从会话文件推导，不解析对话正文。",
       "version": "0.3.4",
       "publishedAt": "2026-12-02T01:38:19.000Z"
     },
@@ -461,6 +451,16 @@
       "description": "面向 Dynamics 365 CE / Dataverse 的 DSH 工具箱：15 个工具，支持跨环境查询元数据与解决方案层、快照与差异、字段影响面反查、迁移风险评估、GitLab MR 检查、契约漂移、环境健康，以及需人工确认的元数据写入。",
       "version": "0.45.0",
       "publishedAt": "2026-12-02T01:35:40.000Z"
+    },
+    {
+      "name": "@morgan9668/dsh-llm-gateway",
+      "title": "pinb9668/dsh-llm-gateway",
+      "url": "https://awesome-dsh-plugin.com/p/pinb9668/dsh-llm-gateway/",
+      "repo": "https://github.com/pinb9668/dsh-llm-gateway",
+      "category": "notify",
+      "description": "把 DSH 里已注册的每个模型用本机 OpenAI 兼容端点（Chat Completions 与 Responses）暴露给 Codex、ChatGPT 桌面端和任何 OpenAI SDK，并在任务结束时把概要、耗时与 token 消耗推送到飞书、钉钉或企业微信群机器人，也可以只让 DSH…",
+      "version": "1.9.9",
+      "publishedAt": "2026-12-02T01:26:56.000Z"
     }
   ]
 }
