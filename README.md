@@ -40,16 +40,16 @@
 | 订阅（RSS 2.0，热度前 40 条） | [`feed.xml`](https://123caiji.github.io/ai-world/feed.xml) |
 
 <!-- RADAR:START -->
-**最近一次采集**：2026/12/4 03:51:57 · 库内 900 条 · 本轮新增 506 条 · 数据源 59/59 正常（另有 2 个待配置凭据）
+**最近一次采集**：2026/12/4 06:38:28 · 库内 900 条 · 本轮新增 496 条 · 数据源 58/59 正常（另有 2 个待配置凭据）
 
 | 热度 | 条目 | 来源 |
 | ---: | --- | --- |
 | 204 | [google-labs-code/stitch-skills · 今日 +493 ⭐](https://github.com/google-labs-code/stitch-skills) | GitHub 每日趋势 |
 | 196 | [zhouxiaoka/autoclip · 今日 +702 ⭐](https://github.com/zhouxiaoka/autoclip) | GitHub 每日趋势 |
-| 194 | [deepseek-ai/deepseek-harness 涨 427 星](https://github.com/deepseek-ai/deepseek-harness) | GitHub 涨星榜 |
+| 194 | [deepseek-ai/deepseek-harness 涨 422 星](https://github.com/deepseek-ai/deepseek-harness) | GitHub 涨星榜 |
 | 191 | [ollama/ollama 涨 123 星](https://github.com/ollama/ollama) | GitHub 涨星榜 |
-| 190 | [firecrawl/firecrawl · 今日 +969 ⭐](https://github.com/firecrawl/firecrawl) | GitHub 每日趋势 |
 | 182 | [openvinotoolkit/openvino · 今日 +128 ⭐](https://github.com/openvinotoolkit/openvino) | GitHub 每日趋势 |
+| 178 | [firecrawl/firecrawl · 今日 +969 ⭐](https://github.com/firecrawl/firecrawl) | GitHub 每日趋势 |
 <!-- RADAR:END -->
 
 ## 一条情报长什么样
