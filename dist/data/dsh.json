@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-03T17:06:08.331Z",
-  "total": 7585,
+  "generatedAt": "2026-12-03T19:51:43.477Z",
+  "total": 7583,
   "newCount": 0,
   "firstRun": false,
   "categories": [
@@ -10,11 +10,11 @@
     },
     {
       "name": "tools",
-      "count": 1226
+      "count": 1227
     },
     {
       "name": "session",
-      "count": 593
+      "count": 592
     },
     {
       "name": "workflow",
@@ -22,7 +22,7 @@
     },
     {
       "name": "dev",
-      "count": 428
+      "count": 429
     },
     {
       "name": "model",
@@ -38,7 +38,7 @@
     },
     {
       "name": "remote",
-      "count": 242
+      "count": 240
     },
     {
       "name": "theme",
@@ -108,7 +108,7 @@
       "url": "https://awesome-dsh-plugin.com/p/chenkai2/dsh-decision-dingtalk/",
       "repo": "https://github.com/chenkai2/dsh-decision-dingtalk",
       "category": "notify",
-      "description": "把任意 DSH 会话正在等待的决策（工具审批、计划评审、提问，以及写在正文里的「待确认」）推到钉钉，群里回一句即可裁决；工作台与钉钉两边都能答，谁先答算谁。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。",
+      "description": "把任意 DSH 会话正在等待的决策（工具审批、计划评审、提问，以及写在正文里的「待确认」）推到钉钉，群里回一句即可裁决；工作台与钉钉两边都能答，谁先答算谁。",
       "version": "0.4.2",
       "publishedAt": "2026-12-03T02:43:03.000Z"
     },
@@ -203,16 +203,6 @@
       "publishedAt": "2026-12-03T02:27:14.000Z"
     },
     {
-      "name": "dsh-plugin-chat-rewind",
-      "title": "Yestardays/dsh-plugin-chat-rewind",
-      "url": "https://awesome-dsh-plugin.com/p/Yestardays/dsh-plugin-chat-rewind/",
-      "repo": "https://github.com/Yestardays/dsh-plugin-chat-rewind",
-      "category": "session",
-      "description": "回答生成时就能修改最近一条指令，一起回溯主聊天和参与本轮的子助手。如果 DSH 在下一步才读到追问，还可以单独修改追问，保留先前的回答和工具结果。支持 macOS、Linux 和 Windows x64（本地 NTFS）。",
-      "version": "0.7.0",
-      "publishedAt": "2026-12-03T02:26:28.000Z"
-    },
-    {
       "name": "dsh-geek-workbench-ui",
       "title": "heartacker/dsh-geek-workbench-ui",
       "url": "https://awesome-dsh-plugin.com/p/heartacker/dsh-geek-workbench-ui/",
@@ -298,7 +288,7 @@
       "url": "https://awesome-dsh-plugin.com/p/wjw1-Evan/dsh-provider-usage/",
       "repo": "https://github.com/wjw1-Evan/dsh-provider-usage",
       "category": "usage",
-      "description": "一个可折叠的侧边栏组件，纵向堆叠 OpenCode GO、Command Code 与 GLM Code Plan 的套餐窗口，含重置倒计时、充值余额、插件设置页和 /provider-usage 命令。",
+      "description": "一屏查看 OpenCode GO、Command Code 与 GLM Code Plan 的套餐用量与余额：既是 DSH 侧边栏组件，也是独立的 macOS 桌面面板——可悬浮在窗口上方或贴在桌面、登录时自动启动，DSH 关闭后仍会刷新。",
       "version": "0.9.0",
       "publishedAt": "2026-12-03T02:07:44.000Z"
     },
@@ -461,6 +451,16 @@
       "description": "把讯飞 Loomy 云端通道作为 OpenAI 兼容供应商接入 dsh-router，提供模型列表与流式对话补全。",
       "version": "0.2.2",
       "publishedAt": "2026-12-03T01:11:01.000Z"
+    },
+    {
+      "name": "dsh-code-audit",
+      "title": "mlf519/dsh-code-audit",
+      "url": "https://awesome-dsh-plugin.com/p/mlf519/dsh-code-audit/",
+      "repo": "https://github.com/mlf519/dsh-code-audit",
+      "category": "security",
+      "description": "DeepSeek Harness 代码审计插件：按所选提示词执行审计任务，跟踪漏洞与实时进度，导出包含 PoC 请求包的专业报告。",
+      "version": "0.6.5",
+      "publishedAt": "2026-12-03T01:07:50.000Z"
     }
   ]
 }
