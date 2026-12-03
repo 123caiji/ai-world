@@ -40,16 +40,16 @@
 | 订阅（RSS 2.0，热度前 40 条） | [`feed.xml`](https://123caiji.github.io/ai-world/feed.xml) |
 
 <!-- RADAR:START -->
-**最近一次采集**：2026/12/3 16:49:14 · 库内 900 条 · 本轮新增 530 条 · 数据源 56/59 正常（另有 2 个待配置凭据）
+**最近一次采集**：2026/12/3 19:34:51 · 库内 900 条 · 本轮新增 522 条 · 数据源 59/59 正常（另有 2 个待配置凭据）
 
 | 热度 | 条目 | 来源 |
 | ---: | --- | --- |
-| 202 | [google-labs-code/stitch-skills · 今日 +400 ⭐](https://github.com/google-labs-code/stitch-skills) | GitHub 每日趋势 |
-| 196 | [zhouxiaoka/autoclip · 今日 +790 ⭐](https://github.com/zhouxiaoka/autoclip) | GitHub 每日趋势 |
-| 193 | [deepseek-ai/deepseek-harness 涨 404 星](https://github.com/deepseek-ai/deepseek-harness) | GitHub 涨星榜 |
-| 192 | [ollama/ollama 涨 136 星](https://github.com/ollama/ollama) | GitHub 涨星榜 |
-| 184 | [openvinotoolkit/openvino · 今日 +157 ⭐](https://github.com/openvinotoolkit/openvino) | GitHub 每日趋势 |
-| 178 | [HKUDS/CLI-Anything · 今日 +577 ⭐](https://github.com/HKUDS/CLI-Anything) | GitHub 每日趋势 |
+| 204 | [google-labs-code/stitch-skills · 今日 +493 ⭐](https://github.com/google-labs-code/stitch-skills) | GitHub 每日趋势 |
+| 196 | [zhouxiaoka/autoclip · 今日 +702 ⭐](https://github.com/zhouxiaoka/autoclip) | GitHub 每日趋势 |
+| 193 | [deepseek-ai/deepseek-harness 涨 408 星](https://github.com/deepseek-ai/deepseek-harness) | GitHub 涨星榜 |
+| 192 | [ollama/ollama 涨 131 星](https://github.com/ollama/ollama) | GitHub 涨星榜 |
+| 187 | [Claude's Cryptography AI: Things Got Out of Control](https://www.youtube.com/watch?v=rQktQuQajV0) | YouTube · Two Minute Papers |
+| 182 | [openvinotoolkit/openvino · 今日 +128 ⭐](https://github.com/openvinotoolkit/openvino) | GitHub 每日趋势 |
 <!-- RADAR:END -->
 
 ## 一条情报长什么样
