@@ -40,15 +40,15 @@
 | 订阅（RSS 2.0，热度前 40 条） | [`feed.xml`](https://123caiji.github.io/ai-world/feed.xml) |
 
 <!-- RADAR:START -->
-**最近一次采集**：2026/12/6 08:21:17 · 库内 900 条 · 本轮新增 531 条 · 数据源 59/59 正常（另有 2 个待配置凭据）
+**最近一次采集**：2026/12/6 11:08:05 · 库内 900 条 · 本轮新增 550 条 · 数据源 59/59 正常（另有 2 个待配置凭据）
 
 | 热度 | 条目 | 来源 |
 | ---: | --- | --- |
 | 195 | [unslothai/unsloth · 今日 +181 ⭐](https://github.com/unslothai/unsloth) | GitHub 每日趋势 |
 | 193 | [Alishahryar1/free-claude-code · 今日 +397 ⭐](https://github.com/Alishahryar1/free-claude-code) | GitHub 每日趋势 |
-| 192 | [ollama/ollama 涨 133 星](https://github.com/ollama/ollama) | GitHub 涨星榜 |
+| 192 | [ollama/ollama 涨 130 星](https://github.com/ollama/ollama) | GitHub 涨星榜 |
 | 192 | [ChromeDevTools/chrome-devtools-mcp · 今日 +345 ⭐](https://github.com/ChromeDevTools/chrome-devtools-mcp) | GitHub 每日趋势 |
-| 190 | [deepseek-ai/deepseek-harness 涨 285 星](https://github.com/deepseek-ai/deepseek-harness) | GitHub 涨星榜 |
+| 190 | [deepseek-ai/deepseek-harness 涨 276 星](https://github.com/deepseek-ai/deepseek-harness) | GitHub 涨星榜 |
 | 190 | [mvanhorn/last30days-skill · 今日 +689 ⭐](https://github.com/mvanhorn/last30days-skill) | GitHub 每日趋势 |
 <!-- RADAR:END -->
 
