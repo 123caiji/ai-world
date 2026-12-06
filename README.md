@@ -40,7 +40,7 @@
 | 订阅（RSS 2.0，热度前 40 条） | [`feed.xml`](https://123caiji.github.io/ai-world/feed.xml) |
 
 <!-- RADAR:START -->
-**最近一次采集**：2026/12/7 03:42:29 · 库内 900 条 · 本轮新增 554 条 · 数据源 59/59 正常（另有 2 个待配置凭据）
+**最近一次采集**：2026/12/7 06:28:06 · 库内 900 条 · 本轮新增 560 条 · 数据源 59/59 正常（另有 2 个待配置凭据）
 
 | 热度 | 条目 | 来源 |
 | ---: | --- | --- |
@@ -48,8 +48,8 @@
 | 193 | [Alishahryar1/free-claude-code · 今日 +397 ⭐](https://github.com/Alishahryar1/free-claude-code) | GitHub 每日趋势 |
 | 193 | [ChromeDevTools/chrome-devtools-mcp · 今日 +405 ⭐](https://github.com/ChromeDevTools/chrome-devtools-mcp) | GitHub 每日趋势 |
 | 191 | [ollama/ollama 涨 121 星](https://github.com/ollama/ollama) | GitHub 涨星榜 |
-| 190 | [deepseek-ai/deepseek-harness 涨 292 星](https://github.com/deepseek-ai/deepseek-harness) | GitHub 涨星榜 |
-| 190 | [mvanhorn/last30days-skill · 今日 +689 ⭐](https://github.com/mvanhorn/last30days-skill) | GitHub 每日趋势 |
+| 190 | [deepseek-ai/deepseek-harness 涨 284 星](https://github.com/deepseek-ai/deepseek-harness) | GitHub 涨星榜 |
+| 185 | [jesdga95/basalt · 今日 +304 ⭐](https://github.com/jesdga95/basalt) | GitHub 每日趋势 |
 <!-- RADAR:END -->
 
 ## 一条情报长什么样

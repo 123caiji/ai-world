@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-06T19:41:47.927Z",
+  "generatedAt": "2026-12-06T22:27:31.408Z",
   "since": "2026-11-22",
   "newRepos": [
     {
       "full": "alesha-pro/llm.asm",
       "url": "https://github.com/alesha-pro/llm.asm",
       "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
-      "stars": 6336,
+      "stars": 6366,
       "language": "Assembly",
       "createdAt": "2026-11-25T07:28:51Z",
       "pushedAt": "2026-12-06T13:06:08Z",
@@ -23,7 +23,7 @@
       "full": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
       "url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
       "description": "Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.",
-      "stars": 660,
+      "stars": 671,
       "language": "Python",
       "createdAt": "2026-11-24T02:39:01Z",
       "pushedAt": "2026-11-24T11:13:51Z",
@@ -57,7 +57,7 @@
       "full": "Oathbreaker-AI/oathburn",
       "url": "https://github.com/Oathbreaker-AI/oathburn",
       "description": "Make abliterated models: automatic abliteration and refusal removal for LLMs. A maintained fork of Heretic, by Oathbreaker.",
-      "stars": 297,
+      "stars": 305,
       "language": "Python",
       "createdAt": "2026-11-28T22:02:02Z",
       "pushedAt": "2026-12-05T19:55:55Z",
@@ -77,7 +77,7 @@
       "stars": 255,
       "language": "C++",
       "createdAt": "2026-11-23T08:48:17Z",
-      "pushedAt": "2026-12-06T18:10:30Z",
+      "pushedAt": "2026-12-06T22:26:49Z",
       "topics": [
         "anthropic-api",
         "cpp",
@@ -122,6 +122,23 @@
       ]
     },
     {
+      "full": "EL4CTEO/rust-blender-mcp",
+      "url": "https://github.com/EL4CTEO/rust-blender-mcp",
+      "description": "Blender MCP, in Rust. 20x faster tool calls.",
+      "stars": 177,
+      "language": "Rust",
+      "createdAt": "2026-12-03T19:33:16Z",
+      "pushedAt": "2026-12-05T22:45:04Z",
+      "topics": [
+        "3d",
+        "3d-modeling",
+        "ai-agents",
+        "blender",
+        "blender-addon",
+        "claude"
+      ]
+    },
+    {
       "full": "duzhenxun/pop-agent",
       "url": "https://github.com/duzhenxun/pop-agent",
       "description": "PopAgent local web UI for your coding agents: watch the reasoning stream, cut in with a correction mid-turn, manage models and tools. Works with pi, Codex, Claude Code, OpenCode and DSH. Sessions stay the engine's own files — no database, no account.",
@@ -145,7 +162,7 @@
       "stars": 163,
       "language": "HTML",
       "createdAt": "2026-11-26T21:37:37Z",
-      "pushedAt": "2026-12-06T14:03:39Z",
+      "pushedAt": "2026-12-06T22:09:06Z",
       "topics": [
         "ai",
         "ai-agent",
@@ -153,23 +170,6 @@
         "ai-tools",
         "claude-code",
         "claude-skills"
-      ]
-    },
-    {
-      "full": "Ndarrr07/pro-llm-api-hub",
-      "url": "https://github.com/Ndarrr07/pro-llm-api-hub",
-      "description": "Pro LLM API Hub: Structured Dataset of Large Language Model Interfaces",
-      "stars": 162,
-      "language": "HTML",
-      "createdAt": "2026-11-26T23:24:29Z",
-      "pushedAt": "2026-12-06T11:29:45Z",
-      "topics": [
-        "ai-api",
-        "api-list",
-        "awesome-list",
-        "dataset",
-        "free-api",
-        "free-apis"
       ]
     },
     {
@@ -196,7 +196,7 @@
       "stars": 160,
       "language": "HTML",
       "createdAt": "2026-11-26T19:49:58Z",
-      "pushedAt": "2026-12-06T14:13:08Z",
+      "pushedAt": "2026-12-06T22:11:42Z",
       "topics": [
         "ai",
         "ai-art",
@@ -210,10 +210,10 @@
       "full": "mrnote-ai/MRNote",
       "url": "https://github.com/mrnote-ai/MRNote",
       "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
-      "stars": 144,
+      "stars": 153,
       "language": "TypeScript",
       "createdAt": "2026-12-02T12:46:30Z",
-      "pushedAt": "2026-12-06T18:03:41Z",
+      "pushedAt": "2026-12-06T21:38:53Z",
       "topics": [
         "ai",
         "app",
@@ -247,7 +247,7 @@
       "stars": 120,
       "language": "HTML",
       "createdAt": "2026-11-30T18:41:15Z",
-      "pushedAt": "2026-12-06T12:55:43Z",
+      "pushedAt": "2026-12-06T21:07:16Z",
       "topics": [
         "ai",
         "ai-video",
@@ -261,7 +261,7 @@
       "full": "wrong-nebula/forma",
       "url": "https://github.com/wrong-nebula/forma",
       "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-      "stars": 11037,
+      "stars": 11130,
       "language": "Rust",
       "createdAt": "2026-12-02T18:09:07Z",
       "pushedAt": "2026-12-06T19:17:18Z",
@@ -278,10 +278,10 @@
       "full": "nexu-io/opengame",
       "url": "https://github.com/nexu-io/opengame",
       "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
-      "stars": 5803,
+      "stars": 5807,
       "language": "TypeScript",
       "createdAt": "2026-11-25T10:35:45Z",
-      "pushedAt": "2026-12-06T15:22:47Z",
+      "pushedAt": "2026-12-06T20:28:18Z",
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -295,7 +295,7 @@
       "full": "sherwinvishesh/clara",
       "url": "https://github.com/sherwinvishesh/clara",
       "description": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
-      "stars": 973,
+      "stars": 972,
       "language": "TypeScript",
       "createdAt": "2026-11-26T23:46:06Z",
       "pushedAt": "2026-12-04T18:45:44Z",
@@ -329,7 +329,7 @@
       "full": "lumtekvn/lumreels",
       "url": "https://github.com/lumtekvn/lumreels",
       "description": "Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. MCP, CLI and REST for AI agents.",
-      "stars": 571,
+      "stars": 572,
       "language": "JavaScript",
       "createdAt": "2026-11-27T17:34:40Z",
       "pushedAt": "2026-12-03T08:18:07Z",
@@ -346,7 +346,7 @@
       "full": "itsthecsguy/ratchet",
       "url": "https://github.com/itsthecsguy/ratchet",
       "description": "Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses.",
-      "stars": 460,
+      "stars": 461,
       "language": "Rust",
       "createdAt": "2026-11-28T03:22:29Z",
       "pushedAt": "2026-12-02T23:56:32Z",
@@ -363,7 +363,7 @@
       "full": "matheusmongarde/garimpo",
       "url": "https://github.com/matheusmongarde/garimpo",
       "description": "Prospecção open source do Google Maps ao Pix: acha negócios no Maps, gera um site-prévia com o nome de cada um, conversa no WhatsApp e cobra por Pix, Mercado Pago ou Stripe. Pagou, fecha sozinho. Roda no seu PC, VPS ou Vercel, com API para agentes (Claude Code, Codex, n8n).",
-      "stars": 449,
+      "stars": 452,
       "language": "TypeScript",
       "createdAt": "2026-11-24T23:58:18Z",
       "pushedAt": "2026-12-05T19:19:25Z",
@@ -380,7 +380,7 @@
       "full": "CybeDefend/cybedefend",
       "url": "https://github.com/CybeDefend/cybedefend",
       "description": "Agentic ASPM, the open source Snyk alternative. A full security audit in one command",
-      "stars": 404,
+      "stars": 414,
       "language": "TypeScript",
       "createdAt": "2026-11-23T15:36:06Z",
       "pushedAt": "2026-12-01T15:20:22Z",
@@ -397,7 +397,7 @@
       "full": "matheusmongarde/zapflow",
       "url": "https://github.com/matheusmongarde/zapflow",
       "description": "🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS.",
-      "stars": 398,
+      "stars": 401,
       "language": "JavaScript",
       "createdAt": "2026-12-02T01:45:35Z",
       "pushedAt": "2026-12-05T00:25:45Z",
@@ -414,7 +414,7 @@
       "full": "meka-im/google-trends-for-agent",
       "url": "https://github.com/meka-im/google-trends-for-agent",
       "description": "Open-source (MIT) pytrends alternative for AI agents, CLI & MCP — calibrated daily search volume via 59 Google Ads anchors",
-      "stars": 313,
+      "stars": 317,
       "language": "TypeScript",
       "createdAt": "2026-11-25T12:20:21Z",
       "pushedAt": "2026-12-05T12:59:55Z",
@@ -431,10 +431,10 @@
       "full": "eust-w/open-robotics-plugin",
       "url": "https://github.com/eust-w/open-robotics-plugin",
       "description": "Robotics agent skills (MuJoCo, perception, planning, sim2real, bring-up) for Claude Code, Antigravity, Codex, Gemini CLI, Cursor and more. Adapted from google-deepmind/robotics-antigravity-plugin (Apache-2.0).",
-      "stars": 298,
+      "stars": 301,
       "language": "Python",
       "createdAt": "2026-11-25T17:42:27Z",
-      "pushedAt": "2026-11-30T09:56:55Z",
+      "pushedAt": "2026-12-06T22:24:19Z",
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -448,7 +448,7 @@
       "full": "sol1560/Captae",
       "url": "https://github.com/sol1560/Captae",
       "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
-      "stars": 2077,
+      "stars": 2078,
       "language": "Rust",
       "createdAt": "2026-11-26T17:28:47Z",
       "pushedAt": "2026-12-03T00:24:39Z",
@@ -465,7 +465,7 @@
       "full": "ankurmans/caldrin-search-oss",
       "url": "https://github.com/ankurmans/caldrin-search-oss",
       "description": "SEO and AI-visibility platform with an MCP server. Self-host on Cloudflare with your own provider keys.",
-      "stars": 506,
+      "stars": 510,
       "language": "TypeScript",
       "createdAt": "2026-11-25T06:18:10Z",
       "pushedAt": "2026-12-03T16:33:08Z",
@@ -482,7 +482,7 @@
       "full": "andrewngcanton-gif/MCP-SuperAssistant-G",
       "url": "https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G",
       "description": "Turn Gemini Web & Google AI Studio into a local coding agent via MCP — read/edit local projects, run commands, and loop tool calls automatically. Enhanced MCP SuperAssistant fork with WebCodex & RTK support.",
-      "stars": 486,
+      "stars": 494,
       "language": "TypeScript",
       "createdAt": "2026-11-25T00:19:47Z",
       "pushedAt": "2026-12-04T08:00:22Z",
@@ -499,7 +499,7 @@
       "full": "xintu1314/screenbench",
       "url": "https://github.com/xintu1314/screenbench",
       "description": "Multi-Screen UI Design Systems & Local MCP Visual Workbench for Claude Code, Cursor, Codex & Antigravity.",
-      "stars": 268,
+      "stars": 269,
       "language": "HTML",
       "createdAt": "2026-11-30T14:56:27Z",
       "pushedAt": "2026-12-05T02:52:15Z",
@@ -519,7 +519,7 @@
       "stars": 163,
       "language": "HTML",
       "createdAt": "2026-11-26T21:28:00Z",
-      "pushedAt": "2026-12-06T14:03:56Z",
+      "pushedAt": "2026-12-06T22:09:54Z",
       "topics": [
         "accessibility",
         "hearing-assistance",
@@ -570,7 +570,7 @@
       "stars": 45,
       "language": "Go",
       "createdAt": "2026-12-02T21:16:18Z",
-      "pushedAt": "2026-12-06T19:34:30Z",
+      "pushedAt": "2026-12-06T22:25:48Z",
       "topics": [
         "agent-memory",
         "ai-agents",
@@ -584,10 +584,10 @@
       "full": "Mikiyas-Meles-Assefa/opensourcebook",
       "url": "https://github.com/Mikiyas-Meles-Assefa/opensourcebook",
       "description": "The open-source NotebookLM alternative with explainer videos. Turns your PDFs, notes, slides and links into drawn videos, guides, audio, quizzes and cited answers, on the AI plan you already have.",
-      "stars": 41,
+      "stars": 42,
       "language": "TypeScript",
       "createdAt": "2026-11-24T07:28:53Z",
-      "pushedAt": "2026-12-06T13:59:33Z",
+      "pushedAt": "2026-12-06T21:47:55Z",
       "topics": [
         "ai",
         "ai-agents",
@@ -601,7 +601,7 @@
       "full": "0xTaoZ/brain-recall",
       "url": "https://github.com/0xTaoZ/brain-recall",
       "description": "Raw-RAG memory framework for coding agents. Your agents forget; brain-recall remembers for all of them: Claude Code, Codex, Gemini CLI, OpenCode, Cursor. Any past answer in <1 ms with ~2k tokens instead of 56k; 17 → 28 of 29 past-work questions. CLI + MCP server, local, zero LLM calls: a lightweight alternative to Mem0 and claude-mem.",
-      "stars": 35,
+      "stars": 37,
       "language": "Python",
       "createdAt": "2026-12-04T22:14:52Z",
       "pushedAt": "2026-12-06T12:59:12Z",
@@ -618,7 +618,7 @@
       "full": "846652073ab-eng/agent-event-hooks",
       "url": "https://github.com/846652073ab-eng/agent-event-hooks",
       "description": "Event middleware for AI coding agents: hooks, guardrails, deferred triggers, refusal folding",
-      "stars": 87,
+      "stars": 88,
       "language": "JavaScript",
       "createdAt": "2026-12-02T13:22:59Z",
       "pushedAt": "2026-12-04T12:48:02Z",
@@ -653,9 +653,9 @@
     {
       "full": "deepseek-ai/deepseek-harness",
       "url": "https://github.com/deepseek-ai/deepseek-harness",
-      "stars": 291547,
-      "delta": 292,
-      "deltaSince": "2026-12-05T21:35:06.068Z",
+      "stars": 291563,
+      "delta": 284,
+      "deltaSince": "2026-12-06T00:20:44.707Z",
       "pushedAt": "2026-12-05T14:05:59Z",
       "description": "DeepSeek Harness: Everything is a Plugin.",
       "language": "TypeScript",
@@ -664,10 +664,10 @@
     {
       "full": "ggml-org/llama.cpp",
       "url": "https://github.com/ggml-org/llama.cpp",
-      "stars": 137906,
-      "delta": 320,
-      "deltaSince": "2026-12-05T21:35:06.068Z",
-      "pushedAt": "2026-12-06T19:33:23Z",
+      "stars": 137928,
+      "delta": 296,
+      "deltaSince": "2026-12-06T00:20:44.707Z",
+      "pushedAt": "2026-12-06T22:15:53Z",
       "description": "LLM inference in C/C++",
       "language": "C++",
       "mine": false
@@ -678,169 +678,169 @@
     {
       "topic": "llm",
       "full": "affaan-m/ECC",
-      "stars": 317611,
+      "stars": 317673,
       "url": "https://github.com/affaan-m/ECC"
     },
     {
       "topic": "llm",
       "full": "NousResearch/hermes-agent",
-      "stars": 268753,
+      "stars": 268768,
       "url": "https://github.com/NousResearch/hermes-agent"
     },
     {
       "topic": "llm",
       "full": "firecrawl/firecrawl",
-      "stars": 217525,
+      "stars": 217561,
       "url": "https://github.com/firecrawl/firecrawl"
     },
     {
       "topic": "llm",
       "full": "DietrichGebert/ponytail",
-      "stars": 205869,
+      "stars": 205913,
       "url": "https://github.com/DietrichGebert/ponytail"
     },
     {
       "topic": "llm",
       "full": "ollama/ollama",
-      "stars": 189369,
+      "stars": 189382,
       "url": "https://github.com/ollama/ollama"
     },
     {
       "topic": "llm",
       "full": "Significant-Gravitas/AutoGPT",
-      "stars": 188310,
+      "stars": 188313,
       "url": "https://github.com/Significant-Gravitas/AutoGPT"
     },
     {
       "topic": "ai-agents",
       "full": "affaan-m/ECC",
-      "stars": 317611,
+      "stars": 317673,
       "url": "https://github.com/affaan-m/ECC"
     },
     {
       "topic": "ai-agents",
       "full": "deepseek-ai/deepseek-harness",
-      "stars": 291547,
+      "stars": 291563,
       "url": "https://github.com/deepseek-ai/deepseek-harness"
     },
     {
       "topic": "ai-agents",
       "full": "NousResearch/hermes-agent",
-      "stars": 268753,
+      "stars": 268768,
       "url": "https://github.com/NousResearch/hermes-agent"
     },
     {
       "topic": "ai-agents",
       "full": "firecrawl/firecrawl",
-      "stars": 217525,
+      "stars": 217561,
       "url": "https://github.com/firecrawl/firecrawl"
     },
     {
       "topic": "ai-agents",
       "full": "DietrichGebert/ponytail",
-      "stars": 205869,
+      "stars": 205913,
       "url": "https://github.com/DietrichGebert/ponytail"
     },
     {
       "topic": "ai-agents",
       "full": "Significant-Gravitas/AutoGPT",
-      "stars": 188310,
+      "stars": 188313,
       "url": "https://github.com/Significant-Gravitas/AutoGPT"
     },
     {
       "topic": "rag",
       "full": "open-webui/open-webui",
-      "stars": 160373,
+      "stars": 160379,
       "url": "https://github.com/open-webui/open-webui"
     },
     {
       "topic": "rag",
       "full": "Graphify-Labs/graphify",
-      "stars": 157753,
+      "stars": 157791,
       "url": "https://github.com/Graphify-Labs/graphify"
     },
     {
       "topic": "rag",
       "full": "langchain-ai/langchain",
-      "stars": 150447,
+      "stars": 150450,
       "url": "https://github.com/langchain-ai/langchain"
     },
     {
       "topic": "rag",
       "full": "Shubhamsaboo/awesome-llm-apps",
-      "stars": 147073,
+      "stars": 147081,
       "url": "https://github.com/Shubhamsaboo/awesome-llm-apps"
     },
     {
       "topic": "rag",
       "full": "thedotmack/claude-mem",
-      "stars": 121993,
+      "stars": 122002,
       "url": "https://github.com/thedotmack/claude-mem"
     },
     {
       "topic": "rag",
       "full": "infiniflow/ragflow",
-      "stars": 95236,
+      "stars": 95238,
       "url": "https://github.com/infiniflow/ragflow"
     },
     {
       "topic": "mcp",
       "full": "morluto/rea",
-      "stars": 491278,
+      "stars": 491377,
       "url": "https://github.com/morluto/rea"
     },
     {
       "topic": "mcp",
       "full": "affaan-m/ECC",
-      "stars": 317611,
+      "stars": 317673,
       "url": "https://github.com/affaan-m/ECC"
     },
     {
       "topic": "mcp",
       "full": "n8n-io/n8n",
-      "stars": 213312,
+      "stars": 213322,
       "url": "https://github.com/n8n-io/n8n"
     },
     {
       "topic": "mcp",
       "full": "Significant-Gravitas/AutoGPT",
-      "stars": 188310,
+      "stars": 188313,
       "url": "https://github.com/Significant-Gravitas/AutoGPT"
     },
     {
       "topic": "mcp",
       "full": "langgenius/dify",
-      "stars": 162520,
+      "stars": 162526,
       "url": "https://github.com/langgenius/dify"
     },
     {
       "topic": "mcp",
       "full": "open-webui/open-webui",
-      "stars": 160373,
+      "stars": 160379,
       "url": "https://github.com/open-webui/open-webui"
     },
     {
       "topic": "agentic-workflow",
       "full": "Significant-Gravitas/AutoGPT",
-      "stars": 188310,
+      "stars": 188313,
       "url": "https://github.com/Significant-Gravitas/AutoGPT"
     },
     {
       "topic": "agentic-workflow",
       "full": "langgenius/dify",
-      "stars": 162520,
+      "stars": 162526,
       "url": "https://github.com/langgenius/dify"
     },
     {
       "topic": "agentic-workflow",
       "full": "bytedance/deer-flow",
-      "stars": 86182,
+      "stars": 86186,
       "url": "https://github.com/bytedance/deer-flow"
     },
     {
       "topic": "agentic-workflow",
       "full": "ruvnet/ruflo",
-      "stars": 82964,
+      "stars": 82974,
       "url": "https://github.com/ruvnet/ruflo"
     },
     {
@@ -852,7 +852,7 @@
     {
       "topic": "agentic-workflow",
       "full": "shanraisshan/claude-code-best-practice",
-      "stars": 69704,
+      "stars": 69709,
       "url": "https://github.com/shanraisshan/claude-code-best-practice"
     }
   ],
@@ -862,8 +862,8 @@
       "url": "https://github.com/123caiji/ai-world",
       "stars": 3,
       "delta": 0,
-      "deltaSince": "2026-12-05T21:35:06.068Z",
-      "pushedAt": "2026-12-06T16:59:43Z",
+      "deltaSince": "2026-12-06T00:20:44.707Z",
+      "pushedAt": "2026-12-06T19:45:16Z",
       "description": "AI 大世界 · 实时 AI 情报站：新闻/论文/新模型/GitHub 涨星/DSH 插件，61 个数据源每 165 分钟自动扫描（自愈链，无需人管），每条都带可核验来源",
       "language": "JavaScript",
       "mine": true
@@ -873,7 +873,7 @@
       "url": "https://github.com/123caiji/dsh-memory-toolkit",
       "stars": 5,
       "delta": 0,
-      "deltaSince": "2026-12-05T21:35:06.068Z",
+      "deltaSince": "2026-12-06T00:20:44.707Z",
       "pushedAt": "2026-11-30T11:22:09Z",
       "description": "Memory and token-optimization plugin toolkit for DeepSeek Harness: cross-session knowledge graph memory + five-layer token-saving orchestration.",
       "language": "TypeScript",
@@ -884,7 +884,7 @@
       "url": "https://github.com/123caiji/dsh-live",
       "stars": 0,
       "delta": 0,
-      "deltaSince": "2026-12-05T21:35:06.068Z",
+      "deltaSince": "2026-12-06T00:20:44.707Z",
       "pushedAt": "2026-10-29T12:10:05Z",
       "description": "Live cockpit for DeepSeek Harness: what this session is doing right now, what needs you, what it costs (host projection + right-sidebar panel).",
       "language": "JavaScript",
@@ -895,7 +895,7 @@
       "url": "https://github.com/123caiji/awesome-agent-security",
       "stars": 1,
       "delta": 0,
-      "deltaSince": "2026-12-05T21:35:06.068Z",
+      "deltaSince": "2026-12-06T00:20:44.707Z",
       "pushedAt": "2026-12-06T11:50:08Z",
       "description": "AI Agent security tooling + DeepSeek Harness plugin ecosystem, curated and auto-refreshed daily by GitHub Actions.",
       "language": "JavaScript",
@@ -906,7 +906,7 @@
       "url": "https://github.com/123caiji/AI-LLM-Agent-Learning",
       "stars": 9,
       "delta": 0,
-      "deltaSince": "2026-12-05T21:35:06.068Z",
+      "deltaSince": "2026-12-06T00:20:44.707Z",
       "pushedAt": "2026-10-29T12:11:31Z",
       "description": "中文 AI/LLM Agent 系统学习知识库:15 章从交互入口、MCP 协议、Agent 主体到构建自己的 Agent 全流程,附真实可运行的 LangGraph 实战项目。个人学习总结,欢迎斧正。",
       "language": "Python",
