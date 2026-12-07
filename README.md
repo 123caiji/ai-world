@@ -40,16 +40,16 @@
 | 订阅（RSS 2.0，热度前 40 条） | [`feed.xml`](https://123caiji.github.io/ai-world/feed.xml) |
 
 <!-- RADAR:START -->
-**最近一次采集**：2026/12/7 14:44:54 · 库内 900 条 · 本轮新增 628 条 · 数据源 59/59 正常（另有 2 个待配置凭据）
+**最近一次采集**：2026/12/7 17:32:00 · 库内 900 条 · 本轮新增 596 条 · 数据源 58/59 正常（另有 2 个待配置凭据）
 
 | 热度 | 条目 | 来源 |
 | ---: | --- | --- |
-| 205 | [ChromeDevTools/chrome-devtools-mcp · 今日 +405 ⭐](https://github.com/ChromeDevTools/chrome-devtools-mcp) | GitHub 每日趋势 |
 | 204 | [unslothai/unsloth · 今日 +476 ⭐](https://github.com/unslothai/unsloth) | GitHub 每日趋势 |
+| 193 | [ChromeDevTools/chrome-devtools-mcp · 今日 +405 ⭐](https://github.com/ChromeDevTools/chrome-devtools-mcp) | GitHub 每日趋势 |
 | 193 | [Alishahryar1/free-claude-code · 今日 +397 ⭐](https://github.com/Alishahryar1/free-claude-code) | GitHub 每日趋势 |
-| 191 | [deepseek-ai/deepseek-harness 涨 309 星](https://github.com/deepseek-ai/deepseek-harness) | GitHub 涨星榜 |
+| 191 | [deepseek-ai/deepseek-harness 涨 332 星](https://github.com/deepseek-ai/deepseek-harness) | GitHub 涨星榜 |
 | 191 | [ollama/ollama 涨 121 星](https://github.com/ollama/ollama) | GitHub 涨星榜 |
-| 190 | [Infisical/infisical · 今日 +702 ⭐](https://github.com/Infisical/infisical) | GitHub 每日趋势 |
+| 178 | [Infisical/infisical · 今日 +702 ⭐](https://github.com/Infisical/infisical) | GitHub 每日趋势 |
 <!-- RADAR:END -->
 
 ## 一条情报长什么样
