@@ -40,16 +40,16 @@
 | 订阅（RSS 2.0，热度前 40 条） | [`feed.xml`](https://123caiji.github.io/ai-world/feed.xml) |
 
 <!-- RADAR:START -->
-**最近一次采集**：2026/12/8 04:35:07 · 库内 900 条 · 本轮新增 578 条 · 数据源 59/59 正常（另有 2 个待配置凭据）
+**最近一次采集**：2026/12/8 07:20:43 · 库内 900 条 · 本轮新增 571 条 · 数据源 59/59 正常（另有 2 个待配置凭据）
 
 | 热度 | 条目 | 来源 |
 | ---: | --- | --- |
+| 216 | [unslothai/unsloth · 今日 +483 ⭐](https://github.com/unslothai/unsloth) | GitHub 每日趋势 |
 | 196 | [magnitudedev/magnitude · 今日 +1026 ⭐](https://github.com/magnitudedev/magnitude) | GitHub 每日趋势 |
 | 196 | [tt-a1i/archify · 今日 +713 ⭐](https://github.com/tt-a1i/archify) | GitHub 每日趋势 |
 | 194 | [ChromeDevTools/chrome-devtools-mcp · 今日 +432 ⭐](https://github.com/ChromeDevTools/chrome-devtools-mcp) | GitHub 每日趋势 |
-| 192 | [deepseek-ai/deepseek-harness 涨 350 星](https://github.com/deepseek-ai/deepseek-harness) | GitHub 涨星榜 |
+| 192 | [deepseek-ai/deepseek-harness 涨 349 星](https://github.com/deepseek-ai/deepseek-harness) | GitHub 涨星榜 |
 | 191 | [ollama/ollama 涨 121 星](https://github.com/ollama/ollama) | GitHub 涨星榜 |
-| 178 | [BitterSecurity/Decepticon · 今日 +751 ⭐](https://github.com/BitterSecurity/Decepticon) | GitHub 每日趋势 |
 <!-- RADAR:END -->
 
 ## 一条情报长什么样
