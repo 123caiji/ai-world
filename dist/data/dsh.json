@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T09:30:15.372Z",
-  "total": 7766,
+  "generatedAt": "2026-12-07T12:17:18.032Z",
+  "total": 7764,
   "newCount": 0,
   "firstRun": false,
   "categories": [
@@ -14,7 +14,7 @@
     },
     {
       "name": "session",
-      "count": 605
+      "count": 603
     },
     {
       "name": "workflow",
@@ -208,7 +208,7 @@
       "url": "https://awesome-dsh-plugin.com/p/nirvana9797/dsh-service-panel/",
       "repo": "https://github.com/nirvana9797/dsh-service-panel",
       "category": "ui",
-      "description": "在 DSH Web 右下角加一个电源图标，可一键重启、关闭服务，并检查或安装 harness 更新；默认拒绝打断正在运行的任务，重启后回到你原来那个页面。",
+      "description": "在 DSH Web 右下角加一个跨平台的电源图标（Windows / macOS / Linux），可一键重启或关闭服务、检查并安装 harness 更新；默认拒绝打断正在运行的任务。重启时先打开本地进度页、就绪后自动跳转并回到你原来那个页面，也可以延时或按每天、每周的时间定时重启。面板里还能翻重启历史（用时与失败诊断…",
       "version": "0.11.0",
       "publishedAt": "2026-12-07T02:03:39.000Z"
     },
@@ -348,7 +348,7 @@
       "url": "https://awesome-dsh-plugin.com/p/RabbitWaKuWaKu/dsh-session-actively/",
       "repo": "https://github.com/RabbitWaKuWaKu/dsh-session-actively",
       "category": "session",
-      "description": "在左侧栏新增页面：先列正在运行的会话，再按最近活跃时间排列其他会话，逐行显示最近活跃时间，点击即可切换。",
+      "description": "在左侧栏新增页面：先列正在运行的会话，再按最近活跃时间排列其他会话，支持标题与内容搜索、运行中会话的低饱和渐变重点色，逐行显示最近活跃时间，点击即可切换。",
       "version": "1.2.1",
       "publishedAt": "2026-12-07T01:33:05.000Z"
     },
