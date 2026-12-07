@@ -40,7 +40,7 @@
 | 订阅（RSS 2.0，热度前 40 条） | [`feed.xml`](https://123caiji.github.io/ai-world/feed.xml) |
 
 <!-- RADAR:START -->
-**最近一次采集**：2026/12/7 23:03:46 · 库内 900 条 · 本轮新增 590 条 · 数据源 59/59 正常（另有 2 个待配置凭据）
+**最近一次采集**：2026/12/8 01:49:19 · 库内 900 条 · 本轮新增 592 条 · 数据源 59/59 正常（另有 2 个待配置凭据）
 
 | 热度 | 条目 | 来源 |
 | ---: | --- | --- |
@@ -49,7 +49,7 @@
 | 196 | [tt-a1i/archify · 今日 +713 ⭐](https://github.com/tt-a1i/archify) | GitHub 每日趋势 |
 | 194 | [ChromeDevTools/chrome-devtools-mcp · 今日 +432 ⭐](https://github.com/ChromeDevTools/chrome-devtools-mcp) | GitHub 每日趋势 |
 | 193 | [Alishahryar1/free-claude-code · 今日 +397 ⭐](https://github.com/Alishahryar1/free-claude-code) | GitHub 每日趋势 |
-| 192 | [deepseek-ai/deepseek-harness 涨 337 星](https://github.com/deepseek-ai/deepseek-harness) | GitHub 涨星榜 |
+| 192 | [deepseek-ai/deepseek-harness 涨 347 星](https://github.com/deepseek-ai/deepseek-harness) | GitHub 涨星榜 |
 <!-- RADAR:END -->
 
 ## 一条情报长什么样
