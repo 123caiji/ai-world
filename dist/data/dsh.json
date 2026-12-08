@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-08T15:54:46.539Z",
-  "total": 7920,
-  "newCount": 0,
+  "generatedAt": "2026-12-08T18:40:29.892Z",
+  "total": 7918,
+  "newCount": 3,
   "firstRun": false,
   "categories": [
     {
@@ -14,11 +14,11 @@
     },
     {
       "name": "session",
-      "count": 611
+      "count": 610
     },
     {
       "name": "workflow",
-      "count": 560
+      "count": 559
     },
     {
       "name": "dev",
@@ -26,15 +26,15 @@
     },
     {
       "name": "model",
-      "count": 409
+      "count": 410
     },
     {
       "name": "usage",
-      "count": 384
+      "count": 385
     },
     {
       "name": "memory",
-      "count": 346
+      "count": 345
     },
     {
       "name": "remote",
@@ -62,6 +62,36 @@
     }
   ],
   "recent": [
+    {
+      "name": "dsh-baidu-backup",
+      "title": "Smazinge/dsh-baidu-backup",
+      "url": "https://awesome-dsh-plugin.com/p/Smazinge/dsh-baidu-backup/",
+      "repo": "https://github.com/Smazinge/dsh-baidu-backup",
+      "category": "tools",
+      "description": "把 DSH 主目录（.dsh）和指定的工作区文件夹增量备份到使用者自己的百度网盘：支持手动、预演与定时，带可视化设置页。每位使用者填自己的百度开放平台 AppKey 并授权自己的账号，插件不内置任何共享应用凭证。目录选择器仅支持 Windows。",
+      "version": "1.1.5",
+      "publishedAt": "2026-12-08T06:44:23.000Z"
+    },
+    {
+      "name": "dsh-google-modern-web-guide",
+      "title": "chrischjh/dsh-google-modern-web-guide",
+      "url": "https://awesome-dsh-plugin.com/p/chrischjh/dsh-google-modern-web-guide/",
+      "repo": "https://github.com/chrischjh/dsh-google-modern-web-guide",
+      "category": "usage",
+      "description": "为 DSH 提供离线的 GoogleChrome modern-web-guidance：项目级 .mwgrc Baseline 策略，三个工具（mwg_search、mwg_retrieve、mwg_legacy_scan）与 modern-web-guidance 技能；limited 目标下指南跳过…",
+      "version": "0.1.0",
+      "publishedAt": "2026-12-08T05:52:07.000Z"
+    },
+    {
+      "name": "dsh-channel-health",
+      "title": "wkylnj/dsh-channel-health",
+      "url": "https://awesome-dsh-plugin.com/p/wkylnj/dsh-channel-health/",
+      "repo": "https://github.com/wkylnj/dsh-channel-health",
+      "category": "model",
+      "description": "检测 DSH 模型渠道的存活、首响应、输出速度、lmfpd 指纹和不评分的鹈鹕 SVG 动画。",
+      "version": "0.3.0",
+      "publishedAt": "2026-12-08T05:23:20.000Z"
+    },
     {
       "name": "dsh-remote-relay",
       "title": "skillpie/dsh-plugins#dsh-remote-relay",
@@ -431,36 +461,6 @@
       "description": "在统一设置面板中归档、恢复、彻底删除并跨工作区移动 DeepSeek Harness 会话。",
       "version": "3.9.1",
       "publishedAt": "2026-12-08T01:17:52.000Z"
-    },
-    {
-      "name": "dsh-context",
-      "title": "bowenliang123/dsh-context",
-      "url": "https://awesome-dsh-plugin.com/p/bowenliang123/dsh-context/",
-      "repo": "https://github.com/bowenliang123/dsh-context",
-      "category": "usage",
-      "description": "DeepSeek Harness 官方推荐的上下文洞察插件，透视上下文组成与演进，以及多 Agent 协作与通讯。提供跨会话的「上下文洞察」页（token、费用、缓存命中、活跃热力图、技能与工具加载）、会话内的「上下文」页签（构成、token 与耗时统计、时间线、浏览器、事件、文件活动、命令执行）、展示当前…",
-      "version": "0.91.1",
-      "publishedAt": "2026-12-08T01:14:58.000Z"
-    },
-    {
-      "name": "dsh-wechat-tool",
-      "title": "oWo1025/dsh-wechat-tool",
-      "url": "https://awesome-dsh-plugin.com/p/oWo1025/dsh-wechat-tool/",
-      "repo": "https://github.com/oWo1025/dsh-wechat-tool",
-      "category": "docs",
-      "description": "公众号排版工作台：把 Markdown 变成可直接粘贴进微信编辑器的内联样式富文本。44 个可插入元素（标题、引用、卡片、序号、表格）、18 个 SVG 装饰与自定义 SVG 上传、5 套整篇文章模板、字号 14–17px 与自定义配色、多文稿管理加排期日历、文风指纹（导入旧稿统计句长与人称，生成改写指令）、去 AI…",
-      "version": "1.7.0",
-      "publishedAt": "2026-12-08T01:10:38.000Z"
-    },
-    {
-      "name": "dsh-service-panel",
-      "title": "nirvana9797/dsh-service-panel",
-      "url": "https://awesome-dsh-plugin.com/p/nirvana9797/dsh-service-panel/",
-      "repo": "https://github.com/nirvana9797/dsh-service-panel",
-      "category": "ui",
-      "description": "在 DSH Web 右下角加一个跨平台的电源图标（Windows / macOS / Linux），可一键重启或关闭服务、检查并安装 harness 更新；默认拒绝打断正在运行的任务。重启时先打开本地进度页、就绪后自动跳转并回到你原来那个页面，也可以延时或按每天、每周的时间定时重启。面板里还能翻重启历史（用时与失败诊断…",
-      "version": "0.15.1",
-      "publishedAt": "2026-12-08T01:00:35.000Z"
     }
   ]
 }
