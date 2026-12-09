@@ -40,16 +40,16 @@
 | 订阅（RSS 2.0，热度前 40 条） | [`feed.xml`](https://123caiji.github.io/ai-world/feed.xml) |
 
 <!-- RADAR:START -->
-**最近一次采集**：2026/12/9 05:26:21 · 库内 900 条 · 本轮新增 517 条 · 数据源 59/59 正常（另有 2 个待配置凭据）
+**最近一次采集**：2026/12/9 08:12:19 · 库内 900 条 · 本轮新增 512 条 · 数据源 59/59 正常（另有 2 个待配置凭据）
 
 | 热度 | 条目 | 来源 |
 | ---: | --- | --- |
-| 205 | [ChromeDevTools/chrome-devtools-mcp · 今日 +400 ⭐](https://github.com/ChromeDevTools/chrome-devtools-mcp) | GitHub 每日趋势 |
-| 205 | [jackwener/OpenCLI · 今日 +576 ⭐](https://github.com/jackwener/OpenCLI) | GitHub 每日趋势 |
-| 204 | [unslothai/unsloth · 今日 +464 ⭐](https://github.com/unslothai/unsloth) | GitHub 每日趋势 |
-| 197 | [ruvnet/ruflo · 今日 +222 ⭐](https://github.com/ruvnet/ruflo) | GitHub 每日趋势 |
-| 196 | [magnitudedev/magnitude · 今日 +1416 ⭐](https://github.com/magnitudedev/magnitude) | GitHub 每日趋势 |
-| 196 | [tt-a1i/archify · 今日 +712 ⭐](https://github.com/tt-a1i/archify) | GitHub 每日趋势 |
+| 204 | [unslothai/unsloth · 今日 +465 ⭐](https://github.com/unslothai/unsloth) | GitHub 每日趋势 |
+| 193 | [ChromeDevTools/chrome-devtools-mcp · 今日 +398 ⭐](https://github.com/ChromeDevTools/chrome-devtools-mcp) | GitHub 每日趋势 |
+| 192 | [deepseek-ai/deepseek-harness 涨 359 星](https://github.com/deepseek-ai/deepseek-harness) | GitHub 涨星榜 |
+| 192 | [ruvnet/ruflo · 今日 +129 ⭐](https://github.com/ruvnet/ruflo) | GitHub 每日趋势 |
+| 191 | [ollama/ollama 涨 124 星](https://github.com/ollama/ollama) | GitHub 涨星榜 |
+| 178 | [jesdga95/basalt · 今日 +618 ⭐](https://github.com/jesdga95/basalt) | GitHub 每日趋势 |
 <!-- RADAR:END -->
 
 ## 一条情报长什么样
