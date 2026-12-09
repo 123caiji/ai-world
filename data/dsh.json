@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-09T16:47:28.188Z",
-  "total": 7987,
+  "generatedAt": "2026-12-09T19:33:04.053Z",
+  "total": 7986,
   "newCount": 0,
   "firstRun": false,
   "categories": [
     {
       "name": "ui",
-      "count": 1475
+      "count": 1474
     },
     {
       "name": "tools",
@@ -14,7 +14,7 @@
     },
     {
       "name": "session",
-      "count": 613
+      "count": 614
     },
     {
       "name": "workflow",
@@ -30,15 +30,15 @@
     },
     {
       "name": "usage",
-      "count": 387
+      "count": 386
     },
     {
       "name": "memory",
-      "count": 347
+      "count": 346
     },
     {
       "name": "remote",
-      "count": 253
+      "count": 254
     },
     {
       "name": "theme",
@@ -348,7 +348,7 @@
       "url": "https://awesome-dsh-plugin.com/p/tianxingdao/dsh-shell-switch/",
       "repo": "https://github.com/tianxingdao/dsh-shell-switch",
       "category": "tools",
-      "description": "让 bash 工具在设置里选定的本机 shell（内置 Niubash、Git Bash、MSYS2、WSL 等）中运行，自带一份可在线安装、升级与回滚的 Niubash（下载经 SHA256 校验），并通过侧栏面板管理持久后台任务。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。",
+      "description": "让 bash 工具在设置里选定的本机 shell（内置 Niubash、Git Bash、MSYS2、WSL 等）中运行，自带一份可在线安装、升级与回滚的 Niubash（下载经 SHA256 校验），并通过侧栏面板管理持久后台任务。",
       "version": "0.4.9",
       "publishedAt": "2026-12-09T01:29:47.000Z"
     },
@@ -428,7 +428,7 @@
       "url": "https://awesome-dsh-plugin.com/p/shuind/dsh-codex-harness/",
       "repo": "https://github.com/shuind/dsh-codex-harness",
       "category": "model",
-      "description": "省 token（工具延迟加载 + 混合批量读写），含 Codex 混合预设，任意预设可改工具和提示词；支持快捷调上下文 / Fast / 压缩；搭配 Codex Connect 可把订阅搜索、生图和子代理分享给所有模型用；支持官 key 开 Pro mode。",
+      "description": "省 token（工具延迟加载 + 混合批量读写），内置 Codex 混合模式与 Freehand 极简模式（零系统提示词 + 极简单壳 pwsh/bash），任意预设可改工具、全量查看并静音提示词与运行时上下文；支持快捷调上下文 / Fast / 压缩、官 key 开 Pro mode，搭配 Codex…",
       "version": "0.3.6",
       "publishedAt": "2026-12-09T01:10:14.000Z"
     },
@@ -438,7 +438,7 @@
       "url": "https://awesome-dsh-plugin.com/p/Jessicaisleep/dsh-dsml-guard/",
       "repo": "https://github.com/Jessicaisleep/dsh-dsml-guard",
       "category": "session",
-      "description": "把漏出来的模型输出放回正确的区块：正文里的 <thinking>/<analysis> 段搬成真正的「思考」块；整段漏进正文的 DSML 工具调用包进代码围栏保留、不再整段删掉（绝不真去执行）；模型只念出来没真执行的命令与补丁包成 powershell / diff 代码块。同时只在发「继续」确实有用时补一条——max…",
+      "description": "把漏出来的模型输出放回正确的区块：正文里的 <thinking>/<analysis> 段搬成真正的「思考」块；整段漏进正文的 DSML 工具调用包进代码围栏保留、不再整段删掉（绝不真去执行）；模型只念出来没真执行的命令与补丁包成 powershell / diff 代码块；模型复述回来的宿主每步上下文（「This…",
       "version": "0.1.11",
       "publishedAt": "2026-12-09T01:09:38.000Z"
     },
@@ -458,7 +458,7 @@
       "url": "https://awesome-dsh-plugin.com/p/fictionking/dsh-running-theme/",
       "repo": "https://github.com/fictionking/dsh-running-theme",
       "category": "theme",
-      "description": "把对话的运行行换成小镇街景与 8 个工位 NPC，并给工具调用行、思考行换上对应头像；主题可在插件详情页切换、复制或新建。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。",
+      "description": "把对话的运行行换成小镇街景与 8 个工位 NPC，并给工具调用行、思考行换上对应头像；主题可在插件详情页切换、复制或新建。",
       "version": "0.5.2",
       "publishedAt": "2026-12-09T01:04:28.000Z"
     }
