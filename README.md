@@ -40,16 +40,16 @@
 | 订阅（RSS 2.0，热度前 40 条） | [`feed.xml`](https://123caiji.github.io/ai-world/feed.xml) |
 
 <!-- RADAR:START -->
-**最近一次采集**：2026/12/9 19:14:58 · 库内 900 条 · 本轮新增 543 条 · 数据源 59/59 正常（另有 2 个待配置凭据）
+**最近一次采集**：2026/12/9 22:02:08 · 库内 900 条 · 本轮新增 525 条 · 数据源 58/59 正常（另有 2 个待配置凭据）
 
 | 热度 | 条目 | 来源 |
 | ---: | --- | --- |
-| 211 | [langbot-app/LangBot · 今日 +282 ⭐](https://github.com/langbot-app/LangBot) | GitHub 每日趋势 |
-| 207 | [PurpleDoubleD/locally-uncensored · 今日 +463 ⭐](https://github.com/PurpleDoubleD/locally-uncensored) | GitHub 每日趋势 |
+| 213 | [unslothai/unsloth · 今日 +344 ⭐](https://github.com/unslothai/unsloth) | GitHub 每日趋势 |
 | 205 | [jackwener/OpenCLI · 今日 +575 ⭐](https://github.com/jackwener/OpenCLI) | GitHub 每日趋势 |
 | 204 | [ruvnet/ruflo · 今日 +470 ⭐](https://github.com/ruvnet/ruflo) | GitHub 每日趋势 |
-| 203 | [mksglu/context-mode · 今日 +117 ⭐](https://github.com/mksglu/context-mode) | GitHub 每日趋势 |
-| 200 | [ethanplusai/sellbird · 今日 +241 ⭐](https://github.com/ethanplusai/sellbird) | GitHub 每日趋势 |
+| 199 | [langbot-app/LangBot · 今日 +282 ⭐](https://github.com/langbot-app/LangBot) | GitHub 每日趋势 |
+| 196 | [magnitudedev/magnitude · 今日 +1585 ⭐](https://github.com/magnitudedev/magnitude) | GitHub 每日趋势 |
+| 196 | [ChromeDevTools/chrome-devtools-mcp · 今日 +577 ⭐](https://github.com/ChromeDevTools/chrome-devtools-mcp) | GitHub 每日趋势 |
 <!-- RADAR:END -->
 
 ## 一条情报长什么样
