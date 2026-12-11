@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T15:47:15.244Z",
-  "total": 8119,
+  "generatedAt": "2026-12-11T18:33:26.196Z",
+  "total": 8117,
   "newCount": 0,
   "firstRun": false,
   "categories": [
@@ -18,7 +18,7 @@
     },
     {
       "name": "workflow",
-      "count": 579
+      "count": 578
     },
     {
       "name": "dev",
@@ -26,7 +26,7 @@
     },
     {
       "name": "model",
-      "count": 422
+      "count": 421
     },
     {
       "name": "usage",
@@ -138,7 +138,7 @@
       "url": "https://awesome-dsh-plugin.com/p/4Nz/dsh-conch/",
       "repo": "https://github.com/4Nz/dsh-conch",
       "category": "notify",
-      "description": "大肥鱼吹响海螺 🐚，Claude Code、Codex、Antigravity 应声浮出水面——消息是回声，进度是吐泡，任务接力一浪推一浪。",
+      "description": "大肥鱼一声海螺 🐚 摇来 Claude Code、Codex、Antigravity、Hermes、豆包等各路 Agent：没事装安静，有事吐个泡，少切窗口少搬砖，活在电脑跑，你在手机聊。",
       "version": "0.4.0",
       "publishedAt": "2026-12-11T02:28:08.000Z"
     },
@@ -158,7 +158,7 @@
       "url": "https://awesome-dsh-plugin.com/p/laraveladmin-cn/dsh-files-workbench/",
       "repo": "https://github.com/laraveladmin-cn/dsh-files-workbench",
       "category": "ui",
-      "description": "把 DSH 的「文件」页变成 IDE 式工作区：左侧固定目录树、右侧原生代码预览，每个文件一个标签（也可原位替换）；另有点击代码跳转定义、隐藏文件开关、复制路径与把选中代码粘贴到会话、软链接预览、超限文件分段预览，含 19 种界面语言，只读安全。其 HTTP 路由未做 DSH…",
+      "description": "把 DSH 的「文件」页变成 IDE 式工作区：左侧固定目录树、右侧原生代码预览，每个文件一个标签（也可原位替换）；另有点击代码跳转定义、隐藏文件开关、复制路径与把选中代码粘贴到会话、软链接预览、超限文件分段预览，含 19 种界面语言，只读安全。",
       "version": "0.15.1",
       "publishedAt": "2026-12-11T02:12:25.000Z"
     },
@@ -198,7 +198,7 @@
       "url": "https://awesome-dsh-plugin.com/p/ZYL-star-source/dsh-grill-deck/",
       "repo": "https://github.com/ZYL-star-source/dsh-grill-deck",
       "category": "ui",
-      "description": "内置grilling、grill-me、grill-with-docs等skill，基于DSH原生选项卡的选择器。让你不再需要一个一个答案输入内容；享受点点点的快感。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。",
+      "description": "内置grilling、grill-me、grill-with-docs等skill，基于DSH原生选项卡的选择器。让你不再需要一个一个答案输入内容；享受点点点的快感。",
       "version": "0.1.4",
       "publishedAt": "2026-12-11T01:31:08.000Z"
     },
@@ -348,7 +348,7 @@
       "url": "https://awesome-dsh-plugin.com/p/laishiliuli/dsh-subagent-deck/",
       "repo": "https://github.com/laishiliuli/dsh-subagent-deck",
       "category": "ui",
-      "description": "右侧栏子代理台：按层级列出当前会话的子代理与运行状态，可在当前会话内启动 spawn 或 fork 子代理、续聊或中断，并直接打开原生完整子对话，无需离开父会话。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。",
+      "description": "右侧栏子代理台：按层级列出当前会话的子代理与运行状态，可在当前会话内启动 spawn 或 fork 子代理、续聊或中断，并直接打开原生完整子对话，无需离开父会话。",
       "version": "0.2.2",
       "publishedAt": "2026-12-11T00:42:51.000Z"
     },
@@ -388,7 +388,7 @@
       "url": "https://awesome-dsh-plugin.com/p/yekz/dsh-pocket-plugin/",
       "repo": "https://github.com/yekz/dsh-pocket-plugin",
       "category": "remote",
-      "description": "dsh-pocket-app 的电脑端配套插件。把本机 DSH Web 界面反代到手机，提供二维码设置页、局域网与自建中转/Tailcat 三种线路、密码与登录限速、移动端适配端点、任务通知和流式压缩。",
+      "description": "dsh-pocket-app 的电脑端配套插件，把电脑上的 DSH 搬到手机端：mobile 移动端原生渲染完整会话流，每个工具一张专属原生卡；macOS/Windows 统一管理多台电脑并支持分屏；局域网、自建中转与 Tailcat 三条线路扫码即连；密码与登录限速、任务通知、大响应流式压缩。桌面与移动端共用同一份配…",
       "version": "2.14.11",
       "publishedAt": "2026-12-11T00:02:29.000Z"
     },
