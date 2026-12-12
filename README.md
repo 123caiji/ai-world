@@ -40,7 +40,7 @@
 | 订阅（RSS 2.0，热度前 40 条） | [`feed.xml`](https://123caiji.github.io/ai-world/feed.xml) |
 
 <!-- RADAR:START -->
-**最近一次采集**：2026/12/13 00:41:18 · 库内 900 条 · 本轮新增 485 条 · 数据源 59/59 正常（另有 2 个待配置凭据）
+**最近一次采集**：2026/12/13 03:27:14 · 库内 900 条 · 本轮新增 511 条 · 数据源 57/59 正常（另有 2 个待配置凭据）
 
 | 热度 | 条目 | 来源 |
 | ---: | --- | --- |
@@ -48,8 +48,8 @@
 | 205 | [langbot-app/LangBot · 今日 +926 ⭐](https://github.com/langbot-app/LangBot) | GitHub 每日趋势 |
 | 200 | [KKKKhazix/khazix-skills · 今日 +321 ⭐](https://github.com/KKKKhazix/khazix-skills) | GitHub 每日趋势 |
 | 196 | [PurpleDoubleD/locally-uncensored · 今日 +1102 ⭐](https://github.com/PurpleDoubleD/locally-uncensored) | GitHub 每日趋势 |
-| 193 | [deepseek-ai/deepseek-harness 涨 384 星](https://github.com/deepseek-ai/deepseek-harness) | GitHub 涨星榜 |
-| 190 | [hejingzhouai/geminidock · 324 stars](https://github.com/hejingzhouai/geminidock) | GitHub 新仓库 |
+| 194 | [deepseek-ai/deepseek-harness 涨 416 星](https://github.com/deepseek-ai/deepseek-harness) | GitHub 涨星榜 |
+| 180 | [ChatGPT and Google Gemini among AI tools fueling mass production of antisemitic propaganda, report finds https://www....](https://mstdn.social/@990000/117764585746677799) | Mastodon（联邦宇宙） |
 <!-- RADAR:END -->
 
 ## 一条情报长什么样

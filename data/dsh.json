@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T16:40:35.374Z",
-  "total": 8154,
+  "generatedAt": "2026-12-12T19:26:34.832Z",
+  "total": 8153,
   "newCount": 0,
   "firstRun": false,
   "categories": [
@@ -26,7 +26,7 @@
     },
     {
       "name": "model",
-      "count": 422
+      "count": 421
     },
     {
       "name": "usage",
@@ -178,7 +178,7 @@
       "url": "https://awesome-dsh-plugin.com/p/Chsw-CC/dsh-lazy-tools/",
       "repo": "https://github.com/Chsw-CC/dsh-lazy-tools",
       "category": "tools",
-      "description": "保留一小份核心工具原生可见，可选功能工具收进一个 toolbox 入口，UI 与上下文压缩类工具则在运行时按工具名和描述自动识别并常驻放行。设置页新增「插件收录」面板，列出当前 profile 的运行中插件，勾选即可让对应工具常驻，无需手改 YAML；选择会写入 profile，并在下一次会话生效。可选工具的…",
+      "description": "核心工具可直接调用，可选工具通过统一的 toolbox 按需加载。每次请求最多推荐 3 个相关工具，支持按插件管理工具可见性，保留 DSH 原生技能与操作卡片的调用方式。",
       "version": "1.3.2",
       "publishedAt": "2026-12-12T01:59:29.000Z"
     },
