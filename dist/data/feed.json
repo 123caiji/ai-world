@@ -1,8 +1,131 @@
 {
-  "generatedAt": "2026-12-13T09:15:18.148Z",
+  "generatedAt": "2026-12-13T12:02:06.592Z",
   "count": 900,
-  "freshCount": 619,
+  "freshCount": 555,
   "items": [
+    {
+      "id": "1a01afe6b15e252e51cafbc5b74a8c1016d07957",
+      "kind": "repo",
+      "source": "github-trending",
+      "sourceLabel": "GitHub 每日趋势",
+      "title": "KeygraphHQ/shannon · 今日 +78 ⭐",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "summary": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production. · TypeScript · 共...",
+      "lang": "zh",
+      "publishedAt": null,
+      "firstSeenAt": "2026-12-13T12:00:38.627Z",
+      "score": 78,
+      "scoreLabel": "今日 +78",
+      "tags": [
+        "开源",
+        "趋势",
+        "安全",
+        "产品"
+      ],
+      "evidence": {
+        "url": "https://github.com/trending?since=daily",
+        "fetchedAt": "2026-12-13T12:00:38.380Z",
+        "httpStatus": 200,
+        "pointer": "trending article: KeygraphHQ/shannon"
+      },
+      "image": "https://github.com/KeygraphHQ.png?size=96",
+      "imageSource": "GitHub 仓库头像",
+      "lastSeenAt": "2026-12-13T12:02:04.244Z",
+      "seenCount": 1,
+      "heat": 154
+    },
+    {
+      "id": "a16249fcac5d25f1046aecb6f0597fc341abd4f7",
+      "kind": "repo",
+      "source": "github-trending",
+      "sourceLabel": "GitHub 每日趋势",
+      "title": "shiyu-coder/Kronos · 今日 +65 ⭐",
+      "url": "https://github.com/shiyu-coder/Kronos",
+      "summary": "Kronos: A Foundation Model for the Language of Financial Markets · Python · 共...",
+      "lang": "zh",
+      "publishedAt": null,
+      "firstSeenAt": "2026-12-13T12:00:38.627Z",
+      "score": 65,
+      "scoreLabel": "今日 +65",
+      "tags": [
+        "开源",
+        "趋势",
+        "模型"
+      ],
+      "evidence": {
+        "url": "https://github.com/trending?since=daily",
+        "fetchedAt": "2026-12-13T12:00:38.380Z",
+        "httpStatus": 200,
+        "pointer": "trending article: shiyu-coder/Kronos"
+      },
+      "image": "https://github.com/shiyu-coder.png?size=96",
+      "imageSource": "GitHub 仓库头像",
+      "lastSeenAt": "2026-12-13T12:02:04.244Z",
+      "seenCount": 1,
+      "heat": 152
+    },
+    {
+      "id": "889ea1c117f15b3172d305835b21dbdb4895b8c0",
+      "kind": "repo",
+      "source": "github",
+      "sourceLabel": "GitHub 涨星榜",
+      "title": "deepseek-ai/deepseek-harness 涨 468 星",
+      "url": "https://github.com/deepseek-ai/deepseek-harness",
+      "summary": "DeepSeek Harness: Everything is a Plugin. · 当前 294278 stars",
+      "lang": "zh",
+      "publishedAt": "2026-12-13T12:00:20.154Z",
+      "firstSeenAt": "2026-10-29T21:00:09.948Z",
+      "score": 468,
+      "scoreLabel": "涨 468 星 / 20h",
+      "tags": [
+        "开源",
+        "涨星",
+        "模型",
+        "智能体"
+      ],
+      "evidence": {
+        "url": "https://api.github.com/repos/deepseek-ai/deepseek-harness",
+        "fetchedAt": "2026-12-13T12:00:26.281Z",
+        "httpStatus": 200,
+        "pointer": "stargazers_count=294278 · 对比 2026-12-12T13:54:20.363Z"
+      },
+      "image": "https://github.com/deepseek-ai.png?size=96",
+      "imageSource": "GitHub 仓库头像",
+      "lastSeenAt": "2026-12-13T12:02:04.244Z",
+      "seenCount": 385,
+      "heat": 195
+    },
+    {
+      "id": "7d8321c30b48b6e40a60524e22c876373e781db7",
+      "kind": "repo",
+      "source": "github",
+      "sourceLabel": "GitHub 涨星榜",
+      "title": "ggml-org/llama.cpp 涨 162 星",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "summary": "LLM inference in C/C++ · 当前 139074 stars",
+      "lang": "zh",
+      "publishedAt": "2026-12-13T12:00:20.154Z",
+      "firstSeenAt": "2026-12-04T04:09:39.471Z",
+      "score": 162,
+      "scoreLabel": "涨 162 星 / 20h",
+      "tags": [
+        "开源",
+        "涨星",
+        "模型",
+        "推理"
+      ],
+      "evidence": {
+        "url": "https://api.github.com/repos/ggml-org/llama.cpp",
+        "fetchedAt": "2026-12-13T12:00:29.719Z",
+        "httpStatus": 200,
+        "pointer": "stargazers_count=139074 · 对比 2026-12-12T13:54:20.363Z"
+      },
+      "image": "https://github.com/ggml-org.png?size=96",
+      "imageSource": "GitHub 仓库头像",
+      "lastSeenAt": "2026-12-13T12:02:04.244Z",
+      "seenCount": 73,
+      "heat": 167
+    },
     {
       "id": "398ab2f2d006ff55b1e2acbeceb2f4b2a209472c",
       "kind": "discussion",
@@ -22,14 +145,364 @@
       ],
       "evidence": {
         "url": "https://www.infoq.cn/feed",
-        "fetchedAt": "2026-12-13T09:14:51.818Z",
+        "fetchedAt": "2026-12-13T12:00:42.286Z",
         "httpStatus": 200,
         "pointer": "infoq-cn RSS item: 用了 AI，为什么还不是 AI Native？从 FDE 到研发团队的组织重构｜AICon北京"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.241Z",
-      "seenCount": 2,
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 3,
       "heat": 100,
       "image": "https://static001.infoq.cn/resource/image/73/7d/73899yyd88e7159bff978e4cc4a7377d.jpg",
+      "imageSource": "原文 OG 封面"
+    },
+    {
+      "id": "83b2cd72db510c140bfb8f43b2859b3d1c41f6bc",
+      "kind": "discussion",
+      "source": "mastodon",
+      "sourceLabel": "Mastodon（联邦宇宙）",
+      "title": "A good summary of the position adopted by anti-AI zealots: https://www. reddit.com/r/LeftistsForAI/com...",
+      "url": "https://tldr.nettime.org/@remixtures/117778862891709386",
+      "summary": "A good summary of the position adopted by anti-AI zealots: https://www. reddit.com/r/LeftistsForAI/com ments/1y70qmy/comment/19taa1vjcpoo4/ # AntiAi # Reactionarism # Conservatism # AI # AIWitchHunting — @remixtures@tldr.nettime.org（Miguel Afonso Caetano 🦾 🌹） · 0 赞 · 0 转发 · 0 回复",
+      "lang": "en",
+      "publishedAt": "2026-12-13T11:53:44.000Z",
+      "firstSeenAt": "2026-12-13T12:00:46.958Z",
+      "score": 0,
+      "scoreLabel": "0 赞 · 0 转发",
+      "tags": [
+        "社交",
+        "社区"
+      ],
+      "evidence": {
+        "url": "https://mastodon.social/api/v1/timelines/tag/ai?limit=20",
+        "fetchedAt": "2026-12-13T12:00:46.957Z",
+        "httpStatus": 200,
+        "pointer": "api/v1/timelines/tag/ai · status id=117778863091698896"
+      },
+      "image": "https://files.mastodon.social/cache/media_attachments/files/117/778/863/018/368/913/small/53356a5ce4add594.png",
+      "imageSource": "Mastodon 帖子配图",
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 1,
+      "heat": 112
+    },
+    {
+      "id": "745334c32e0423ecb57d7da26e73fe6db8ef0c4f",
+      "kind": "discussion",
+      "source": "mastodon",
+      "sourceLabel": "Mastodon（联邦宇宙）",
+      "title": "W logach promptów i odpowiedzi modeli AI też mogą leżeć sekrety. Według firmy PostHog, dostawcy narzędzi analitycznych, wiele kluczy API...",
+      "url": "https://101010.pl/@ndotio/117778831804999459",
+      "summary": "W logach promptów i odpowiedzi modeli AI też mogą leżeć sekrety. Według firmy PostHog, dostawcy narzędzi analitycznych, wiele kluczy API skradzionych z jej systemów tkwiło właśnie w takich zapisach. # bezpieczeństwo # AI (artykuł po... — @ndotio@101010.pl（nDot.io） · 0 赞 · 1 转发 · 0 回复",
+      "lang": "en",
+      "publishedAt": "2026-12-13T11:45:50.000Z",
+      "firstSeenAt": "2026-12-13T12:00:46.958Z",
+      "score": 2,
+      "scoreLabel": "0 赞 · 1 转发",
+      "tags": [
+        "社交",
+        "社区",
+        "模型"
+      ],
+      "evidence": {
+        "url": "https://mastodon.social/api/v1/timelines/tag/ai?limit=20",
+        "fetchedAt": "2026-12-13T12:00:46.957Z",
+        "httpStatus": 200,
+        "pointer": "api/v1/timelines/tag/ai · status id=117778831860116025"
+      },
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 1,
+      "heat": 122
+    },
+    {
+      "id": "d460ccc96da962deae56ab9fd9d0db784a00a303",
+      "kind": "discussion",
+      "source": "community",
+      "sourceLabel": "V2EX · AI 讨论",
+      "title": "[人工智能] 现在的 AI 就是我理想中的 AI",
+      "url": "https://www.v2ex.com/t/1264325",
+      "summary": "现在的 AI 正好处在我最理想的状态：懂我的意图，也能把活干好。 上半年还要反复纠正的事，现在一遍就过。 总有一天会变成：我想做的事它都替我做了，我却理解不了它做的东西。 另外，不过随之而来的问题就是： AI 模型会涨价吗？ 现在普通人的数据和反馈对 AI 公司还有价值。等 AI 真正实现自我迭代（RSI）、不再需要我们的数据，我们就从\"贡献者\"变成了\"纯用户\"，那时的定价策略会变成什么样？ AI 变成超级 AI 之后，法律会限制普通人访问超级 AI 吗？因为 AI 的能力太强了。会怎么监管？ AI 有时不是解决了问题，而是让问题所在的场景整个消失。就像 coding agent 出现后，大家不再手写代码，IDE 也就失去了意义。当场景一个个消失，普通人还能怎么参与社会生产？",
+      "lang": "zh",
+      "publishedAt": "2026-12-13T11:38:09.000Z",
+      "firstSeenAt": "2026-12-13T12:00:45.444Z",
+      "score": null,
+      "scoreLabel": "",
+      "tags": [
+        "中文",
+        "社区",
+        "模型",
+        "智能体"
+      ],
+      "evidence": {
+        "url": "https://www.v2ex.com/index.xml",
+        "fetchedAt": "2026-12-13T12:00:40.525Z",
+        "httpStatus": 200,
+        "pointer": "v2ex RSS item: [人工智能] 现在的 AI 就是我理想中的 AI"
+      },
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 1,
+      "heat": 129,
+      "image": "https://cdn.v2ex.com/gravatar/1784dea39f38d38b43a44c3efb0a7a1e?s=73&d=retro",
+      "imageSource": "原文 OG 封面"
+    },
+    {
+      "id": "a033e1379da67c54ba50826a81ef96df50d64337",
+      "kind": "news",
+      "source": "techmeme",
+      "sourceLabel": "Techmeme",
+      "title": "Harvard's Math 55, dubbed the world's hardest math class and whose alumni include Levent Alpöge, sees record enrollment of 70 students as AI transforms math (Ben Cohen/Wall Street Journal)",
+      "url": "https://www.techmeme.com/261213/p12",
+      "summary": "Ben Cohen / Wall Street Journal : Harvard's Math 55, dubbed the world's hardest math class and whose alumni include Levent Alp&ouml;ge, sees record enrollment of 70 students as AI transforms math - A notoriously difficult class at Harvard has never been more popular. Now its students are left confronting the 'mathocalypse.'",
+      "lang": "en",
+      "publishedAt": "2026-12-13T11:35:00.000Z",
+      "firstSeenAt": "2026-12-13T12:01:03.233Z",
+      "score": null,
+      "scoreLabel": "",
+      "tags": [
+        "英文"
+      ],
+      "evidence": {
+        "url": "https://www.techmeme.com/feed.xml",
+        "fetchedAt": "2026-12-13T12:01:03.232Z",
+        "httpStatus": 200,
+        "pointer": "feed item: Harvard's Math 55, dubbed the world's hardest math class and whose alumni..."
+      },
+      "image": "https://www.techmeme.com/261213/i12.jpg",
+      "imageSource": "RSS 原文配图",
+      "lastSeenAt": "2026-12-13T12:02:04.248Z",
+      "seenCount": 1,
+      "heat": 111
+    },
+    {
+      "id": "24e31c8dfdb6aa027fa7deddd9d7d8507f8c2127",
+      "kind": "discussion",
+      "source": "mastodon",
+      "sourceLabel": "Mastodon（联邦宇宙）",
+      "title": "Chinese AI video generators look cheap at a few cents per second, but analysts say a so-called retry tax pushes the cost of usable output...",
+      "url": "https://universeodon.com/@china/117778783940237368",
+      "summary": "Chinese AI video generators look cheap at a few cents per second, but analysts say a so-called retry tax pushes the cost of usable output over 20 times the headline rate. ByteDance's Seedance 2.5 starts at 0.10 USD per second for 480p,... — @china@universeodon.com（China Tech News 🇨🇳 ChinaTech.EU） · 0 赞 · 1 转发 · 0 回复",
+      "lang": "en",
+      "publishedAt": "2026-12-13T11:33:40.000Z",
+      "firstSeenAt": "2026-12-13T12:00:46.958Z",
+      "score": 2,
+      "scoreLabel": "0 赞 · 1 转发",
+      "tags": [
+        "社交",
+        "社区",
+        "多模态"
+      ],
+      "evidence": {
+        "url": "https://mastodon.social/api/v1/timelines/tag/ai?limit=20",
+        "fetchedAt": "2026-12-13T12:00:46.957Z",
+        "httpStatus": 200,
+        "pointer": "api/v1/timelines/tag/ai · status id=117778783993976880"
+      },
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 1,
+      "heat": 122
+    },
+    {
+      "id": "bde3c40ffe05aa57a4f6fb711b768ada799b1282",
+      "kind": "discussion",
+      "source": "community",
+      "sourceLabel": "V2EX · AI 讨论",
+      "title": "[推广] 支持 GPT-6.3 Astra！Jarvis 公益站开放注册，首签 $300，新人每天另享 $100 Astra 额度",
+      "url": "https://www.v2ex.com/t/1264324",
+      "summary": "分享一个新开的 Codex 公益站——贾维斯（Jarvis），邮箱注册，无需邀请码，无需充值。 🔥 支持模型 GPT-6.3 Astra GPT-6 Astra GPT-6.1 Sol 🎁 新人福利 首次签到领取 $300 注册前 3 天，每天额外享有至少 $100 Astra 额度 💰 日常福利 每日签到 $300～$420 每消耗 $100 返还 $50，每天最多返 $500 Astra 每日额度为昨日 Sol 消耗的 30%，保底 $20 每日消耗达标可开战甲补给箱，最高开出 $2,000 邀请好友注册并使用，奖励 $200 + Mark II 补给箱 以上均为站内调用额度，两个 Astra 模型共享每日额度。 支持 Codex CLI、桌面版和 VS Code 插件。 🚀 公益站 https://jarvisai.to/ 📢 官方频道 https://t.me/jarvisai_do...",
+      "lang": "zh",
+      "publishedAt": "2026-12-13T11:32:08.000Z",
+      "firstSeenAt": "2026-12-13T12:00:45.444Z",
+      "score": null,
+      "scoreLabel": "",
+      "tags": [
+        "中文",
+        "社区",
+        "模型"
+      ],
+      "evidence": {
+        "url": "https://www.v2ex.com/index.xml",
+        "fetchedAt": "2026-12-13T12:00:40.525Z",
+        "httpStatus": 200,
+        "pointer": "v2ex RSS item: [推广] 支持 GPT-6.3 Astra！Jarvis 公益站开放注册，首签 $300，新人每天另"
+      },
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 1,
+      "heat": 129,
+      "image": "https://cdn.v2ex.com/avatar/5c68/39e1/28634_large.png?m=1350924637",
+      "imageSource": "原文 OG 封面"
+    },
+    {
+      "id": "de472e082ac3b93d99d40ec3d43d89e40e8514e3",
+      "kind": "discussion",
+      "source": "mastodon",
+      "sourceLabel": "Mastodon（联邦宇宙）",
+      "title": "@ sanityinc I'm glad I'm not the only one. # LLM text is perfectly good English, but reading it feels like wading through treacle. Can't...",
+      "url": "https://functional.cafe/@kupac/117778776777204187",
+      "summary": "@ sanityinc I'm glad I'm not the only one. # LLM text is perfectly good English, but reading it feels like wading through treacle. Can't explain why, but I have to reread whole paragraphs and think really hard to get their meaning... or... — @kupac@functional.cafe（kupac^ESC:wq） · 2 赞 · 0 转发 · 1 回复",
+      "lang": "en",
+      "publishedAt": "2026-12-13T11:31:50.000Z",
+      "firstSeenAt": "2026-12-13T12:00:46.958Z",
+      "score": 2,
+      "scoreLabel": "2 赞 · 0 转发",
+      "tags": [
+        "社交",
+        "社区"
+      ],
+      "evidence": {
+        "url": "https://mastodon.social/api/v1/timelines/tag/ai?limit=20",
+        "fetchedAt": "2026-12-13T12:00:46.957Z",
+        "httpStatus": 200,
+        "pointer": "api/v1/timelines/tag/ai · status id=117778776877483251"
+      },
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 1,
+      "heat": 140
+    },
+    {
+      "id": "d159efe47ae92b1d144e08e495cc214f2970f64d",
+      "kind": "news",
+      "source": "wired-ai",
+      "sourceLabel": "WIRED AI",
+      "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+      "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here",
+      "summary": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
+      "lang": "en",
+      "publishedAt": "2026-12-13T11:30:00.000Z",
+      "firstSeenAt": "2026-12-13T12:00:56.331Z",
+      "score": null,
+      "scoreLabel": "",
+      "tags": [
+        "英文",
+        "模型",
+        "多模态"
+      ],
+      "evidence": {
+        "url": "https://www.wired.com/feed/tag/ai/latest/rss",
+        "fetchedAt": "2026-12-13T12:00:56.330Z",
+        "httpStatus": 200,
+        "pointer": "feed item: I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here"
+      },
+      "image": "https://media.wired.com/clips/6b1bfdf0faf9889495c55e3f/master/pass/nano-banana____live-text-editing__silver-soda-can-text-3840x2160%20(1).mp4",
+      "imageSource": "RSS 原文配图",
+      "lastSeenAt": "2026-12-13T12:02:04.246Z",
+      "seenCount": 1,
+      "heat": 111
+    },
+    {
+      "id": "8f2210ff088379094f54ce3f3c74b43321877316",
+      "kind": "news",
+      "source": "marktechpost",
+      "sourceLabel": "MarkTechPost",
+      "title": "How LLMs Are Trained: A Step-by-Step Guide From Raw Web Text to Reasoning Models",
+      "url": "https://www.marktechpost.com/2026/12/13/how-llms-are-trained",
+      "summary": "Every modern LLM is built in 2 phases: pretraining on trillions of tokens, then post-training to make it useful. Meta’s Llama 3 405B consumed 15.6T text tokens and 3.8×10²⁵ FLOPs on up to 16,384 H100 GPUs. That base model was still not a chatbot. Supervised fine-tuning, preference optimization and, more recently, reinforcement learning turned it into one. This guide walks through each stage in order. Key Takeaways...",
+      "lang": "en",
+      "publishedAt": "2026-12-13T11:27:32.000Z",
+      "firstSeenAt": "2026-12-13T12:01:03.959Z",
+      "score": null,
+      "scoreLabel": "",
+      "tags": [
+        "英文",
+        "媒体",
+        "模型",
+        "推理"
+      ],
+      "evidence": {
+        "url": "https://www.marktechpost.com/feed/",
+        "fetchedAt": "2026-12-13T12:01:03.954Z",
+        "httpStatus": 200,
+        "pointer": "feed item: How LLMs Are Trained: A Step-by-Step Guide From Raw Web Text to Reasoning Models"
+      },
+      "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/image-d2067490-150x150.png",
+      "imageSource": "RSS 原文配图",
+      "lastSeenAt": "2026-12-13T12:02:04.248Z",
+      "seenCount": 1,
+      "heat": 111
+    },
+    {
+      "id": "8e38b226c45dd091bcaaf878a7452c5371ef518e",
+      "kind": "discussion",
+      "source": "mastodon",
+      "sourceLabel": "Mastodon（联邦宇宙）",
+      "title": "weet iemand hoe je die privacy lekkende teringtubbie uit # whatsapp krijgt? # privacy # ai",
+      "url": "https://sunny.garden/@hanscees/117778751432484409",
+      "summary": "weet iemand hoe je die privacy lekkende teringtubbie uit # whatsapp krijgt? # privacy # ai — @hanscees@sunny.garden（HansCees, moved recently 🍁🪺🐈🐈‍⬛🍋） · 0 赞 · 1 转发 · 1 回复",
+      "lang": "en",
+      "publishedAt": "2026-12-13T11:25:24.000Z",
+      "firstSeenAt": "2026-12-13T12:00:50.283Z",
+      "score": 2,
+      "scoreLabel": "0 赞 · 1 转发",
+      "tags": [
+        "社交",
+        "社区",
+        "产品"
+      ],
+      "evidence": {
+        "url": "https://sigmoid.social/api/v1/timelines/tag/ai?limit=20",
+        "fetchedAt": "2026-12-13T12:00:50.283Z",
+        "httpStatus": 200,
+        "pointer": "api/v1/timelines/tag/ai · status id=117778751709219187"
+      },
+      "image": "https://cdn.masto.host/sigmoidsocial/cache/media_attachments/files/117/778/751/592/310/209/small/70da622a51b6a3c9.png",
+      "imageSource": "Mastodon 帖子配图",
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 1,
+      "heat": 121
+    },
+    {
+      "id": "697858ac0b67e3aa18b01d2ab13dc69cc2c9cf2c",
+      "kind": "news",
+      "source": "the-decoder",
+      "sourceLabel": "The Decoder",
+      "title": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\"",
+      "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai",
+      "summary": "OpenAI has released 12 new math manuscripts, including a roughly 150-page proposed proof of the extended Riemann hypothesis. Math professor Abhishek Saha says the proof reads like \"a psychedelic dream conjured up by a superhuman AI, bearing little resemblance to recognisable human mathematics.\" MIT mathematician Andrew Sutherland reports that the proposed proofs passed Lean tests. The article Math professor calls...",
+      "lang": "en",
+      "publishedAt": "2026-12-13T11:22:52.000Z",
+      "firstSeenAt": "2026-12-13T12:00:56.054Z",
+      "score": null,
+      "scoreLabel": "",
+      "tags": [
+        "英文",
+        "开源"
+      ],
+      "evidence": {
+        "url": "https://the-decoder.com/feed/",
+        "fetchedAt": "2026-12-13T12:00:56.054Z",
+        "httpStatus": 200,
+        "pointer": "feed item: Math professor calls OpenAI's new extended Riemann hypothesis proof \"a..."
+      },
+      "image": "https://the-decoder.com/wp-content/uploads/2026/09/openai_math_solutions.png",
+      "imageSource": "RSS 原文配图",
+      "lastSeenAt": "2026-12-13T12:02:04.246Z",
+      "seenCount": 1,
+      "heat": 111
+    },
+    {
+      "id": "b835c5e561d15b7129054c61b6b7aa5c61accb57",
+      "kind": "discussion",
+      "source": "community",
+      "sourceLabel": "V2EX · AI 讨论",
+      "title": "[分享发现] 不花费任何 Token 就能修改按钮颜色",
+      "url": "https://www.v2ex.com/t/1264323",
+      "summary": "用任何文本编辑软件，打开 AI 生成网页的源码，找到按钮，直接可以修改代码。 保存就能生效。 0 Token 消耗，不知道是否可以作为降本增效的产出，写到年终总结中。",
+      "lang": "zh",
+      "publishedAt": "2026-12-13T11:16:24.000Z",
+      "firstSeenAt": "2026-12-13T12:00:45.444Z",
+      "score": null,
+      "scoreLabel": "",
+      "tags": [
+        "中文",
+        "社区"
+      ],
+      "evidence": {
+        "url": "https://www.v2ex.com/index.xml",
+        "fetchedAt": "2026-12-13T12:00:40.525Z",
+        "httpStatus": 200,
+        "pointer": "v2ex RSS item: [分享发现] 不花费任何 Token 就能修改按钮颜色"
+      },
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 1,
+      "heat": 111,
+      "image": "https://cdn.v2ex.com/avatar/5fd5/33c7/136189_xlarge.png?m=1791615332",
       "imageSource": "原文 OG 封面"
     },
     {
@@ -51,15 +524,246 @@
       ],
       "evidence": {
         "url": "https://www.infoq.cn/feed",
-        "fetchedAt": "2026-12-13T09:14:51.818Z",
+        "fetchedAt": "2026-12-13T12:00:42.286Z",
         "httpStatus": 200,
         "pointer": "infoq-cn RSS item: CircleCI 扩展智能测试能力，降低 CICD 成本、加速 AI 驱动开发"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.241Z",
-      "seenCount": 3,
-      "heat": 100,
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 4,
+      "heat": 98,
       "image": "https://static001.infoq.cn/resource/image/51/c9/51b9c30c59fa22ff3171a16a9f58ccc9.jpg",
       "imageSource": "原文 OG 封面"
+    },
+    {
+      "id": "c177f3f69070c375eda350d48907eeb6939f9218",
+      "kind": "news",
+      "source": "ithome",
+      "sourceLabel": "IT之家",
+      "title": "消息称小米 18 Fold 中折叠手机销量约 13.05 万台",
+      "url": "https://www.ithome.com/1/041/228.htm",
+      "summary": "IT之家 12 月 13 日消息，据长期关注国内手机市场份额的数码博主 @RD观测 透露，截至 2026 年第 48 周（11 月 23 日-11 月 29 日）， 小米 18 Fold 中折叠手机销量约 13.05 万台 。 IT之家了解到， 小米 18 Fold 中折叠手机发布于 9 月 7 日 ，首发玄戒 O3 芯片，配备 5.38″ 外屏 +7.58″ 内屏，并后置徕卡专业三摄， 最新售价 11999 元起 。 在 9 月 23 日的小米秋季新品发布会上，小米集团合伙人 / 总裁、手机部总裁、小米品牌总经理卢伟冰宣布， 小米 18 Fold 中折叠手机首销零售量同比上代大折叠增长 300% 。",
+      "lang": "zh",
+      "publishedAt": "2026-12-13T10:49:02.000Z",
+      "firstSeenAt": "2026-12-13T12:00:49.689Z",
+      "score": null,
+      "scoreLabel": "",
+      "tags": [
+        "中文",
+        "产品"
+      ],
+      "evidence": {
+        "url": "https://www.ithome.com/rss/",
+        "fetchedAt": "2026-12-13T12:00:49.686Z",
+        "httpStatus": 200,
+        "pointer": "feed item: 消息称小米 18 Fold 中折叠手机销量约 13.05 万台"
+      },
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 1,
+      "heat": 110
+    },
+    {
+      "id": "82a31c464c3d1590fa252092b28cc4f806022f8d",
+      "kind": "news",
+      "source": "the-decoder",
+      "sourceLabel": "The Decoder",
+      "title": "How decades of human management research could guide the design of AI agent teams",
+      "url": "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams",
+      "summary": "Stanford researchers want to apply decades of management research to AI agents. In early tests, an agent system designed around principles from organizational research solved 78 percent of a set of difficult math problems, compared with 35 percent for agents working entirely on their own. But it also cost nearly three times as much to run as a four-agent team. The article How decades of human management research...",
+      "lang": "en",
+      "publishedAt": "2026-12-13T10:41:16.000Z",
+      "firstSeenAt": "2026-12-13T12:00:56.054Z",
+      "score": null,
+      "scoreLabel": "",
+      "tags": [
+        "英文",
+        "智能体",
+        "产品"
+      ],
+      "evidence": {
+        "url": "https://the-decoder.com/feed/",
+        "fetchedAt": "2026-12-13T12:00:56.054Z",
+        "httpStatus": 200,
+        "pointer": "feed item: How decades of human management research could guide the design of AI agent..."
+      },
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/agent-management-science.jpg",
+      "imageSource": "RSS 原文配图",
+      "lastSeenAt": "2026-12-13T12:02:04.246Z",
+      "seenCount": 1,
+      "heat": 128
+    },
+    {
+      "id": "57c0ac3fda5c8771e8ecf64a1a227d35d181dbca",
+      "kind": "discussion",
+      "source": "community",
+      "sourceLabel": "V2EX · AI 讨论",
+      "title": "[程序员] 分享一个好设备，TR205 有蓝牙 WIFI 适合做离线签名/OTP 等功能的小设备",
+      "url": "https://www.v2ex.com/t/1264318",
+      "summary": "https://github.com/DocWorkBox/vibe-coding-wand 这个仓库 打开 ADB 后 用 code agent 就能发挥你的想象，把这个设备做成你任何想要的工作 价格很便宜，咸鱼全新的 60 块钱",
+      "lang": "zh",
+      "publishedAt": "2026-12-13T10:38:16.000Z",
+      "firstSeenAt": "2026-12-13T12:00:45.444Z",
+      "score": null,
+      "scoreLabel": "",
+      "tags": [
+        "中文",
+        "社区",
+        "智能体",
+        "开源"
+      ],
+      "evidence": {
+        "url": "https://www.v2ex.com/index.xml",
+        "fetchedAt": "2026-12-13T12:00:40.525Z",
+        "httpStatus": 200,
+        "pointer": "v2ex RSS item: [程序员] 分享一个好设备，TR205 有蓝牙 WIFI 适合做离线签名/OTP 等功能的小设备"
+      },
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 1,
+      "heat": 128,
+      "image": "https://cdn.v2ex.com/avatar/bb59/c0e8/510192_xlarge.png?m=1793812085",
+      "imageSource": "原文 OG 封面"
+    },
+    {
+      "id": "ba4decfda78626c899c7c7a39e526acaa00f5365",
+      "kind": "discussion",
+      "source": "community",
+      "sourceLabel": "V2EX · AI 讨论",
+      "title": "[职场话题] 学点什么面对以后的生活呢？",
+      "url": "https://www.v2ex.com/t/1264317",
+      "summary": "应该分 2 种类型？ 婚前婚后？ 我和 ai 多次沟通 ai 说还是学电工 然后搞 plc 编程 以后可以润出去。 再有就是出国学修飞机 你们觉得怎么样？ 值不值得背水一战？ 还是学学后端 再找找工作？（题主 10 年前端） 你说没工作吧，干点啥还挣不出口吃的呢？我刚进 30，我前女友刚毕业都去了个医疗运营公司 一个月 3000 块都能吊我，我之前工资是她 16 倍，但是人家 3000 块挣的都很开心，还让我也去她那上班。。。你们怎么抉择？是再等等？ 还是随便找个工作应付生活？等到啥时候？",
+      "lang": "zh",
+      "publishedAt": "2026-12-13T10:29:40.000Z",
+      "firstSeenAt": "2026-12-13T12:00:45.444Z",
+      "score": null,
+      "scoreLabel": "",
+      "tags": [
+        "中文",
+        "社区"
+      ],
+      "evidence": {
+        "url": "https://www.v2ex.com/index.xml",
+        "fetchedAt": "2026-12-13T12:00:40.525Z",
+        "httpStatus": 200,
+        "pointer": "v2ex RSS item: [职场话题] 学点什么面对以后的生活呢？"
+      },
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 1,
+      "heat": 109,
+      "image": "https://cdn.v2ex.com/gravatar/3a179503e5826041cbee9439a4168c8b?s=73&d=retro",
+      "imageSource": "原文 OG 封面"
+    },
+    {
+      "id": "7adea563e2bf325da0998f3e21e446617cf4cacb",
+      "kind": "news",
+      "source": "ithome",
+      "sourceLabel": "IT之家",
+      "title": "金山办公 CEO 章庆元：员工用 AI 写 PPT 对企业的价值并不大",
+      "url": "https://www.ithome.com/1/041/225.htm",
+      "summary": "IT之家 12 月 13 日消息，据睿见 Economy 消息，第二十四届《中国企业家》影响力企业家年会于 12 月 11 日-13 日在北京举行，金山办公 CEO 章庆元出席并演讲。 IT之家从原报道获悉，章庆元表示，AI 其实已经发展了很多年，很多用户和企业也都开始在内部投入、使用 AI 产品。但他发现一个问题：员工个人用 AI 用得很开心，企业用下来，感觉却跟每个员工的个体体验不一样。 这名 CEO 认为，这种问题本质上是因为员工个体和企业的关注点不一样，员工可能关心的是少加班，而企业首先关心的是 AI 能不能帮它提效、增收、降本，还关心可控、可运营、安全等，以及是不是对业务真的有帮助。 他说道，现在市场上很多产品的广告词是“帮你写 PPT”。金山办公虽然是做文档出身的，但公司内部一直在强调： 今天 AI 写 PPT、写文档，对企业的价值并不是真正的大 ；企业真正关心的是如何降本增收，如何让 AI...",
+      "lang": "zh",
+      "publishedAt": "2026-12-13T10:27:40.000Z",
+      "firstSeenAt": "2026-12-13T12:00:49.689Z",
+      "score": null,
+      "scoreLabel": "",
+      "tags": [
+        "中文",
+        "安全"
+      ],
+      "evidence": {
+        "url": "https://www.ithome.com/rss/",
+        "fetchedAt": "2026-12-13T12:00:49.686Z",
+        "httpStatus": 200,
+        "pointer": "feed item: 金山办公 CEO 章庆元：员工用 AI 写 PPT 对企业的价值并不大"
+      },
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 1,
+      "heat": 127
+    },
+    {
+      "id": "43f29a3de53355169f3d2c6c1a0eb520a39cc174",
+      "kind": "news",
+      "source": "marktechpost",
+      "sourceLabel": "MarkTechPost",
+      "title": "Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6 Species",
+      "url": "https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions",
+      "summary": "Google DeepMind has released AlphaFold Kinome , a model built on AlphaFold 3 . AlphaFold Kinome predicts which kinase adds a phosphate tag to a given protein site. It ranks every candidate serine/threonine kinase for that site, with a calibrated confidence score. The research team released 154,683,151 predictions across 6 species in the AlphaFold Database . For computational biologists, this turns a costly wet-lab...",
+      "lang": "en",
+      "publishedAt": "2026-12-13T10:25:40.000Z",
+      "firstSeenAt": "2026-12-13T12:01:03.959Z",
+      "score": null,
+      "scoreLabel": "",
+      "tags": [
+        "英文",
+        "媒体",
+        "模型",
+        "开源"
+      ],
+      "evidence": {
+        "url": "https://www.marktechpost.com/feed/",
+        "fetchedAt": "2026-12-13T12:01:03.954Z",
+        "httpStatus": 200,
+        "pointer": "feed item: Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6..."
+      },
+      "lastSeenAt": "2026-12-13T12:02:04.248Z",
+      "seenCount": 1,
+      "heat": 109
+    },
+    {
+      "id": "2b3fdab4dda465b7161edb7a37489b0d0332748a",
+      "kind": "discussion",
+      "source": "community",
+      "sourceLabel": "V2EX · AI 讨论",
+      "title": "[推广] [1213] GPT、Gemini 官方订阅代充 GPT PLUS ¥115 | 出协议（按次/源码）",
+      "url": "https://www.v2ex.com/t/1264311",
+      "summary": "✅ 正规卡充 ｜ 🔒 一卡一充 ｜ 🔄 支持同卡续费 ｜ 质保订阅不质保封号，可开票 GPT 订阅等级 🇵🇭 菲律宾区 🇨🇱智利区 ChatGPT Plus ¥115 ChatGPT Pro 100 - ¥630 ChatGPT Pro 200 ¥1045 ChatGPT Pro 500 - ¥3100 点我自助下单 Gemini 正价代充+服务费",
+      "lang": "zh",
+      "publishedAt": "2026-12-13T10:05:36.000Z",
+      "firstSeenAt": "2026-12-13T12:00:45.444Z",
+      "score": null,
+      "scoreLabel": "",
+      "tags": [
+        "中文",
+        "社区",
+        "模型"
+      ],
+      "evidence": {
+        "url": "https://www.v2ex.com/index.xml",
+        "fetchedAt": "2026-12-13T12:00:40.525Z",
+        "httpStatus": 200,
+        "pointer": "v2ex RSS item: [推广] [1213] GPT、Gemini 官方订阅代充 GPT PLUS ¥115 | 出协议（"
+      },
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 1,
+      "heat": 145,
+      "image": "https://cdn.v2ex.com/avatar/715a/416c/617043_xlarge.png?m=1699265557",
+      "imageSource": "原文 OG 封面"
+    },
+    {
+      "id": "314fbb1ecaa1b8adb0eb6593332a8d76b933717f",
+      "kind": "discussion",
+      "source": "lesswrong",
+      "sourceLabel": "LessWrong",
+      "title": "Reproducing 28 Blacklight pseudorandom \"data\" findings",
+      "url": "https://www.lesswrong.com/posts/T9eCXfFLJxgp7Q98a/reproducing-28-blacklight-pseudorandom-data-findings",
+      "summary": "Blacklight is an anonymous organization that used AI to find pseudorandom number (PRN) sequences presented as \"data\" in academic articles, often published in high-impact journals like Nature. They claim to have scanned over a million articles, filtered out cases where the PRN use was legitimate, such as simulations, found thousands of cases where PRNs were presented as \"data,\" and presented 500 examples. I am...",
+      "lang": "en",
+      "publishedAt": "2026-12-13T10:03:34.000Z",
+      "firstSeenAt": "2026-12-13T12:01:03.845Z",
+      "score": null,
+      "scoreLabel": "",
+      "tags": [
+        "社区"
+      ],
+      "evidence": {
+        "url": "https://www.lesswrong.com/feed.xml",
+        "fetchedAt": "2026-12-13T12:01:03.833Z",
+        "httpStatus": 200,
+        "pointer": "feed item: Reproducing 28 Blacklight pseudorandom \"data\" findings"
+      },
+      "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797146803/lexical_client_uploads/nbpugi3cygpzec3od3to.png",
+      "imageSource": "RSS 原文配图",
+      "lastSeenAt": "2026-12-13T12:02:04.248Z",
+      "seenCount": 1,
+      "heat": 109
     },
     {
       "id": "e5c3f3f47cd5fb08472879b0df161a9acbac43f8",
@@ -80,77 +784,103 @@
       ],
       "evidence": {
         "url": "https://www.infoq.cn/feed",
-        "fetchedAt": "2026-12-13T09:14:51.818Z",
+        "fetchedAt": "2026-12-13T12:00:42.286Z",
         "httpStatus": 200,
         "pointer": "infoq-cn RSS item: Azure HorizonDB 正式上线，内置向量检索与 AI 能力的 PostgreSQL 数据库"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.241Z",
-      "seenCount": 3,
-      "heat": 100,
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 4,
+      "heat": 97,
       "image": "https://static001.infoq.cn/resource/image/b5/ca/b55549d8086d91444b1d1a966a8056ca.png",
       "imageSource": "原文 OG 封面"
     },
     {
-      "id": "889ea1c117f15b3172d305835b21dbdb4895b8c0",
-      "kind": "repo",
-      "source": "github",
-      "sourceLabel": "GitHub 涨星榜",
-      "title": "deepseek-ai/deepseek-harness 涨 485 星",
-      "url": "https://github.com/deepseek-ai/deepseek-harness",
-      "summary": "DeepSeek Harness: Everything is a Plugin. · 当前 294227 stars",
+      "id": "551040c5a5a8f8dd1bb1a0e207d7ec3ed95a9bb5",
+      "kind": "news",
+      "source": "tmtpost",
+      "sourceLabel": "钛媒体",
+      "title": "20min做出网页版“王者荣耀”，GPT-6.3这次是真藏不住了",
+      "url": "https://www.tmtpost.com/8238721.html",
+      "summary": "（本文作者为 AI商业奇观，钛媒体经授权发布） 文 | AI商业奇观 这个周末，科技圈被同一个模型刷了屏。 猎豹移动董事长傅盛发了个实测：20 分钟，让 GPT-6.3 Astra 自己调用多个智能体并行干活，做出一个网页版的\"王者荣耀\"。他上个月用 Claude Fable 5.2 干同样的活，花了一整晚，前后还改了好几轮。 另一边，游戏科学创始人，制作出黑神话悟空的冯骥看完实测，用\"惨绝人寰\"四个字概括自己的感受。他放出一段叫《差一点》的短片 - - 这部片子由 GPT-6.3 Astra 在 Ultra 档位耗时 53 分钟生成，全程没调用任何外部文生视频接口，是它自己写代码操控 Blender、生成程序化三维动画、再合成原创音乐，一次性出来，没做二次修改。 官方说它是最强旗舰，第一批用户直接把它扔进了真活里。那么问题来了：官方讲的那些\"最牛的地方\"，和真跑出来的结果，到底对不对得上？...",
       "lang": "zh",
-      "publishedAt": "2026-12-13T09:14:31.912Z",
-      "firstSeenAt": "2026-10-29T21:00:09.948Z",
-      "score": 485,
-      "scoreLabel": "涨 485 星 / 20h",
+      "publishedAt": "2026-12-13T09:56:52.000Z",
+      "firstSeenAt": "2026-12-13T12:00:54.563Z",
+      "score": null,
+      "scoreLabel": "",
       "tags": [
-        "开源",
-        "涨星",
+        "中文",
         "模型",
-        "智能体"
+        "智能体",
+        "产品"
       ],
       "evidence": {
-        "url": "https://api.github.com/repos/deepseek-ai/deepseek-harness",
-        "fetchedAt": "2026-12-13T09:14:37.324Z",
+        "url": "https://www.tmtpost.com/rss",
+        "fetchedAt": "2026-12-13T12:00:54.562Z",
         "httpStatus": 200,
-        "pointer": "stargazers_count=294227 · 对比 2026-12-12T11:08:42.389Z"
+        "pointer": "feed item: 20min做出网页版“王者荣耀”，GPT-6.3这次是真藏不住了"
       },
-      "image": "https://github.com/deepseek-ai.png?size=96",
-      "imageSource": "GitHub 仓库头像",
-      "lastSeenAt": "2026-12-13T09:15:12.240Z",
-      "seenCount": 384,
-      "heat": 195
+      "lastSeenAt": "2026-12-13T12:02:04.246Z",
+      "seenCount": 1,
+      "heat": 153
     },
     {
-      "id": "7d8321c30b48b6e40a60524e22c876373e781db7",
-      "kind": "repo",
-      "source": "github",
-      "sourceLabel": "GitHub 涨星榜",
-      "title": "ggml-org/llama.cpp 涨 167 星",
-      "url": "https://github.com/ggml-org/llama.cpp",
-      "summary": "LLM inference in C/C++ · 当前 139055 stars",
-      "lang": "zh",
-      "publishedAt": "2026-12-13T09:14:31.912Z",
-      "firstSeenAt": "2026-12-04T04:09:39.471Z",
-      "score": 167,
-      "scoreLabel": "涨 167 星 / 20h",
+      "id": "f5d9679e051f40e838cf519f8dc77bb4568262f9",
+      "kind": "discussion",
+      "source": "mastodon",
+      "sourceLabel": "Mastodon（联邦宇宙）",
+      "title": "# Ollama was a good # LLM entry point once upon a time, but as it slips ever further into irrelevancy thanks to much better alternatives...",
+      "url": "https://defcon.social/@fortyseven/117778357937225500",
+      "summary": "# Ollama was a good # LLM entry point once upon a time, but as it slips ever further into irrelevancy thanks to much better alternatives (llama-router via llamacpp, Strata, etc), the more they scramble to retain those remaining users.... — @fortyseven@defcon.social（Dr. Fortyseven 🥃 █▓▒░） · 0 赞 · 1 转发 · 1 回复",
+      "lang": "en",
+      "publishedAt": "2026-12-13T09:45:19.000Z",
+      "firstSeenAt": "2026-12-13T12:00:48.264Z",
+      "score": 2,
+      "scoreLabel": "0 赞 · 1 转发",
       "tags": [
-        "开源",
-        "涨星",
-        "模型",
-        "推理"
+        "社交",
+        "社区",
+        "模型"
       ],
       "evidence": {
-        "url": "https://api.github.com/repos/ggml-org/llama.cpp",
-        "fetchedAt": "2026-12-13T09:14:40.306Z",
+        "url": "https://mastodon.social/api/v1/timelines/tag/LLM?limit=20",
+        "fetchedAt": "2026-12-13T12:00:48.264Z",
         "httpStatus": 200,
-        "pointer": "stargazers_count=139055 · 对比 2026-12-12T11:08:42.389Z"
+        "pointer": "api/v1/timelines/tag/LLM · status id=117778358137906191"
       },
-      "image": "https://github.com/ggml-org.png?size=96",
-      "imageSource": "GitHub 仓库头像",
-      "lastSeenAt": "2026-12-13T09:15:12.240Z",
-      "seenCount": 72,
-      "heat": 167
+      "image": "https://files.mastodon.social/cache/media_attachments/files/117/778/357/998/105/265/small/f18cd4c43ae230b0.png",
+      "imageSource": "Mastodon 帖子配图",
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 1,
+      "heat": 119
+    },
+    {
+      "id": "5538b499aefd29e1107bcf39d1abb65167527620",
+      "kind": "news",
+      "source": "techmeme",
+      "sourceLabel": "Techmeme",
+      "title": "A Nasdaq index of cybersecurity stocks is up 50% YTD as AI threat fears mount; PANW, CRWD, and FTNT rank among the S&P 500's top 10 gainers, each up over 100% (Financial Times)",
+      "url": "https://www.techmeme.com/261213/p11",
+      "summary": "Financial Times : A Nasdaq index of cybersecurity stocks is up 50% YTD as AI threat fears mount; PANW, CRWD, and FTNT rank among the S&P 500's top 10 gainers, each up over 100% - Investors plough funds into sector as artificial intelligence threatens to turbocharge cyber threats",
+      "lang": "en",
+      "publishedAt": "2026-12-13T09:35:05.000Z",
+      "firstSeenAt": "2026-12-13T12:01:03.233Z",
+      "score": null,
+      "scoreLabel": "",
+      "tags": [
+        "英文",
+        "安全"
+      ],
+      "evidence": {
+        "url": "https://www.techmeme.com/feed.xml",
+        "fetchedAt": "2026-12-13T12:01:03.232Z",
+        "httpStatus": 200,
+        "pointer": "feed item: A Nasdaq index of cybersecurity stocks is up 50% YTD as AI threat fears mount;..."
+      },
+      "image": "https://www.techmeme.com/261213/i11.jpg",
+      "imageSource": "RSS 原文配图",
+      "lastSeenAt": "2026-12-13T12:02:04.248Z",
+      "seenCount": 1,
+      "heat": 108
     },
     {
       "id": "0a47c61de717e8e621347c9b3a1b0dfb3d5af175",
@@ -269,6 +999,32 @@
       "imageSource": "原文 OG 封面"
     },
     {
+      "id": "075523a29e081dbdb6750b71baeb4cf2f255c1c7",
+      "kind": "news",
+      "source": "ithome",
+      "sourceLabel": "IT之家",
+      "title": "LG Display 将于 CES 2027 展示新型机器人显示屏，专为人形机器人打造",
+      "url": "https://www.ithome.com/1/041/194.htm",
+      "summary": "IT之家 12 月 13 日消息，LG Display 昨日宣布，公司将于明年 1 月在美国拉斯维加斯的 CES 2027 展会上，展示全球首款专为人形机器人打造的 Real-Face Display（真实面孔显示屏），同步展示新一代显示解决方案，旨在“重新定义未来移动出行体验”。 IT之家从官方新闻稿获悉，这款机器人显示屏能够呈现自然、接近人类的外观以及逼真的面部表情，减少机器人的恐怖谷效应。该产品仅通过软件控制，就能根据不同情境细致地调整面部表情，无需增加额外硬件组件。 ▲ 图源：LG Display 同时，该产品集成眼球追踪技术，使机器人的视线和面部表情能根据用户观看角度自然调整。即使用户转头或在周围移动，机器人也能保持自然、连贯的眼神交流，让用户产生正在与真人互动的感觉。 Real-Face Display...",
+      "lang": "zh",
+      "publishedAt": "2026-12-13T09:03:59.000Z",
+      "firstSeenAt": "2026-12-13T12:00:49.689Z",
+      "score": null,
+      "scoreLabel": "",
+      "tags": [
+        "中文"
+      ],
+      "evidence": {
+        "url": "https://www.ithome.com/rss/",
+        "fetchedAt": "2026-12-13T12:00:49.686Z",
+        "httpStatus": 200,
+        "pointer": "feed item: LG Display 将于 CES 2027 展示新型机器人显示屏，专为人形机器人打造"
+      },
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 1,
+      "heat": 107
+    },
+    {
       "id": "60c79cfe05b4b654c658b533524cf258e0c2bdc3",
       "kind": "discussion",
       "source": "mastodon",
@@ -334,26 +1090,26 @@
       "sourceLabel": "Mastodon（联邦宇宙）",
       "title": "CLI-Anything Hub : un registre et gestionnaire de paquets qui permet à vos agents IA de trouver, installer et piloter des logiciels en...",
       "url": "https://mastodon.social/@camilleroux/117778181072857141",
-      "summary": "CLI-Anything Hub : un registre et gestionnaire de paquets qui permet à vos agents IA de trouver, installer et piloter des logiciels en ligne de commande. Il couvre FreeCAD, Blender et Draw.io, sans interface graphique. ⬇️ https://... — @camilleroux（Camille Roux） · 1 赞 · 0 转发 · 0 回复",
+      "summary": "CLI-Anything Hub : un registre et gestionnaire de paquets qui permet à vos agents IA de trouver, installer et piloter des logiciels en ligne de commande. Il couvre FreeCAD, Blender et Draw.io, sans interface graphique. ⬇️ https://... — @camilleroux（Camille Roux） · 2 赞 · 0 转发 · 0 回复",
       "lang": "en",
       "publishedAt": "2026-12-13T09:00:21.163Z",
       "firstSeenAt": "2026-12-13T09:14:51.953Z",
-      "score": 1,
-      "scoreLabel": "1 赞 · 0 转发",
+      "score": 2,
+      "scoreLabel": "2 赞 · 0 转发",
       "tags": [
         "社交",
         "社区",
         "智能体"
       ],
       "evidence": {
-        "url": "https://mastodon.social/api/v1/timelines/tag/ai?limit=20",
-        "fetchedAt": "2026-12-13T09:14:51.951Z",
+        "url": "https://mastodon.social/api/v1/timelines/tag/LLM?limit=20",
+        "fetchedAt": "2026-12-13T12:00:48.264Z",
         "httpStatus": 200,
-        "pointer": "api/v1/timelines/tag/ai · status id=117778181072857141"
+        "pointer": "api/v1/timelines/tag/LLM · status id=117778181072857141"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.241Z",
-      "seenCount": 1,
-      "heat": 136
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 2,
+      "heat": 123
     },
     {
       "id": "35c3ed39e35d0af6c14e2f88bee0cbe45faf9954",
@@ -433,13 +1189,13 @@
       ],
       "evidence": {
         "url": "https://www.ithome.com/rss/",
-        "fetchedAt": "2026-12-13T09:14:53.644Z",
+        "fetchedAt": "2026-12-13T12:00:49.686Z",
         "httpStatus": 200,
         "pointer": "feed item: 补贴到手价约 1439.1 元：铁威马 F2-213 两盘位 NAS 开售，RK3576 八核处理器"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.242Z",
-      "seenCount": 1,
-      "heat": 129
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 2,
+      "heat": 113
     },
     {
       "id": "3d32dd980eee39e504df113c07a2bc61b4196a4e",
@@ -462,13 +1218,13 @@
       ],
       "evidence": {
         "url": "https://www.ithome.com/rss/",
-        "fetchedAt": "2026-12-13T09:14:53.644Z",
+        "fetchedAt": "2026-12-13T12:00:49.686Z",
         "httpStatus": 200,
         "pointer": "feed item: 仙工智能叶杨笙：具身智能不等“ChatGPT 时刻”，先把机器人放进真实场景"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.242Z",
-      "seenCount": 1,
-      "heat": 147
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 2,
+      "heat": 131
     },
     {
       "id": "5ecd0ca44906930dc019c8aab96ea94e7b6311fe",
@@ -545,13 +1301,13 @@
       ],
       "evidence": {
         "url": "https://www.ithome.com/rss/",
-        "fetchedAt": "2026-12-13T09:14:53.644Z",
+        "fetchedAt": "2026-12-13T12:00:49.686Z",
         "httpStatus": 200,
         "pointer": "feed item: MiniMax 宣布 M Plan 订阅上线 DeepSeek Flash 模型，比 M4 单独运行节省约 72-77%"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.242Z",
-      "seenCount": 1,
-      "heat": 156
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 2,
+      "heat": 139
     },
     {
       "id": "e3b87ee6c23db519e9cef34d68cd09c07643d917",
@@ -572,13 +1328,13 @@
       ],
       "evidence": {
         "url": "https://www.tmtpost.com/rss",
-        "fetchedAt": "2026-12-13T09:14:59.786Z",
+        "fetchedAt": "2026-12-13T12:00:54.562Z",
         "httpStatus": 200,
         "pointer": "feed item: 净利涨 105%，英伟达却撕了普华永道的意见"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.242Z",
-      "seenCount": 1,
-      "heat": 111
+      "lastSeenAt": "2026-12-13T12:02:04.246Z",
+      "seenCount": 2,
+      "heat": 94
     },
     {
       "id": "b59a2011485bcd17d3f9d58c800f5333e83635a3",
@@ -600,13 +1356,13 @@
       ],
       "evidence": {
         "url": "https://www.tmtpost.com/rss",
-        "fetchedAt": "2026-12-13T09:14:59.786Z",
+        "fetchedAt": "2026-12-13T12:00:54.562Z",
         "httpStatus": 200,
         "pointer": "feed item: Meta不再执着造一个“万物原点”？"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.242Z",
-      "seenCount": 1,
-      "heat": 129
+      "lastSeenAt": "2026-12-13T12:02:04.246Z",
+      "seenCount": 2,
+      "heat": 112
     },
     {
       "id": "0a26bc788a8ae46d4f8688fd88e789f3842a179a",
@@ -775,13 +1531,13 @@
       ],
       "evidence": {
         "url": "https://www.tmtpost.com/rss",
-        "fetchedAt": "2026-12-13T09:14:59.786Z",
+        "fetchedAt": "2026-12-13T12:00:54.562Z",
         "httpStatus": 200,
         "pointer": "feed item: 澳门这场自动驾驶圆桌，三家公司谈的都是全球市场的规模化门槛"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.242Z",
-      "seenCount": 1,
-      "heat": 110
+      "lastSeenAt": "2026-12-13T12:02:04.246Z",
+      "seenCount": 2,
+      "heat": 94
     },
     {
       "id": "db4b3a8565f62aad1a61d137b3a869cf9115c2b4",
@@ -830,13 +1586,13 @@
       ],
       "evidence": {
         "url": "https://www.ithome.com/rss/",
-        "fetchedAt": "2026-12-13T09:14:53.644Z",
+        "fetchedAt": "2026-12-13T12:00:49.686Z",
         "httpStatus": 200,
         "pointer": "feed item: 倍思飓风 8 号 200W 桌面充电站开售：自带 4 根伸缩线共 5C+1A、风冷散热，699 元"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.242Z",
-      "seenCount": 1,
-      "heat": 128
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 2,
+      "heat": 111
     },
     {
       "id": "332673199a77ebb86507b590071db3f52e537753",
@@ -944,13 +1700,13 @@
       ],
       "evidence": {
         "url": "https://www.ithome.com/rss/",
-        "fetchedAt": "2026-12-13T09:14:53.644Z",
+        "fetchedAt": "2026-12-13T12:00:49.686Z",
         "httpStatus": 200,
         "pointer": "feed item: SK 集团会长崔泰源驳斥 AI 泡沫论，预测存储芯片需求将保持强劲"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.242Z",
-      "seenCount": 1,
-      "heat": 128
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 2,
+      "heat": 111
     },
     {
       "id": "b6bf1e14fa6f1eb5a2142cf9ade6f9eac254339f",
@@ -1032,13 +1788,13 @@
       ],
       "evidence": {
         "url": "https://www.tmtpost.com/rss",
-        "fetchedAt": "2026-12-13T09:14:59.786Z",
+        "fetchedAt": "2026-12-13T12:00:54.562Z",
         "httpStatus": 200,
         "pointer": "feed item: 实测GPT-6.3 Astra：VibeResearch，等来了它的Persistent Mode"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.242Z",
-      "seenCount": 1,
-      "heat": 155
+      "lastSeenAt": "2026-12-13T12:02:04.246Z",
+      "seenCount": 2,
+      "heat": 138
     },
     {
       "id": "6331d369ffe1243a603a599e823d92a9001dba30",
@@ -1058,13 +1814,13 @@
       ],
       "evidence": {
         "url": "https://www.ithome.com/rss/",
-        "fetchedAt": "2026-12-13T09:14:53.644Z",
+        "fetchedAt": "2026-12-13T12:00:49.686Z",
         "httpStatus": 200,
         "pointer": "feed item: 传音推出 itel VistaTab 32 平板：11 英寸 2.5K 屏幕、联发科 Helio G200 芯片"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.242Z",
-      "seenCount": 1,
-      "heat": 110
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 2,
+      "heat": 93
     },
     {
       "id": "ddc6f656d143dcd03414151dd86578d6c41ce1f7",
@@ -1172,13 +1928,13 @@
       ],
       "evidence": {
         "url": "https://www.ithome.com/rss/",
-        "fetchedAt": "2026-12-13T09:14:53.644Z",
+        "fetchedAt": "2026-12-13T12:00:49.686Z",
         "httpStatus": 200,
         "pointer": "feed item: 三星考虑向韩国 AI 芯片企业 Rebellions 投资约 3000 亿韩元，双方合作关系有望扩展至股权层面"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.242Z",
-      "seenCount": 1,
-      "heat": 109
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 2,
+      "heat": 92
     },
     {
       "id": "a5f40f40571f4b4023297385a381d751b283417a",
@@ -1202,13 +1958,13 @@
       ],
       "evidence": {
         "url": "https://www.ithome.com/rss/",
-        "fetchedAt": "2026-12-13T09:14:53.644Z",
+        "fetchedAt": "2026-12-13T12:00:49.686Z",
         "httpStatus": 200,
         "pointer": "feed item: 软通动力联合华为发布首个基于 MindAgent 的智能体一体机"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.242Z",
-      "seenCount": 1,
-      "heat": 154
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 2,
+      "heat": 137
     },
     {
       "id": "741765cda5fb837b151347d8546aa1b792e9b646",
@@ -1231,13 +1987,13 @@
       ],
       "evidence": {
         "url": "https://www.ithome.com/rss/",
-        "fetchedAt": "2026-12-13T09:14:53.644Z",
+        "fetchedAt": "2026-12-13T12:00:49.686Z",
         "httpStatus": 200,
         "pointer": "feed item: 华为昇腾：“国芯训国模”是必经之路，头部大模型全链路适配提速"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.242Z",
-      "seenCount": 1,
-      "heat": 154
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 2,
+      "heat": 137
     },
     {
       "id": "5c9834503dc6d3f54207a52b4f716fee77678816",
@@ -1287,15 +2043,15 @@
       ],
       "evidence": {
         "url": "https://www.unite.ai/feed/",
-        "fetchedAt": "2026-12-13T09:15:01.104Z",
+        "fetchedAt": "2026-12-13T12:01:05.201Z",
         "httpStatus": 200,
         "pointer": "feed item: AI46 Signs MoU to Build Jordan’s Physical AI Data Infrastructure"
       },
       "image": "https://www.unite.ai/wp-content/uploads/2026/12/ai46-signs-mou-to-build-jordans-physical-ai-data-infrastructure.webp",
       "imageSource": "RSS 原文配图",
-      "lastSeenAt": "2026-12-13T09:15:12.245Z",
-      "seenCount": 1,
-      "heat": 108
+      "lastSeenAt": "2026-12-13T12:02:04.248Z",
+      "seenCount": 2,
+      "heat": 92
     },
     {
       "id": "e7715200286499514c02fe3bb0bca586d48a9b87",
@@ -1315,15 +2071,15 @@
       ],
       "evidence": {
         "url": "https://www.techmeme.com/feed.xml",
-        "fetchedAt": "2026-12-13T09:15:00.277Z",
+        "fetchedAt": "2026-12-13T12:01:03.232Z",
         "httpStatus": 200,
         "pointer": "feed item: A look at the increasingly prevalent companies and academic facilities that..."
       },
       "image": "https://www.techmeme.com/261213/i10.jpg",
       "imageSource": "RSS 原文配图",
-      "lastSeenAt": "2026-12-13T09:15:12.245Z",
-      "seenCount": 1,
-      "heat": 108
+      "lastSeenAt": "2026-12-13T12:02:04.248Z",
+      "seenCount": 2,
+      "heat": 91
     },
     {
       "id": "a9283ef37efa58d8a7aa3d3156e635a354db35c0",
@@ -1343,15 +2099,15 @@
       ],
       "evidence": {
         "url": "https://www.techmeme.com/feed.xml",
-        "fetchedAt": "2026-12-13T09:15:00.277Z",
+        "fetchedAt": "2026-12-13T12:01:03.232Z",
         "httpStatus": 200,
         "pointer": "feed item: China-based Kairos Materials, which develops AI tools that combine with lab..."
       },
       "image": "https://www.techmeme.com/261213/i9.jpg",
       "imageSource": "RSS 原文配图",
-      "lastSeenAt": "2026-12-13T09:15:12.245Z",
-      "seenCount": 1,
-      "heat": 108
+      "lastSeenAt": "2026-12-13T12:02:04.248Z",
+      "seenCount": 2,
+      "heat": 91
     },
     {
       "id": "7d64bcc5ab0e8862cc907df1557c3bdbef336272",
@@ -1383,6 +2139,33 @@
       "heat": 144
     },
     {
+      "id": "faa09eec41d2f15af7e90053011eafdb19345abe",
+      "kind": "discussion",
+      "source": "community",
+      "sourceLabel": "掘金",
+      "title": "2035年的程序员",
+      "url": "https://juejin.cn/post/7718307503160246282",
+      "summary": "大家好，我是技术派。 2035年，我依然是一名程序员。 只不过，我已经快两年没正儿八经地写过一行代码了。 上一次手动写代码，还是因为公司的AI服务欠费了，财务正在走付款审批流程。 那天下午，我打开ID",
+      "lang": "zh",
+      "publishedAt": "2026-12-13T06:50:17.000Z",
+      "firstSeenAt": "2026-12-13T12:00:45.444Z",
+      "score": null,
+      "scoreLabel": "",
+      "tags": [
+        "中文",
+        "社区"
+      ],
+      "evidence": {
+        "url": "https://juejin.cn/rss",
+        "fetchedAt": "2026-12-13T12:00:41.493Z",
+        "httpStatus": 200,
+        "pointer": "juejin RSS item: 2035年的程序员"
+      },
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 1,
+      "heat": 103
+    },
+    {
       "id": "57e025e18e7eb85fe3a03a62e2ac02c415f5b24f",
       "kind": "news",
       "source": "techmeme",
@@ -1400,15 +2183,44 @@
       ],
       "evidence": {
         "url": "https://www.techmeme.com/feed.xml",
-        "fetchedAt": "2026-12-13T09:15:00.277Z",
+        "fetchedAt": "2026-12-13T12:01:03.232Z",
         "httpStatus": 200,
         "pointer": "feed item: Setpoint, whose AI-powered tools help lenders and borrowers navigate..."
       },
       "image": "https://www.techmeme.com/261213/i8.jpg",
       "imageSource": "RSS 原文配图",
-      "lastSeenAt": "2026-12-13T09:15:12.245Z",
+      "lastSeenAt": "2026-12-13T12:02:04.248Z",
+      "seenCount": 2,
+      "heat": 91
+    },
+    {
+      "id": "e519edb82fefdec6d57695eda581a90aca89d144",
+      "kind": "discussion",
+      "source": "community",
+      "sourceLabel": "掘金",
+      "title": "同样的话别反复教 AI：重复流程做成 Skill，外部工具接 MCP",
+      "url": "https://juejin.cn/post/7718256904188182538",
+      "summary": "对照 Claude Code、Codex 与 Antigravity 官方文档，拆解 SKILL.md 三层按需加载与 MCP 白名单瘦身，实测单服务定义减负 88.2%。",
+      "lang": "zh",
+      "publishedAt": "2026-12-13T06:49:35.000Z",
+      "firstSeenAt": "2026-12-13T12:00:45.444Z",
+      "score": null,
+      "scoreLabel": "",
+      "tags": [
+        "中文",
+        "社区",
+        "模型",
+        "智能体"
+      ],
+      "evidence": {
+        "url": "https://juejin.cn/rss",
+        "fetchedAt": "2026-12-13T12:00:41.493Z",
+        "httpStatus": 200,
+        "pointer": "juejin RSS item: 同样的话别反复教 AI：重复流程做成 Skill，外部工具接 MCP"
+      },
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
       "seenCount": 1,
-      "heat": 108
+      "heat": 139
     },
     {
       "id": "4693a46544477ed875ff7b1dfe0b6663b907b188",
@@ -1428,15 +2240,15 @@
       ],
       "evidence": {
         "url": "https://www.techmeme.com/feed.xml",
-        "fetchedAt": "2026-12-13T09:15:00.277Z",
+        "fetchedAt": "2026-12-13T12:01:03.232Z",
         "httpStatus": 200,
         "pointer": "feed item: Berlin- and NY-based Rematiq, which offers AI-powered regulatory automation..."
       },
       "image": "https://www.techmeme.com/img/pml.png",
       "imageSource": "RSS 原文配图",
-      "lastSeenAt": "2026-12-13T09:15:12.245Z",
-      "seenCount": 1,
-      "heat": 108
+      "lastSeenAt": "2026-12-13T12:02:04.248Z",
+      "seenCount": 2,
+      "heat": 91
     },
     {
       "id": "933b02fcbc5b51076b874f6a09387cff8cd4dc88",
@@ -1485,13 +2297,13 @@
       ],
       "evidence": {
         "url": "https://www.tmtpost.com/rss",
-        "fetchedAt": "2026-12-13T09:14:59.786Z",
+        "fetchedAt": "2026-12-13T12:00:54.562Z",
         "httpStatus": 200,
         "pointer": "feed item: 存算一体，全球芯片厂商的路线分野"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.242Z",
-      "seenCount": 1,
-      "heat": 107
+      "lastSeenAt": "2026-12-13T12:02:04.246Z",
+      "seenCount": 2,
+      "heat": 91
     },
     {
       "id": "64ff937cd9711b759f1f13cfd4030533ae5cfd37",
@@ -1512,15 +2324,15 @@
       ],
       "evidence": {
         "url": "https://www.techmeme.com/feed.xml",
-        "fetchedAt": "2026-12-13T09:15:00.277Z",
+        "fetchedAt": "2026-12-13T12:01:03.232Z",
         "httpStatus": 200,
         "pointer": "feed item: Big funds like BlackRock and Fidelity joining efforts to shore up Bitcoin's..."
       },
       "image": "https://www.techmeme.com/261213/i5.jpg",
       "imageSource": "RSS 原文配图",
-      "lastSeenAt": "2026-12-13T09:15:12.245Z",
-      "seenCount": 1,
-      "heat": 107
+      "lastSeenAt": "2026-12-13T12:02:04.248Z",
+      "seenCount": 2,
+      "heat": 91
     },
     {
       "id": "fc42e19bd8fdb8ce9845cec2d56835027cfded53",
@@ -1571,15 +2383,15 @@
       ],
       "evidence": {
         "url": "https://www.leiphone.com/feed",
-        "fetchedAt": "2026-12-13T09:14:57.229Z",
+        "fetchedAt": "2026-12-13T12:01:05.786Z",
         "httpStatus": 200,
         "pointer": "feed item: 2026年前三季度，追觅扫地机销额出货量位居欧洲第一"
       },
       "image": "https://static.leiphone.com/uploads/new/images/20261213/6b1e396dc9ccb.jpg?imageMogr2/quality/90",
       "imageSource": "RSS 原文配图",
-      "lastSeenAt": "2026-12-13T09:15:12.242Z",
-      "seenCount": 1,
-      "heat": 107
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 2,
+      "heat": 90
     },
     {
       "id": "eda88fc8af908180af94cae6eaa6a14630fa3700",
@@ -1600,15 +2412,15 @@
       ],
       "evidence": {
         "url": "https://www.leiphone.com/feed",
-        "fetchedAt": "2026-12-13T09:14:57.229Z",
+        "fetchedAt": "2026-12-13T12:01:05.786Z",
         "httpStatus": 200,
         "pointer": "feed item: 追觅扫地机欧洲市场双第一，筑牢增长基本盘"
       },
       "image": "https://static.leiphone.com/uploads/new/images/20261213/6b1e395875cf1.jpg?imageMogr2/quality/90",
       "imageSource": "RSS 原文配图",
-      "lastSeenAt": "2026-12-13T09:15:12.242Z",
-      "seenCount": 1,
-      "heat": 107
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 2,
+      "heat": 90
     },
     {
       "id": "529b7b1f325fd87f7244eaa05652c74604a3459e",
@@ -1628,15 +2440,15 @@
       ],
       "evidence": {
         "url": "https://www.techmeme.com/feed.xml",
-        "fetchedAt": "2026-12-13T09:15:00.277Z",
+        "fetchedAt": "2026-12-13T12:01:03.232Z",
         "httpStatus": 200,
         "pointer": "feed item: Sources: Xi Jinping was unsatisfied with Shanghai's AI industry progress,..."
       },
       "image": "https://www.techmeme.com/261213/i3.jpg",
       "imageSource": "RSS 原文配图",
-      "lastSeenAt": "2026-12-13T09:15:12.245Z",
-      "seenCount": 2,
-      "heat": 95
+      "lastSeenAt": "2026-12-13T12:02:04.248Z",
+      "seenCount": 3,
+      "heat": 90
     },
     {
       "id": "f5ae04fb46daf15630fb9a8113a26506b529d342",
@@ -1903,6 +2715,35 @@
       "heat": 154
     },
     {
+      "id": "41a123fc93ce72b79982bb886ca156e1e3cd5912",
+      "kind": "discussion",
+      "source": "community",
+      "sourceLabel": "掘金",
+      "title": "Mac电脑 Orca 使用入门教程｜接入 DeepSeek Harness（DSH）",
+      "url": "https://juejin.cn/post/7718256356805279784",
+      "summary": "Mac电脑 Orca 使用入门教程｜接入 DeepSeek Harness（DSH） 一、前置环境清单 Node.js ≥ 22.18（推荐用 nvm 管理，避免 brew node 冲突） Git（",
+      "lang": "zh",
+      "publishedAt": "2026-12-13T04:23:52.000Z",
+      "firstSeenAt": "2026-12-13T12:00:45.444Z",
+      "score": null,
+      "scoreLabel": "",
+      "tags": [
+        "中文",
+        "社区",
+        "模型",
+        "智能体"
+      ],
+      "evidence": {
+        "url": "https://juejin.cn/rss",
+        "fetchedAt": "2026-12-13T12:00:41.493Z",
+        "httpStatus": 200,
+        "pointer": "juejin RSS item: Mac电脑 Orca 使用入门教程｜接入 DeepSeek Harness（DSH）"
+      },
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 1,
+      "heat": 144
+    },
+    {
       "id": "424a5a48d8b487ef1e1147d0f56654aca91385ff",
       "kind": "discussion",
       "source": "mastodon",
@@ -1930,6 +2771,34 @@
       "lastSeenAt": "2026-12-13T06:29:27.667Z",
       "seenCount": 1,
       "heat": 124
+    },
+    {
+      "id": "4ef11b2d20163c00a0cc86cf74fce8ff4f340219",
+      "kind": "discussion",
+      "source": "community",
+      "sourceLabel": "掘金",
+      "title": "我把 13 个 AI 客户端和 31 家模型，塞进了一个 9.9 MB 的 Go 二进制",
+      "url": "https://juejin.cn/post/7718056763594375231",
+      "summary": "一个零第三方依赖、防护默认开的本机 AI 网关。左边接 13 个客户端，右边接 31 家模型，中间是一条关不掉的防护链。六个卖点都给了可复现的出数方式，做不到的部分单独列了一张对账表。",
+      "lang": "zh",
+      "publishedAt": "2026-12-13T04:17:12.000Z",
+      "firstSeenAt": "2026-12-13T12:00:45.444Z",
+      "score": null,
+      "scoreLabel": "",
+      "tags": [
+        "中文",
+        "社区",
+        "模型"
+      ],
+      "evidence": {
+        "url": "https://juejin.cn/rss",
+        "fetchedAt": "2026-12-13T12:00:41.493Z",
+        "httpStatus": 200,
+        "pointer": "juejin RSS item: 我把 13 个 AI 客户端和 31 家模型，塞进了一个 9.9 MB 的 Go 二进制"
+      },
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 1,
+      "heat": 99
     },
     {
       "id": "0886d7b16d610c5516e1717a954411b627f02dd2",
@@ -2179,13 +3048,13 @@
       ],
       "evidence": {
         "url": "https://www.tmtpost.com/rss",
-        "fetchedAt": "2026-12-13T09:14:59.786Z",
+        "fetchedAt": "2026-12-13T12:00:54.562Z",
         "httpStatus": 200,
         "pointer": "feed item: 张忠谋：在潮汐退去前上岸"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.242Z",
-      "seenCount": 3,
-      "heat": 90
+      "lastSeenAt": "2026-12-13T12:02:04.246Z",
+      "seenCount": 4,
+      "heat": 85
     },
     {
       "id": "5c98ca4738002d5b4c3abdb2cf69dfb7d204226a",
@@ -2239,13 +3108,13 @@
       ],
       "evidence": {
         "url": "https://www.marktechpost.com/feed/",
-        "fetchedAt": "2026-12-13T09:15:00.313Z",
+        "fetchedAt": "2026-12-13T12:01:03.954Z",
         "httpStatus": 200,
         "pointer": "feed item: OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.245Z",
-      "seenCount": 3,
-      "heat": 108
+      "lastSeenAt": "2026-12-13T12:02:04.248Z",
+      "seenCount": 4,
+      "heat": 103
     },
     {
       "id": "339247739d9688af8fe5475066330f2452fe0c7b",
@@ -2349,15 +3218,15 @@
       ],
       "evidence": {
         "url": "https://www.techmeme.com/feed.xml",
-        "fetchedAt": "2026-12-13T09:15:00.277Z",
+        "fetchedAt": "2026-12-13T12:01:03.232Z",
         "httpStatus": 200,
         "pointer": "feed item: Anthropic asked 490K people what they wanted from AI: globally, the top desire..."
       },
       "image": "https://www.techmeme.com/261212/i21.jpg",
       "imageSource": "RSS 原文配图",
-      "lastSeenAt": "2026-12-13T09:15:12.245Z",
-      "seenCount": 3,
-      "heat": 90
+      "lastSeenAt": "2026-12-13T12:02:04.248Z",
+      "seenCount": 4,
+      "heat": 85
     },
     {
       "id": "0b810c84f0c35f1a4e8b869be04acda1c8db7374",
@@ -2438,13 +3307,13 @@
       ],
       "evidence": {
         "url": "https://www.ifanr.com/feed",
-        "fetchedAt": "2026-12-13T09:14:57.362Z",
+        "fetchedAt": "2026-12-13T12:00:52.554Z",
         "httpStatus": 200,
         "pointer": "feed item: 刚刚，OpenAI 宣称攻克重磅数学猜想，比黎曼猜想还惊喜"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.242Z",
-      "seenCount": 3,
-      "heat": 89,
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 4,
+      "heat": 85,
       "image": "https://s3.ifanr.com/wp-content/uploads/2026/12/124.jpg",
       "imageSource": "原文 OG 封面"
     },
@@ -2693,13 +3562,13 @@
       ],
       "evidence": {
         "url": "https://www.marktechpost.com/feed/",
-        "fetchedAt": "2026-12-13T09:15:00.313Z",
+        "fetchedAt": "2026-12-13T12:01:03.954Z",
         "httpStatus": 200,
         "pointer": "feed item: Cloudflare Releases Clef 2, an Open-Weight Decision Model on Workers AI"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.245Z",
-      "seenCount": 3,
-      "heat": 89
+      "lastSeenAt": "2026-12-13T12:02:04.248Z",
+      "seenCount": 4,
+      "heat": 84
     },
     {
       "id": "b68005ff61a467a6dcc46038a61754634095546b",
@@ -2834,15 +3703,15 @@
       ],
       "evidence": {
         "url": "https://www.unite.ai/feed/",
-        "fetchedAt": "2026-12-13T09:15:01.104Z",
+        "fetchedAt": "2026-12-13T12:01:05.201Z",
         "httpStatus": 200,
         "pointer": "feed item: LG Display’s Real Face Adds Software-Driven Expressions to Humanoids"
       },
       "image": "https://www.unite.ai/wp-content/uploads/2026/12/lg-display-to-show-humanoid-robot-face-display-at-ces-2027.webp",
       "imageSource": "RSS 原文配图",
-      "lastSeenAt": "2026-12-13T09:15:12.245Z",
-      "seenCount": 3,
-      "heat": 88
+      "lastSeenAt": "2026-12-13T12:02:04.248Z",
+      "seenCount": 4,
+      "heat": 84
     },
     {
       "id": "04885a9875f0babc2e02bd333b06b2740bcbe4d0",
@@ -3088,15 +3957,15 @@
       ],
       "evidence": {
         "url": "https://www.unite.ai/feed/",
-        "fetchedAt": "2026-12-13T09:15:01.104Z",
+        "fetchedAt": "2026-12-13T12:01:05.201Z",
         "httpStatus": 200,
         "pointer": "feed item: Hi3D Review: I Turned My Running Shoe Into a 3D Model"
       },
       "image": "https://www.unite.ai/wp-content/uploads/2026/12/hi3d.png",
       "imageSource": "RSS 原文配图",
-      "lastSeenAt": "2026-12-13T09:15:12.245Z",
-      "seenCount": 3,
-      "heat": 87
+      "lastSeenAt": "2026-12-13T12:02:04.248Z",
+      "seenCount": 4,
+      "heat": 82
     },
     {
       "id": "96839acaea097549bcd397c83a2931ac7550ba37",
@@ -3213,6 +4082,33 @@
       "lastSeenAt": "2026-12-13T06:29:27.667Z",
       "seenCount": 2,
       "heat": 91
+    },
+    {
+      "id": "170be2511bf40f1200ab02edf5f8a5e58e43f458",
+      "kind": "discussion",
+      "source": "community",
+      "sourceLabel": "掘金",
+      "title": "AI 帮我写代码,谁来验证?用 tear 做确定性并发测试，我复现了它的核心机制",
+      "url": "https://juejin.cn/post/7718005494058106915",
+      "summary": "AI 帮我写代码,谁来验证?用 tear 做确定性并发测试，我复现了它的核心机制 最近 AI 写代码这事儿聊得很多,但有个问题被讨论得太少:AI 生成的代码,谁来保证它没 bug? 你可能会说:写测试",
+      "lang": "zh",
+      "publishedAt": "2026-12-13T01:17:20.000Z",
+      "firstSeenAt": "2026-12-13T12:00:45.444Z",
+      "score": null,
+      "scoreLabel": "",
+      "tags": [
+        "中文",
+        "社区"
+      ],
+      "evidence": {
+        "url": "https://juejin.cn/rss",
+        "fetchedAt": "2026-12-13T12:00:41.493Z",
+        "httpStatus": 200,
+        "pointer": "juejin RSS item: AI 帮我写代码,谁来验证?用 tear 做确定性并发测试，我复现了它的核心机制"
+      },
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 1,
+      "heat": 94
     },
     {
       "id": "a0eb56759f7154672884c4f11749e801c9a7c107",
@@ -3586,6 +4482,35 @@
       "imageSource": "原文 OG 封面"
     },
     {
+      "id": "21ec9105405edd1cda16ca12e222ca3b3625936b",
+      "kind": "discussion",
+      "source": "community",
+      "sourceLabel": "掘金",
+      "title": "Agent 交互 #16｜归因是在派单：先问能退到哪里，再问错在哪一步",
+      "url": "https://juejin.cn/post/7718256904187117578",
+      "summary": "归因的产出应该是一个动作：修复派给谁，从哪一步重来。4 个前沿模型当裁判，只在 21/57 例上意见一致；从实测的重启点重跑，期望成功率从 0.44 升到 0.57。",
+      "lang": "zh",
+      "publishedAt": "2026-12-13T00:12:19.000Z",
+      "firstSeenAt": "2026-12-13T12:00:45.444Z",
+      "score": null,
+      "scoreLabel": "",
+      "tags": [
+        "中文",
+        "社区",
+        "模型",
+        "智能体"
+      ],
+      "evidence": {
+        "url": "https://juejin.cn/rss",
+        "fetchedAt": "2026-12-13T12:00:41.493Z",
+        "httpStatus": 200,
+        "pointer": "juejin RSS item: Agent 交互 #16｜归因是在派单：先问能退到哪里，再问错在哪一步"
+      },
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 1,
+      "heat": 110
+    },
+    {
       "id": "99fb6f175aabbae498040b4a2948dcfce754d520",
       "kind": "discussion",
       "source": "mastodon",
@@ -3771,13 +4696,15 @@
       ],
       "evidence": {
         "url": "https://www.lesswrong.com/feed.xml",
-        "fetchedAt": "2026-12-13T09:15:00.162Z",
+        "fetchedAt": "2026-12-13T12:01:03.833Z",
         "httpStatus": 200,
         "pointer": "feed item: You Don't Have to Be an AI Doomer to Work on AI Safety"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.245Z",
-      "seenCount": 2,
-      "heat": 84
+      "lastSeenAt": "2026-12-13T12:02:04.248Z",
+      "seenCount": 3,
+      "heat": 79,
+      "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/v1654295382/new_mississippi_river_fjdmww.jpg",
+      "imageSource": "原文 OG 封面"
     },
     {
       "id": "eed547e653783b8c7e8ce9e668beec84df7a0658",
@@ -3854,13 +4781,15 @@
       ],
       "evidence": {
         "url": "https://simonwillison.net/atom/everything/",
-        "fetchedAt": "2026-12-13T09:14:58.503Z",
+        "fetchedAt": "2026-12-13T12:00:56.749Z",
         "httpStatus": 200,
         "pointer": "feed item: Sign in with Bluesky for Datasette, plus an introduction to Datasette..."
       },
-      "lastSeenAt": "2026-12-13T09:15:12.244Z",
-      "seenCount": 4,
-      "heat": 84
+      "lastSeenAt": "2026-12-13T12:02:04.247Z",
+      "seenCount": 5,
+      "heat": 79,
+      "image": "https://img.youtube.com/vi/f6HoRQdFVXw/maxresdefault.jpg",
+      "imageSource": "原文 OG 封面"
     },
     {
       "id": "30dd041ddcdece0f91e577196f6ae0d497afd039",
@@ -3911,13 +4840,13 @@
       ],
       "evidence": {
         "url": "https://www.oschina.net/news/rss",
-        "fetchedAt": "2026-12-13T09:14:55.810Z",
+        "fetchedAt": "2026-12-13T12:00:45.443Z",
         "httpStatus": 200,
         "pointer": "oschina RSS item: Verre 0.6.7 发布，支持离线图表预览、数据目录迁移与超长会话流畅渲染"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.241Z",
-      "seenCount": 1,
-      "heat": 141
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 2,
+      "heat": 124
     },
     {
       "id": "8b2f6c6571722b4c8229925847fa6cfcc89a3f6c",
@@ -3970,13 +4899,13 @@
       ],
       "evidence": {
         "url": "https://simonwillison.net/atom/everything/",
-        "fetchedAt": "2026-12-13T09:14:58.503Z",
+        "fetchedAt": "2026-12-13T12:00:56.749Z",
         "httpStatus": 200,
         "pointer": "feed item: datasette-auth-atproto 0.1"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.244Z",
-      "seenCount": 4,
-      "heat": 84
+      "lastSeenAt": "2026-12-13T12:02:04.247Z",
+      "seenCount": 5,
+      "heat": 79
     },
     {
       "id": "629005d141c98e137580dcac947902d6f3f5b4f1",
@@ -4682,15 +5611,15 @@
       ],
       "evidence": {
         "url": "https://www.unite.ai/feed/",
-        "fetchedAt": "2026-12-13T09:15:01.104Z",
+        "fetchedAt": "2026-12-13T12:01:05.201Z",
         "httpStatus": 200,
         "pointer": "feed item: OpenAI Adds 12 Manuscripts Claiming Riemann and Abc Proofs"
       },
       "image": "https://www.unite.ai/wp-content/uploads/2026/12/openai-adds-12-manuscripts-claiming-riemann-and-abc-proofs.webp",
       "imageSource": "RSS 原文配图",
-      "lastSeenAt": "2026-12-13T09:15:12.245Z",
-      "seenCount": 5,
-      "heat": 80
+      "lastSeenAt": "2026-12-13T12:02:04.248Z",
+      "seenCount": 6,
+      "heat": 75
     },
     {
       "id": "e276e092a9348a03089b6969909df92ad5c774cb",
@@ -4713,15 +5642,15 @@
       ],
       "evidence": {
         "url": "https://www.unite.ai/feed/",
-        "fetchedAt": "2026-12-13T09:15:01.104Z",
+        "fetchedAt": "2026-12-13T12:01:05.201Z",
         "httpStatus": 200,
         "pointer": "feed item: Google Reportedly Pauses Work With AI Training-Data Provider Mercor"
       },
       "image": "https://www.unite.ai/wp-content/uploads/2026/12/google-reportedly-pauses-work-with-ai-training-data-provider-mercor.webp",
       "imageSource": "RSS 原文配图",
-      "lastSeenAt": "2026-12-13T09:15:12.245Z",
-      "seenCount": 5,
-      "heat": 80
+      "lastSeenAt": "2026-12-13T12:02:04.248Z",
+      "seenCount": 6,
+      "heat": 75
     },
     {
       "id": "bb7e518faa3346ff82a29d5e11e7fed75d22fab8",
@@ -4826,13 +5755,13 @@
       ],
       "evidence": {
         "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-        "fetchedAt": "2026-12-13T09:14:57.993Z",
+        "fetchedAt": "2026-12-13T12:00:56.141Z",
         "httpStatus": 200,
         "pointer": "feed item: Google may have paused its work with data labeling startup Mercor"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.243Z",
-      "seenCount": 5,
-      "heat": 79
+      "lastSeenAt": "2026-12-13T12:02:04.246Z",
+      "seenCount": 6,
+      "heat": 74
     },
     {
       "id": "195d3d59f6bb140014d8bd2f9af940719c871409",
@@ -5084,13 +6013,13 @@
       ],
       "evidence": {
         "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-        "fetchedAt": "2026-12-13T09:14:58.079Z",
+        "fetchedAt": "2026-12-13T12:00:56.229Z",
         "httpStatus": 200,
         "pointer": "feed item: Researchers derailed AI cyberattacks with video games"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.243Z",
-      "seenCount": 6,
-      "heat": 94,
+      "lastSeenAt": "2026-12-13T12:02:04.246Z",
+      "seenCount": 7,
+      "heat": 89,
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-games-tracebit.jpg?quality=90&strip=all&crop=0.10125%2C0%2C99.7975%2C100&w=1200",
       "imageSource": "原文 OG 封面"
     },
@@ -5312,14 +6241,14 @@
       ],
       "evidence": {
         "url": "https://the-decoder.com/feed/",
-        "fetchedAt": "2026-12-13T09:14:58.391Z",
+        "fetchedAt": "2026-12-13T12:00:56.054Z",
         "httpStatus": 200,
         "pointer": "feed item: OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working..."
       },
       "image": "",
-      "lastSeenAt": "2026-12-13T09:15:12.243Z",
-      "seenCount": 6,
-      "heat": 93
+      "lastSeenAt": "2026-12-13T12:02:04.246Z",
+      "seenCount": 7,
+      "heat": 89
     },
     {
       "id": "79afc387793fef94508ab52aec0e987d55fcf22a",
@@ -5428,15 +6357,15 @@
       ],
       "evidence": {
         "url": "https://www.lesswrong.com/feed.xml",
-        "fetchedAt": "2026-12-13T09:15:00.162Z",
+        "fetchedAt": "2026-12-13T12:01:03.833Z",
         "httpStatus": 200,
         "pointer": "feed item: A No-Coincidence Principle for Local Search"
       },
       "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797041192/lexical_client_uploads/hixtx0o4jhabc4kayfwh.png",
       "imageSource": "RSS 原文配图",
-      "lastSeenAt": "2026-12-13T09:15:12.245Z",
-      "seenCount": 6,
-      "heat": 92
+      "lastSeenAt": "2026-12-13T12:02:04.248Z",
+      "seenCount": 7,
+      "heat": 88
     },
     {
       "id": "590a4ad86a3088d09dbcf9f425a2b37172b6b743",
@@ -5483,13 +6412,13 @@
       ],
       "evidence": {
         "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-        "fetchedAt": "2026-12-13T09:14:57.993Z",
+        "fetchedAt": "2026-12-13T12:00:56.141Z",
         "httpStatus": 200,
         "pointer": "feed item: Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former..."
       },
-      "lastSeenAt": "2026-12-13T09:15:12.243Z",
-      "seenCount": 6,
-      "heat": 74
+      "lastSeenAt": "2026-12-13T12:02:04.246Z",
+      "seenCount": 7,
+      "heat": 69
     },
     {
       "id": "7469752e6f21c1be5757be6538b25482ce02610a",
@@ -5536,13 +6465,13 @@
       ],
       "evidence": {
         "url": "https://www.lesswrong.com/feed.xml",
-        "fetchedAt": "2026-12-13T09:15:00.162Z",
+        "fetchedAt": "2026-12-13T12:01:03.833Z",
         "httpStatus": 200,
         "pointer": "feed item: A Somewhat Optimistic Outlook on AI"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.245Z",
-      "seenCount": 6,
-      "heat": 74
+      "lastSeenAt": "2026-12-13T12:02:04.248Z",
+      "seenCount": 7,
+      "heat": 69
     },
     {
       "id": "c8c7256bd7e55e044b7de158c96644fdaf4f15ed",
@@ -5765,13 +6694,13 @@
       ],
       "evidence": {
         "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-        "fetchedAt": "2026-12-13T09:14:57.993Z",
+        "fetchedAt": "2026-12-13T12:00:56.141Z",
         "httpStatus": 200,
         "pointer": "feed item: OpenAI reportedly sees major revenue slowdown"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.243Z",
-      "seenCount": 6,
-      "heat": 73
+      "lastSeenAt": "2026-12-13T12:02:04.246Z",
+      "seenCount": 7,
+      "heat": 68
     },
     {
       "id": "a0b15bf2a9c3f685444f57f4dcff4e8ef6a6a6c3",
@@ -5854,13 +6783,13 @@
       ],
       "evidence": {
         "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-        "fetchedAt": "2026-12-13T09:14:58.079Z",
+        "fetchedAt": "2026-12-13T12:00:56.229Z",
         "httpStatus": 200,
         "pointer": "feed item: OpenAI’s new water and power numbers are missing the big picture"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.243Z",
-      "seenCount": 6,
-      "heat": 91,
+      "lastSeenAt": "2026-12-13T12:02:04.246Z",
+      "seenCount": 7,
+      "heat": 86,
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_D.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
       "imageSource": "原文 OG 封面"
     },
@@ -5970,15 +6899,15 @@
       ],
       "evidence": {
         "url": "https://the-decoder.com/feed/",
-        "fetchedAt": "2026-12-13T09:14:58.391Z",
+        "fetchedAt": "2026-12-13T12:00:56.054Z",
         "httpStatus": 200,
         "pointer": "feed item: Britain's AI safety watchdog laid out its first playbook for frontier models"
       },
       "image": "https://the-decoder.com/wp-content/uploads/2026/12/uk_flag_wireframe.png",
       "imageSource": "RSS 原文配图",
-      "lastSeenAt": "2026-12-13T09:15:12.243Z",
-      "seenCount": 6,
-      "heat": 73
+      "lastSeenAt": "2026-12-13T12:02:04.246Z",
+      "seenCount": 7,
+      "heat": 68
     },
     {
       "id": "43eaa9581469916df13d40b39b7656e307e81f81",
@@ -6520,13 +7449,13 @@
       ],
       "evidence": {
         "url": "https://www.infoq.cn/feed",
-        "fetchedAt": "2026-12-13T09:14:51.818Z",
+        "fetchedAt": "2026-12-13T12:00:42.286Z",
         "httpStatus": 200,
         "pointer": "infoq-cn RSS item: 快手 Vision 设计 Agent 的多智能体与人机协同实践｜AICon北京"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.241Z",
-      "seenCount": 10,
-      "heat": 105,
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 11,
+      "heat": 100,
       "image": "https://static001.infoq.cn/resource/image/77/c8/77e5042919cff36b00eae75fd088a9c8.jpg",
       "imageSource": "原文 OG 封面"
     },
@@ -6814,15 +7743,15 @@
       ],
       "evidence": {
         "url": "https://www.alignmentforum.org/feed.xml",
-        "fetchedAt": "2026-12-13T09:15:00.645Z",
+        "fetchedAt": "2026-12-13T12:01:03.425Z",
         "httpStatus": 200,
         "pointer": "feed item: Scheming Assessments: Apollo Research's Embedded Evaluations Program"
       },
       "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797084203/lexical_client_uploads/pjt6kqd9vqew6ow3hxsl.png",
       "imageSource": "RSS 原文配图",
-      "lastSeenAt": "2026-12-13T09:15:12.245Z",
-      "seenCount": 7,
-      "heat": 67
+      "lastSeenAt": "2026-12-13T12:02:04.248Z",
+      "seenCount": 8,
+      "heat": 63
     },
     {
       "id": "350fb84ac66ec852c7a9641de8d19b499b645f8f",
@@ -6902,14 +7831,14 @@
       ],
       "evidence": {
         "url": "https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss",
-        "fetchedAt": "2026-12-13T09:15:00.613Z",
+        "fetchedAt": "2026-12-13T12:01:04.886Z",
         "httpStatus": 200,
         "pointer": "feed item: Forensic Analysis Reveals Chip Origins of Open-Weight AI Models"
       },
       "image": "",
-      "lastSeenAt": "2026-12-13T09:15:12.245Z",
-      "seenCount": 7,
-      "heat": 67
+      "lastSeenAt": "2026-12-13T12:02:04.248Z",
+      "seenCount": 8,
+      "heat": 63
     },
     {
       "id": "e6dff6548b1756424e2c47ea7a526c2a0a8e815b",
@@ -6932,15 +7861,15 @@
       ],
       "evidence": {
         "url": "https://www.unite.ai/feed/",
-        "fetchedAt": "2026-12-13T09:15:01.104Z",
+        "fetchedAt": "2026-12-13T12:01:05.201Z",
         "httpStatus": 200,
         "pointer": "feed item: AI Media in 2027: Localization Becomes Part of Production"
       },
       "image": "https://www.unite.ai/wp-content/uploads/2026/11/luca-2027-hero.jpg",
       "imageSource": "RSS 原文配图",
-      "lastSeenAt": "2026-12-13T09:15:12.245Z",
-      "seenCount": 7,
-      "heat": 67
+      "lastSeenAt": "2026-12-13T12:02:04.248Z",
+      "seenCount": 8,
+      "heat": 63
     },
     {
       "id": "af6bb7b6f524f0fc6cb9b77a3412afbcace60cf3",
@@ -6960,13 +7889,13 @@
       ],
       "evidence": {
         "url": "https://www.producthunt.com/feed",
-        "fetchedAt": "2026-12-13T09:15:00.828Z",
+        "fetchedAt": "2026-12-13T12:01:05.439Z",
         "httpStatus": 200,
         "pointer": "feed item: LittlePost"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.246Z",
-      "seenCount": 1,
-      "heat": 79
+      "lastSeenAt": "2026-12-13T12:02:04.248Z",
+      "seenCount": 2,
+      "heat": 63
     },
     {
       "id": "26f2935387c18e7e5df4d4f70fc648bd18b9a57b",
@@ -6995,6 +7924,36 @@
       "lastSeenAt": "2026-12-12T16:41:15.981Z",
       "seenCount": 1,
       "heat": 139
+    },
+    {
+      "id": "930dd1342c71cfa2fa9008eac30a767a3b58b981",
+      "kind": "repo",
+      "source": "github-trending",
+      "sourceLabel": "GitHub 每日趋势",
+      "title": "NousResearch/hermes-agent · 今日 +342 ⭐",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "summary": "The agent that grows with you · Python · 共...",
+      "lang": "zh",
+      "publishedAt": null,
+      "firstSeenAt": "2026-12-12T13:54:35.830Z",
+      "score": 342,
+      "scoreLabel": "今日 +342",
+      "tags": [
+        "开源",
+        "趋势",
+        "智能体"
+      ],
+      "evidence": {
+        "url": "https://github.com/trending?since=daily",
+        "fetchedAt": "2026-12-13T12:00:38.380Z",
+        "httpStatus": 200,
+        "pointer": "trending article: NousResearch/hermes-agent"
+      },
+      "image": "https://github.com/NousResearch.png?size=96",
+      "imageSource": "GitHub 仓库头像",
+      "lastSeenAt": "2026-12-13T12:02:04.244Z",
+      "seenCount": 9,
+      "heat": 174
     },
     {
       "id": "315b1944e606573bcfddc93f2d85ca86803ceef1",
@@ -7059,36 +8018,6 @@
       "heat": 170
     },
     {
-      "id": "930dd1342c71cfa2fa9008eac30a767a3b58b981",
-      "kind": "repo",
-      "source": "github-trending",
-      "sourceLabel": "GitHub 每日趋势",
-      "title": "NousResearch/hermes-agent · 今日 +342 ⭐",
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "summary": "The agent that grows with you · Python · 共...",
-      "lang": "zh",
-      "publishedAt": null,
-      "firstSeenAt": "2026-12-12T13:54:35.830Z",
-      "score": 342,
-      "scoreLabel": "今日 +342",
-      "tags": [
-        "开源",
-        "趋势",
-        "智能体"
-      ],
-      "evidence": {
-        "url": "https://github.com/trending?since=daily",
-        "fetchedAt": "2026-12-13T09:14:48.386Z",
-        "httpStatus": 200,
-        "pointer": "trending article: NousResearch/hermes-agent"
-      },
-      "image": "https://github.com/NousResearch.png?size=96",
-      "imageSource": "GitHub 仓库头像",
-      "lastSeenAt": "2026-12-13T09:15:12.240Z",
-      "seenCount": 8,
-      "heat": 174
-    },
-    {
       "id": "7acb14806b0dc6e5c16e6e5b39fc1182f3a61ec6",
       "kind": "news",
       "source": "leiphone",
@@ -7107,13 +8036,13 @@
       ],
       "evidence": {
         "url": "https://www.leiphone.com/feed",
-        "fetchedAt": "2026-12-13T09:14:57.229Z",
+        "fetchedAt": "2026-12-13T12:01:05.786Z",
         "httpStatus": 200,
         "pointer": "feed item: AI办公进企业，WPS Comate的To B生意怎么做？"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.242Z",
-      "seenCount": 7,
-      "heat": 103
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 8,
+      "heat": 98
     },
     {
       "id": "9785b819f284ff98728e0fbabe7f3d502999547d",
@@ -7614,15 +8543,15 @@
       ],
       "evidence": {
         "url": "https://www.wired.com/feed/tag/ai/latest/rss",
-        "fetchedAt": "2026-12-13T09:14:58.189Z",
+        "fetchedAt": "2026-12-13T12:00:56.330Z",
         "httpStatus": 200,
         "pointer": "feed item: AI Security Risks Have Created a ‘Closing Window of Peril’"
       },
       "image": "https://media.wired.com/photos/67925ac5052044c5d6f2eda1/master/pass/JENEASTERLY-DSC01886cl-3grn-4-2clcropsep.jpg",
       "imageSource": "RSS 原文配图",
-      "lastSeenAt": "2026-12-13T09:15:12.243Z",
-      "seenCount": 8,
-      "heat": 66
+      "lastSeenAt": "2026-12-13T12:02:04.246Z",
+      "seenCount": 9,
+      "heat": 61
     },
     {
       "id": "01a18bf543efd61912d4849612bbe490a4b5b302",
@@ -7909,15 +8838,15 @@
       ],
       "evidence": {
         "url": "https://the-decoder.com/feed/",
-        "fetchedAt": "2026-12-13T09:14:58.391Z",
+        "fetchedAt": "2026-12-13T12:00:56.054Z",
         "httpStatus": 200,
         "pointer": "feed item: Molmo 3 brings open-source 3D spatial understanding to compact vision models"
       },
       "image": "https://the-decoder.com/wp-content/uploads/2026/12/molmo-3-01-hero.jpg",
       "imageSource": "RSS 原文配图",
-      "lastSeenAt": "2026-12-13T09:15:12.243Z",
-      "seenCount": 8,
-      "heat": 101
+      "lastSeenAt": "2026-12-13T12:02:04.246Z",
+      "seenCount": 9,
+      "heat": 96
     },
     {
       "id": "fb54fc81103c1915581beaef4559d93381a495f1",
@@ -8023,15 +8952,15 @@
       ],
       "evidence": {
         "url": "https://magazine.sebastianraschka.com/feed",
-        "fetchedAt": "2026-12-13T09:14:59.846Z",
+        "fetchedAt": "2026-12-13T12:00:58.956Z",
         "httpStatus": 200,
         "pointer": "feed item: How US and Chinese LLMs Build on Each Other"
       },
       "image": "https://substack-post-media.s3.amazonaws.com/public/images/aa27c7c6-4692-4726-89af-2e7b01c74f43_2912x1632.png",
       "imageSource": "RSS 原文配图",
-      "lastSeenAt": "2026-12-13T09:15:12.245Z",
-      "seenCount": 8,
-      "heat": 64
+      "lastSeenAt": "2026-12-13T12:02:04.247Z",
+      "seenCount": 9,
+      "heat": 60
     },
     {
       "id": "f8f29f089046b119ea050b389396142024cc5e3b",
@@ -8052,15 +8981,15 @@
       ],
       "evidence": {
         "url": "https://the-decoder.com/feed/",
-        "fetchedAt": "2026-12-13T09:14:58.391Z",
+        "fetchedAt": "2026-12-13T12:00:56.054Z",
         "httpStatus": 200,
         "pointer": "feed item: OpenAI, Google, and Anthropic rely on the same small group of data suppliers,..."
       },
       "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_data_delivery.jpg",
       "imageSource": "RSS 原文配图",
-      "lastSeenAt": "2026-12-13T09:15:12.243Z",
-      "seenCount": 8,
-      "heat": 64
+      "lastSeenAt": "2026-12-13T12:02:04.246Z",
+      "seenCount": 9,
+      "heat": 60
     },
     {
       "id": "c30215cbeec3680714eeba230078afa2c7d56902",
@@ -8110,13 +9039,13 @@
       ],
       "evidence": {
         "url": "https://www.oschina.net/news/rss",
-        "fetchedAt": "2026-12-13T09:14:55.810Z",
+        "fetchedAt": "2026-12-13T12:00:45.443Z",
         "httpStatus": 200,
         "pointer": "oschina RSS item: AI新时代 共建新生态，2026昇腾开源软件大会在京成功举办"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.241Z",
-      "seenCount": 8,
-      "heat": 82
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 9,
+      "heat": 78
     },
     {
       "id": "f2c6b6b4821947930b538223507803bd41cc50ea",
@@ -8166,13 +9095,15 @@
       ],
       "evidence": {
         "url": "https://www.infoq.cn/feed",
-        "fetchedAt": "2026-12-13T09:14:51.818Z",
+        "fetchedAt": "2026-12-13T12:00:42.286Z",
         "httpStatus": 200,
         "pointer": "infoq-cn RSS item: 面向持续变化的长期工作：数字员工 Agent 的架构设计与落地实践｜AICon北京"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.241Z",
-      "seenCount": 11,
-      "heat": 82
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 12,
+      "heat": 77,
+      "image": "https://static001.infoq.cn/resource/image/9d/d0/9db12b1124d920767559ccbe5b1fced0.jpg",
+      "imageSource": "原文 OG 封面"
     },
     {
       "id": "c4d283eb67132a0e971a7ed19fe216c73563beb6",
@@ -8193,13 +9124,13 @@
       ],
       "evidence": {
         "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-        "fetchedAt": "2026-12-13T09:14:58.079Z",
+        "fetchedAt": "2026-12-13T12:00:56.229Z",
         "httpStatus": 200,
         "pointer": "feed item: AI fan films have none of their low-budget predecessors’ human charm"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.243Z",
-      "seenCount": 8,
-      "heat": 64
+      "lastSeenAt": "2026-12-13T12:02:04.246Z",
+      "seenCount": 9,
+      "heat": 59
     },
     {
       "id": "fca20814fc56037d221cdea127bd8b73446bbb9b",
@@ -8222,15 +9153,15 @@
       ],
       "evidence": {
         "url": "https://the-decoder.com/feed/",
-        "fetchedAt": "2026-12-13T09:14:58.391Z",
+        "fetchedAt": "2026-12-13T12:00:56.054Z",
         "httpStatus": 200,
         "pointer": "feed item: Real-world business test shows leading AI agents still cannot turn a profit"
       },
       "image": "https://the-decoder.com/wp-content/uploads/2026/12/ki-agenten-andon-labs-mmm-bench.jpg",
       "imageSource": "RSS 原文配图",
-      "lastSeenAt": "2026-12-13T09:15:12.243Z",
-      "seenCount": 8,
-      "heat": 109
+      "lastSeenAt": "2026-12-13T12:02:04.246Z",
+      "seenCount": 9,
+      "heat": 104
     },
     {
       "id": "4e5d4650f5fb8e3f68bbacdd8133535337b371aa",
@@ -8351,14 +9282,14 @@
       "kind": "repo",
       "source": "github-trending",
       "sourceLabel": "GitHub 每日趋势",
-      "title": "koala73/worldmonitor · 今日 +607 ⭐",
+      "title": "koala73/worldmonitor · 今日 +606 ⭐",
       "url": "https://github.com/koala73/worldmonitor",
       "summary": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk. · TypeScript · 共...",
       "lang": "zh",
       "publishedAt": null,
       "firstSeenAt": "2026-12-12T11:08:57.688Z",
-      "score": 607,
-      "scoreLabel": "今日 +607",
+      "score": 606,
+      "scoreLabel": "今日 +606",
       "tags": [
         "开源",
         "趋势",
@@ -8366,14 +9297,14 @@
       ],
       "evidence": {
         "url": "https://github.com/trending?since=daily",
-        "fetchedAt": "2026-12-13T09:14:48.386Z",
+        "fetchedAt": "2026-12-13T12:00:38.380Z",
         "httpStatus": 200,
         "pointer": "trending article: koala73/worldmonitor"
       },
       "image": "https://github.com/koala73.png?size=96",
       "imageSource": "GitHub 仓库头像",
-      "lastSeenAt": "2026-12-13T09:15:12.240Z",
-      "seenCount": 9,
+      "lastSeenAt": "2026-12-13T12:02:04.244Z",
+      "seenCount": 10,
       "heat": 178
     },
     {
@@ -8484,15 +9415,15 @@
       ],
       "evidence": {
         "url": "https://the-decoder.com/feed/",
-        "fetchedAt": "2026-12-13T09:14:58.391Z",
+        "fetchedAt": "2026-12-13T12:00:56.054Z",
         "httpStatus": 200,
         "pointer": "feed item: OpenAI reportedly misses nearly all November targets while still eyeing a 2027..."
       },
       "image": "https://the-decoder.com/wp-content/uploads/2026/12/gpt_aisi.png",
       "imageSource": "RSS 原文配图",
-      "lastSeenAt": "2026-12-13T09:15:12.243Z",
-      "seenCount": 9,
-      "heat": 80
+      "lastSeenAt": "2026-12-13T12:02:04.246Z",
+      "seenCount": 10,
+      "heat": 75
     },
     {
       "id": "60a7b1d4e1fc615acf3a9b356471c51d1a529192",
@@ -8655,13 +9586,13 @@
       ],
       "evidence": {
         "url": "https://www.infoq.cn/feed",
-        "fetchedAt": "2026-12-13T09:14:51.818Z",
+        "fetchedAt": "2026-12-13T12:00:42.286Z",
         "httpStatus": 200,
         "pointer": "infoq-cn RSS item: 我看着没问题：评判 AI 输出，需要你自身具备知识基础"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.241Z",
-      "seenCount": 11,
-      "heat": 62
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 12,
+      "heat": 57
     },
     {
       "id": "0b1d2ed8f7a08484d0472f72054229f4b1ad2037",
@@ -8884,15 +9815,15 @@
       ],
       "evidence": {
         "url": "https://www.wired.com/feed/tag/ai/latest/rss",
-        "fetchedAt": "2026-12-13T09:14:58.189Z",
+        "fetchedAt": "2026-12-13T12:00:56.330Z",
         "httpStatus": 200,
         "pointer": "feed item: WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works"
       },
       "image": "https://media.wired.com/photos/6b19aade10ed784e464d09ef/master/pass/WhatsApp%20estafa%20alerta%202306019851.jpg",
       "imageSource": "RSS 原文配图",
-      "lastSeenAt": "2026-12-13T09:15:12.243Z",
-      "seenCount": 9,
-      "heat": 61
+      "lastSeenAt": "2026-12-13T12:02:04.246Z",
+      "seenCount": 10,
+      "heat": 57
     },
     {
       "id": "0047b3a42df283f203a252a2149298abba99f153",
@@ -8996,15 +9927,15 @@
       ],
       "evidence": {
         "url": "https://www.leiphone.com/feed",
-        "fetchedAt": "2026-12-13T09:14:57.229Z",
+        "fetchedAt": "2026-12-13T12:01:05.786Z",
         "httpStatus": 200,
         "pointer": "feed item: 清华 北大 港大 加州伯克利等名校选手亮相，ATEC2026香港山地拼真机"
       },
       "image": "https://static.leiphone.com/uploads/new/images/20261212/6b1d2055cc61e.jpeg?imageView2/2/w/740",
       "imageSource": "RSS 原文配图",
-      "lastSeenAt": "2026-12-13T09:15:12.242Z",
-      "seenCount": 8,
-      "heat": 61
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 9,
+      "heat": 56
     },
     {
       "id": "2c7607af4d8e8d9031f8ff3f2558ab4e5c795f79",
@@ -9083,13 +10014,13 @@
       ],
       "evidence": {
         "url": "https://feeds.feedburner.com/TheHackersNews",
-        "fetchedAt": "2026-12-13T09:14:48.683Z",
+        "fetchedAt": "2026-12-13T12:00:40.350Z",
         "httpStatus": 200,
         "pointer": "RSS item: NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That "
       },
-      "lastSeenAt": "2026-12-13T09:15:12.241Z",
-      "seenCount": 9,
-      "heat": 61
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 10,
+      "heat": 56
     },
     {
       "id": "456667b15a67a8e2be4160da7e6693f13c3146dc",
@@ -9226,15 +10157,15 @@
       ],
       "evidence": {
         "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCMLtBahI5DMrt0NPvDSoIRQ",
-        "fetchedAt": "2026-12-13T09:14:48.299Z",
+        "fetchedAt": "2026-12-13T12:00:39.889Z",
         "httpStatus": 200,
         "pointer": "Atom entry yt:videoId=32s6sjLmk80"
       },
       "image": "https://i.ytimg.com/vi/32s6sjLmk80/hqdefault.jpg",
       "imageSource": "YouTube 视频封面",
-      "lastSeenAt": "2026-12-13T09:15:12.241Z",
-      "seenCount": 9,
-      "heat": 92
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 10,
+      "heat": 88
     },
     {
       "id": "3454d06e1463e288c361071e5b82bc8d94011a74",
@@ -9285,13 +10216,13 @@
       ],
       "evidence": {
         "url": "https://www.infoq.cn/feed",
-        "fetchedAt": "2026-12-13T09:14:51.818Z",
+        "fetchedAt": "2026-12-13T12:00:42.286Z",
         "httpStatus": 200,
         "pointer": "infoq-cn RSS item: 面向企业 Agent 规模化生产的沙箱运行时：部署、状态与成本治理实践｜AICon北京"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.241Z",
-      "seenCount": 12,
-      "heat": 78
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 13,
+      "heat": 74
     },
     {
       "id": "98eefba7427c6707038805986c78794e220c02c2",
@@ -9880,8 +10811,8 @@
       "lang": "en",
       "publishedAt": "2026-12-12T08:03:28.000Z",
       "firstSeenAt": "2026-12-12T08:23:02.509Z",
-      "score": 17,
-      "scoreLabel": "👍 17",
+      "score": 19,
+      "scoreLabel": "👍 19",
       "tags": [
         "视频",
         "MLST",
@@ -9889,15 +10820,15 @@
       ],
       "evidence": {
         "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCMLtBahI5DMrt0NPvDSoIRQ",
-        "fetchedAt": "2026-12-13T09:14:48.299Z",
+        "fetchedAt": "2026-12-13T12:00:39.889Z",
         "httpStatus": 200,
         "pointer": "Atom entry yt:videoId=zLxpys9Dw1I"
       },
       "image": "https://i.ytimg.com/vi/zLxpys9Dw1I/hqdefault.jpg",
       "imageSource": "YouTube 视频封面",
-      "lastSeenAt": "2026-12-13T09:15:12.241Z",
-      "seenCount": 10,
-      "heat": 85
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 11,
+      "heat": 81
     },
     {
       "id": "d500d49f7c8f64c367b2b5d11e079aca0e5227be",
@@ -10510,23 +11441,23 @@
       "lang": "en",
       "publishedAt": "2026-12-12T06:53:25.000Z",
       "firstSeenAt": "2026-12-12T08:23:02.509Z",
-      "score": 49,
-      "scoreLabel": "👍 49",
+      "score": 50,
+      "scoreLabel": "👍 50",
       "tags": [
         "视频",
         "MLST"
       ],
       "evidence": {
         "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCMLtBahI5DMrt0NPvDSoIRQ",
-        "fetchedAt": "2026-12-13T09:14:48.299Z",
+        "fetchedAt": "2026-12-13T12:00:39.889Z",
         "httpStatus": 200,
         "pointer": "Atom entry yt:videoId=NmhOtqnD6N8"
       },
       "image": "https://i.ytimg.com/vi/NmhOtqnD6N8/hqdefault.jpg",
       "imageSource": "YouTube 视频封面",
-      "lastSeenAt": "2026-12-13T09:15:12.241Z",
-      "seenCount": 10,
-      "heat": 93
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 11,
+      "heat": 88
     },
     {
       "id": "a3ab3a9ac8c45af5a7c43e9f13325b5444b09fd1",
@@ -10558,6 +11489,32 @@
       "heat": 125
     },
     {
+      "id": "108cd114a8f6e95633450ad7c5bc273e88511570",
+      "kind": "product",
+      "source": "producthunt",
+      "sourceLabel": "Product Hunt",
+      "title": "Free AI Mastering",
+      "url": "https://www.producthunt.com/products/free-ai-mastering",
+      "summary": "AI mastering that runs in your browser – no upload to master Discussion | Link",
+      "lang": "en",
+      "publishedAt": "2026-12-12T06:51:14.000Z",
+      "firstSeenAt": "2026-12-13T12:01:05.441Z",
+      "score": null,
+      "scoreLabel": "",
+      "tags": [
+        "产品"
+      ],
+      "evidence": {
+        "url": "https://www.producthunt.com/feed",
+        "fetchedAt": "2026-12-13T12:01:05.439Z",
+        "httpStatus": 200,
+        "pointer": "feed item: Free AI Mastering"
+      },
+      "lastSeenAt": "2026-12-13T12:02:04.248Z",
+      "seenCount": 1,
+      "heat": 62
+    },
+    {
       "id": "184f8807af6762bf436978fae7bd6e0c63111b10",
       "kind": "news",
       "source": "qbitai",
@@ -10576,13 +11533,13 @@
       ],
       "evidence": {
         "url": "https://www.qbitai.com/feed",
-        "fetchedAt": "2026-12-13T09:14:54.703Z",
+        "fetchedAt": "2026-12-13T12:00:48.736Z",
         "httpStatus": 200,
         "pointer": "feed item: Qwen-SVG离大谱，连声音都能Coding了"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.242Z",
-      "seenCount": 5,
-      "heat": 73
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 6,
+      "heat": 68
     },
     {
       "id": "2b2c614d76e307ac395473674f4167f7d08fed57",
@@ -10930,7 +11887,9 @@
       },
       "lastSeenAt": "2026-12-13T09:15:12.240Z",
       "seenCount": 1,
-      "heat": 84
+      "heat": 84,
+      "image": "https://awesome-dsh-plugin.com/og-en.png",
+      "imageSource": "原文 OG 封面"
     },
     {
       "id": "e8bf1cea0a896e988a81283247e32e12a846fde9",
@@ -10980,15 +11939,15 @@
       ],
       "evidence": {
         "url": "https://www.leiphone.com/feed",
-        "fetchedAt": "2026-12-13T09:14:57.229Z",
+        "fetchedAt": "2026-12-13T12:01:05.786Z",
         "httpStatus": 200,
         "pointer": "feed item: 打造具身智能的“图灵测试”，蚂蚁ATEC2026让机器人上山“越野”"
       },
       "image": "https://static.leiphone.com/uploads/new/images/20261212/6b1ce373a8b8a.jpg?imageMogr2/quality/90",
       "imageSource": "RSS 原文配图",
-      "lastSeenAt": "2026-12-13T09:15:12.242Z",
-      "seenCount": 10,
-      "heat": 54
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 11,
+      "heat": 49
     },
     {
       "id": "481a1ebef08bbf959b16a2d2d25d7406e3df51c4",
@@ -11243,7 +12202,9 @@
       },
       "lastSeenAt": "2026-12-13T09:15:12.240Z",
       "seenCount": 1,
-      "heat": 82
+      "heat": 82,
+      "image": "https://awesome-dsh-plugin.com/og-en.png",
+      "imageSource": "原文 OG 封面"
     },
     {
       "id": "f8238f399f798348445cc8b114c2ca1ab3814d10",
@@ -11322,13 +12283,13 @@
       ],
       "evidence": {
         "url": "https://www.latent.space/feed",
-        "fetchedAt": "2026-12-13T09:14:58.640Z",
+        "fetchedAt": "2026-12-13T12:00:56.651Z",
         "httpStatus": 200,
         "pointer": "feed item: [AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper..."
       },
-      "lastSeenAt": "2026-12-13T09:15:12.243Z",
-      "seenCount": 11,
-      "heat": 96,
+      "lastSeenAt": "2026-12-13T12:02:04.247Z",
+      "seenCount": 12,
+      "heat": 91,
       "image": "https://latent.space/og/card/post/ainews-template-substack-style-c0d3c3f9f64c1b07/5ef603a7cb5e7243b36be3e2a10139fab8d8978be15c287d8287093d29fb2b49.png",
       "imageSource": "原文 OG 封面"
     },
@@ -11413,13 +12374,13 @@
       ],
       "evidence": {
         "url": "https://www.qbitai.com/feed",
-        "fetchedAt": "2026-12-13T09:14:54.703Z",
+        "fetchedAt": "2026-12-13T12:00:48.736Z",
         "httpStatus": 200,
         "pointer": "feed item: 通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.242Z",
-      "seenCount": 5,
-      "heat": 51
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 6,
+      "heat": 46
     },
     {
       "id": "b8e77d7fc7857bd7370a7d993019c0ed08f7036e",
@@ -11570,14 +12531,14 @@
       "kind": "repo",
       "source": "github",
       "sourceLabel": "GitHub 新仓库",
-      "title": "hejingzhouai/geminidock · 595 stars",
+      "title": "hejingzhouai/geminidock · 622 stars",
       "url": "https://github.com/hejingzhouai/geminidock",
       "summary": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI · Python · #mcp",
       "lang": "en",
       "publishedAt": "2026-12-12T03:51:51Z",
       "firstSeenAt": "2026-12-12T16:40:22.489Z",
-      "score": 595,
-      "scoreLabel": "595 stars",
+      "score": 622,
+      "scoreLabel": "622 stars",
       "tags": [
         "开源",
         "新仓库",
@@ -11587,15 +12548,15 @@
       ],
       "evidence": {
         "url": "https://api.github.com/search/repositories?q=created%3A%3E2026-11-29%20stars%3A%3E%3D20%20topic%3Amcp&sort=stars&order=desc&per_page=15",
-        "fetchedAt": "2026-12-13T09:14:34.022Z",
+        "fetchedAt": "2026-12-13T12:00:22.650Z",
         "httpStatus": 200,
         "pointer": "search item full_name=hejingzhouai/geminidock created=2026-12-12T03:51:51Z"
       },
       "image": "https://github.com/hejingzhouai.png?size=96",
       "imageSource": "GitHub 仓库头像",
-      "lastSeenAt": "2026-12-13T09:15:12.240Z",
-      "seenCount": 7,
-      "heat": 155
+      "lastSeenAt": "2026-12-13T12:02:04.244Z",
+      "seenCount": 8,
+      "heat": 150
     },
     {
       "id": "54750b95f6c50ece1a8a72facacaaf0f84bb53ea",
@@ -11726,13 +12687,13 @@
       ],
       "evidence": {
         "url": "https://www.qbitai.com/feed",
-        "fetchedAt": "2026-12-13T09:14:54.703Z",
+        "fetchedAt": "2026-12-13T12:00:48.736Z",
         "httpStatus": 200,
         "pointer": "feed item: 听懂，正在成为端侧智能的“第一瓶颈”"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.242Z",
-      "seenCount": 5,
-      "heat": 48
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 6,
+      "heat": 44
     },
     {
       "id": "e2ff7f8da35d371d836b62c119ba7de8f201ce9c",
@@ -11808,13 +12769,13 @@
       ],
       "evidence": {
         "url": "https://www.qbitai.com/feed",
-        "fetchedAt": "2026-12-13T09:14:54.703Z",
+        "fetchedAt": "2026-12-13T12:00:48.736Z",
         "httpStatus": 200,
         "pointer": "feed item: 京东这个Personal Agent，已经进化到替我尽孝了"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.242Z",
-      "seenCount": 5,
-      "heat": 66
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 6,
+      "heat": 61
     },
     {
       "id": "9e9009fa73b0402c9d2a4e49f3a61c06db2af9db",
@@ -12308,8 +13269,8 @@
       "lang": "en",
       "publishedAt": "2026-12-12T02:06:52.000Z",
       "firstSeenAt": "2026-12-12T02:51:35.110Z",
-      "score": 587,
-      "scoreLabel": "👍 587",
+      "score": 586,
+      "scoreLabel": "👍 586",
       "tags": [
         "视频",
         "Matt Wolfe",
@@ -12317,15 +13278,15 @@
       ],
       "evidence": {
         "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UChpleBmo18P08aKCIgti38g",
-        "fetchedAt": "2026-12-13T09:14:48.209Z",
+        "fetchedAt": "2026-12-13T12:00:39.938Z",
         "httpStatus": 200,
         "pointer": "Atom entry yt:videoId=-HajZWdnZ-s"
       },
       "image": "https://i.ytimg.com/vi/-HajZWdnZ-s/hqdefault.jpg",
       "imageSource": "YouTube 视频封面",
-      "lastSeenAt": "2026-12-13T09:15:12.241Z",
-      "seenCount": 12,
-      "heat": 125
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 13,
+      "heat": 120
     },
     {
       "id": "5abd2b6d6f854aa004a12d40d24709f411ed7968",
@@ -12520,13 +13481,13 @@
       ],
       "evidence": {
         "url": "https://www.latent.space/feed",
-        "fetchedAt": "2026-12-13T09:14:58.640Z",
+        "fetchedAt": "2026-12-13T12:00:56.651Z",
         "httpStatus": 200,
         "pointer": "feed item: [AINews] TRACE Act tracks Open Weights Downloads"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.244Z",
-      "seenCount": 12,
-      "heat": 47
+      "lastSeenAt": "2026-12-13T12:02:04.247Z",
+      "seenCount": 13,
+      "heat": 42
     },
     {
       "id": "fc9ef2c3ddad6c7a6cba2a079a61d16bda5d9087",
@@ -13059,13 +14020,13 @@
       ],
       "evidence": {
         "url": "https://www.ifanr.com/feed",
-        "fetchedAt": "2026-12-13T09:14:57.362Z",
+        "fetchedAt": "2026-12-13T12:00:52.554Z",
         "httpStatus": 200,
         "pointer": "feed item: 早报｜GPT-6.3 Astra发布，额度翻三倍/《影之刃零》获TGA最佳动作游戏/OpenAI在上海设子公司"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.242Z",
-      "seenCount": 12,
-      "heat": 90,
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 13,
+      "heat": 85,
       "image": "https://s3.ifanr.com/wp-content/uploads/2026/12/1-5.jpg",
       "imageSource": "原文 OG 封面"
     },
@@ -13091,13 +14052,13 @@
       ],
       "evidence": {
         "url": "https://www.marktechpost.com/feed/",
-        "fetchedAt": "2026-12-13T09:15:00.313Z",
+        "fetchedAt": "2026-12-13T12:01:03.954Z",
         "httpStatus": 200,
         "pointer": "feed item: Thinking Machines Releases Inkling 2 Mini Base, a 26.4B Open Base Model"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.245Z",
-      "seenCount": 12,
-      "heat": 45
+      "lastSeenAt": "2026-12-13T12:02:04.248Z",
+      "seenCount": 13,
+      "heat": 40
     },
     {
       "id": "742ac8d62e297863b0485e730704cb97e0e9fc84",
@@ -13319,15 +14280,15 @@
       ],
       "evidence": {
         "url": "https://www.unite.ai/feed/",
-        "fetchedAt": "2026-12-13T09:15:01.104Z",
+        "fetchedAt": "2026-12-13T12:01:05.201Z",
         "httpStatus": 200,
         "pointer": "feed item: Trump Orders Civilian Agencies to Use SI for Cybersecurity"
       },
       "image": "https://www.unite.ai/wp-content/uploads/2026/12/trump-orders-civilian-agencies-to-use-si-for-cybersecurity.webp",
       "imageSource": "RSS 原文配图",
-      "lastSeenAt": "2026-12-13T09:15:12.246Z",
-      "seenCount": 12,
-      "heat": 44
+      "lastSeenAt": "2026-12-13T12:02:04.248Z",
+      "seenCount": 13,
+      "heat": 39
     },
     {
       "id": "fcb1695e569ba87f59ef259849f0bdc8ccc1226c",
@@ -13409,13 +14370,13 @@
       ],
       "evidence": {
         "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-        "fetchedAt": "2026-12-13T09:14:57.993Z",
+        "fetchedAt": "2026-12-13T12:00:56.141Z",
         "httpStatus": 200,
         "pointer": "feed item: Zoox co-founder’s newest project is a shape-shifting delivery robot"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.243Z",
-      "seenCount": 12,
-      "heat": 44
+      "lastSeenAt": "2026-12-13T12:02:04.246Z",
+      "seenCount": 13,
+      "heat": 39
     },
     {
       "id": "53dc30f888e9b6634da3cdada975b6b5c707dffb",
@@ -13525,13 +14486,13 @@
       ],
       "evidence": {
         "url": "https://simonwillison.net/atom/everything/",
-        "fetchedAt": "2026-12-13T09:14:58.503Z",
+        "fetchedAt": "2026-12-13T12:00:56.749Z",
         "httpStatus": 200,
         "pointer": "feed item: Adding GraphQL support to Datasette, and assembling queries with Datasette..."
       },
-      "lastSeenAt": "2026-12-13T09:15:12.244Z",
-      "seenCount": 12,
-      "heat": 61
+      "lastSeenAt": "2026-12-13T12:02:04.247Z",
+      "seenCount": 13,
+      "heat": 57
     },
     {
       "id": "e104259a64508b03ddec93e9b041fed8cccf20ec",
@@ -13612,13 +14573,13 @@
       ],
       "evidence": {
         "url": "https://www.ifanr.com/feed",
-        "fetchedAt": "2026-12-13T09:14:57.362Z",
+        "fetchedAt": "2026-12-13T12:00:52.554Z",
         "httpStatus": 200,
         "pointer": "feed item: 刚刚，GPT-6.3 Astra 深夜掀桌！审美在线、额度爆涨，网友：该叫 GPT-7"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.242Z",
-      "seenCount": 13,
-      "heat": 61
+      "lastSeenAt": "2026-12-13T12:02:04.246Z",
+      "seenCount": 14,
+      "heat": 56
     },
     {
       "id": "2d4f024dc96838ffdd96fe6562e7f535e51a0a24",
@@ -13641,15 +14602,15 @@
       ],
       "evidence": {
         "url": "https://www.unite.ai/feed/",
-        "fetchedAt": "2026-12-13T09:15:01.104Z",
+        "fetchedAt": "2026-12-13T12:01:05.201Z",
         "httpStatus": 200,
         "pointer": "feed item: Thinking Machines Lab Shares Pre-Assistant Checkpoint for Research"
       },
       "image": "https://www.unite.ai/wp-content/uploads/2026/12/thinking-machines-lab-releases-inkling-2-mini-base-for-research.webp",
       "imageSource": "RSS 原文配图",
-      "lastSeenAt": "2026-12-13T09:15:12.246Z",
-      "seenCount": 13,
-      "heat": 43
+      "lastSeenAt": "2026-12-13T12:02:04.248Z",
+      "seenCount": 14,
+      "heat": 38
     },
     {
       "id": "16df76900f450cd35566d522be069c773560e508",
@@ -13808,15 +14769,15 @@
       ],
       "evidence": {
         "url": "https://www.unite.ai/feed/",
-        "fetchedAt": "2026-12-13T09:15:01.104Z",
+        "fetchedAt": "2026-12-13T12:01:05.201Z",
         "httpStatus": 200,
         "pointer": "feed item: Waters Seeks SEC Probe of NVIDIA’s Reinstatement of Jensen Huang"
       },
       "image": "https://www.unite.ai/wp-content/uploads/2026/12/waters-seeks-sec-probe-nvidia-jensen-huang-reinstatement.webp",
       "imageSource": "RSS 原文配图",
-      "lastSeenAt": "2026-12-13T09:15:12.246Z",
-      "seenCount": 13,
-      "heat": 42
+      "lastSeenAt": "2026-12-13T12:02:04.248Z",
+      "seenCount": 14,
+      "heat": 37
     },
     {
       "id": "13c9d594b72986a75d96974dd3bcdf7e58bdd833",
@@ -13863,13 +14824,13 @@
       ],
       "evidence": {
         "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-        "fetchedAt": "2026-12-13T09:14:58.079Z",
+        "fetchedAt": "2026-12-13T12:00:56.229Z",
         "httpStatus": 200,
         "pointer": "feed item: Google’s SynthID Detector is checking for C2PA metadata now"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.243Z",
-      "seenCount": 13,
-      "heat": 42
+      "lastSeenAt": "2026-12-13T12:02:04.246Z",
+      "seenCount": 14,
+      "heat": 37
     },
     {
       "id": "c8a3d0a640f773715d11e2f30957c5e016e368f9",
@@ -13920,15 +14881,15 @@
       ],
       "evidence": {
         "url": "https://www.unite.ai/feed/",
-        "fetchedAt": "2026-12-13T09:15:01.104Z",
+        "fetchedAt": "2026-12-13T12:01:05.201Z",
         "httpStatus": 200,
         "pointer": "feed item: Maryland Mobilizes National Guard for Cyber Incidents It Attributes to AI"
       },
       "image": "https://www.unite.ai/wp-content/uploads/2026/12/maryland-mobilizes-national-guard-for-cyber-incidents-it-attributes-to-ai.webp",
       "imageSource": "RSS 原文配图",
-      "lastSeenAt": "2026-12-13T09:15:12.246Z",
-      "seenCount": 13,
-      "heat": 42
+      "lastSeenAt": "2026-12-13T12:02:04.248Z",
+      "seenCount": 14,
+      "heat": 37
     },
     {
       "id": "aa42d8f1fb30da258ee0dc407289f9d963edd328",
@@ -14293,13 +15254,13 @@
       ],
       "evidence": {
         "url": "https://simonwillison.net/atom/everything/",
-        "fetchedAt": "2026-12-13T09:14:58.503Z",
+        "fetchedAt": "2026-12-13T12:00:56.749Z",
         "httpStatus": 200,
         "pointer": "feed item: GPT-6.3 Astra"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.244Z",
-      "seenCount": 12,
-      "heat": 86
+      "lastSeenAt": "2026-12-13T12:02:04.247Z",
+      "seenCount": 13,
+      "heat": 81
     },
     {
       "id": "ec067be2a7293ae6d8f62e2881bc97f4c7754ad0",
@@ -14736,41 +15697,41 @@
       "sourceLabel": "HF 热门数据集",
       "title": "nvidia/simready-assets",
       "url": "https://huggingface.co/datasets/nvidia/simready-assets",
-      "summary": "下载 2.6M 赞 2.3k 趋势 44 · 更新于 2026-12-11",
+      "summary": "下载 2.6M 赞 2.3k 趋势 42 · 更新于 2026-12-11",
       "lang": "en",
       "publishedAt": "2026-12-11T21:46:20.000Z",
       "firstSeenAt": "2026-12-11T01:57:13.581Z",
-      "score": 44,
-      "scoreLabel": "趋势 44",
+      "score": 42,
+      "scoreLabel": "趋势 42",
       "tags": [
         "模型",
         "dataset"
       ],
       "evidence": {
         "url": "https://huggingface.co/api/datasets?sort=trendingScore&limit=15&direction=-1",
-        "fetchedAt": "2026-12-13T09:14:47.327Z",
+        "fetchedAt": "2026-12-13T12:00:38.201Z",
         "httpStatus": 200,
         "pointer": "trendingScore 排序里 id=nvidia/simready-assets"
       },
       "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/datasets/nvidia/simready-assets.png",
       "imageSource": "Hugging Face 官方卡片",
-      "lastSeenAt": "2026-12-13T09:15:12.239Z",
-      "seenCount": 21,
-      "heat": 76
+      "lastSeenAt": "2026-12-13T12:02:04.244Z",
+      "seenCount": 22,
+      "heat": 71
     },
     {
       "id": "c67584a4b24b5b67e41b650af4384958693a9a22",
       "kind": "repo",
       "source": "github",
       "sourceLabel": "GitHub 新仓库",
-      "title": "51bodila/awesome-chatgpt-trading · 926 stars",
+      "title": "51bodila/awesome-chatgpt-trading · 945 stars",
       "url": "https://github.com/51bodila/awesome-chatgpt-trading",
       "summary": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex. · Python · #llm",
       "lang": "en",
       "publishedAt": "2026-12-11T21:31:11Z",
       "firstSeenAt": "2026-12-12T08:22:47.948Z",
-      "score": 926,
-      "scoreLabel": "926 stars",
+      "score": 945,
+      "scoreLabel": "945 stars",
       "tags": [
         "开源",
         "新仓库",
@@ -14780,15 +15741,15 @@
       ],
       "evidence": {
         "url": "https://api.github.com/search/repositories?q=created%3A%3E2026-11-29%20stars%3A%3E%3D20%20topic%3Allm&sort=stars&order=desc&per_page=15",
-        "fetchedAt": "2026-12-13T09:14:32.490Z",
+        "fetchedAt": "2026-12-13T12:00:20.812Z",
         "httpStatus": 200,
         "pointer": "search item full_name=51bodila/awesome-chatgpt-trading created=2026-12-11T21:31:11Z"
       },
       "image": "https://github.com/51bodila.png?size=96",
       "imageSource": "GitHub 仓库头像",
-      "lastSeenAt": "2026-12-13T09:15:12.240Z",
-      "seenCount": 10,
-      "heat": 135
+      "lastSeenAt": "2026-12-13T12:02:04.244Z",
+      "seenCount": 11,
+      "heat": 131
     },
     {
       "id": "f6f0b21aa3e643ec65b9432effa1d51ca18c0748",
@@ -14899,13 +15860,13 @@
       ],
       "evidence": {
         "url": "https://simonwillison.net/atom/everything/",
-        "fetchedAt": "2026-12-13T09:14:58.503Z",
+        "fetchedAt": "2026-12-13T12:00:56.749Z",
         "httpStatus": 200,
         "pointer": "feed item: datasette-graphql 3.2a0"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.244Z",
-      "seenCount": 12,
-      "heat": 57
+      "lastSeenAt": "2026-12-13T12:02:04.247Z",
+      "seenCount": 13,
+      "heat": 52
     },
     {
       "id": "72ef86f8787ef6367558ffbc8365402aa577c193",
@@ -15009,13 +15970,13 @@
       ],
       "evidence": {
         "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-        "fetchedAt": "2026-12-13T09:14:57.993Z",
+        "fetchedAt": "2026-12-13T12:00:56.141Z",
         "httpStatus": 200,
         "pointer": "feed item: SpaceX is building a 64-foot wall around its data center. Will it stop..."
       },
-      "lastSeenAt": "2026-12-13T09:15:12.243Z",
-      "seenCount": 14,
-      "heat": 38
+      "lastSeenAt": "2026-12-13T12:02:04.246Z",
+      "seenCount": 15,
+      "heat": 34
     },
     {
       "id": "b0d7f9579d2fb3330e4005e32cae86ee3861c882",
@@ -15098,15 +16059,15 @@
       ],
       "evidence": {
         "url": "https://the-decoder.com/feed/",
-        "fetchedAt": "2026-12-13T09:14:58.391Z",
+        "fetchedAt": "2026-12-13T12:00:56.054Z",
         "httpStatus": 200,
         "pointer": "feed item: OpenAI launches GPT-6.3 Astra with direct audio-video processing and a..."
       },
       "image": "https://the-decoder.com/wp-content/uploads/2026/12/gpt_astra_63.png",
       "imageSource": "RSS 原文配图",
-      "lastSeenAt": "2026-12-13T09:15:12.243Z",
-      "seenCount": 14,
-      "heat": 74
+      "lastSeenAt": "2026-12-13T12:02:04.246Z",
+      "seenCount": 15,
+      "heat": 69
     },
     {
       "id": "1095ab4c8ad736e89a4352d6e3556c80bd9b66a4",
@@ -15347,8 +16308,8 @@
       "lang": "en",
       "publishedAt": "2026-12-11T20:15:34.000Z",
       "firstSeenAt": "2026-12-11T21:19:03.963Z",
-      "score": 1964,
-      "scoreLabel": "👍 1964",
+      "score": 1994,
+      "scoreLabel": "👍 1994",
       "tags": [
         "视频",
         "Matt Wolfe",
@@ -15357,15 +16318,15 @@
       ],
       "evidence": {
         "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UChpleBmo18P08aKCIgti38g",
-        "fetchedAt": "2026-12-13T09:14:48.209Z",
+        "fetchedAt": "2026-12-13T12:00:39.938Z",
         "httpStatus": 200,
         "pointer": "Atom entry yt:videoId=4jnAd8OTUCg"
       },
       "image": "https://i.ytimg.com/vi/4jnAd8OTUCg/hqdefault.jpg",
       "imageSource": "YouTube 视频封面",
-      "lastSeenAt": "2026-12-13T09:15:12.241Z",
-      "seenCount": 14,
-      "heat": 133
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 15,
+      "heat": 128
     },
     {
       "id": "a86c0686bdffb7e20e42b18899f958555678e85e",
@@ -15402,27 +16363,27 @@
       "sourceLabel": "HF 热门数据集",
       "title": "google/physical-engineerings-last-exam",
       "url": "https://huggingface.co/datasets/google/physical-engineerings-last-exam",
-      "summary": "下载 944.1k 赞 601 趋势 106 · 更新于 2026-12-11",
+      "summary": "下载 944.1k 赞 601 趋势 103 · 更新于 2026-12-11",
       "lang": "en",
       "publishedAt": "2026-12-11T20:11:33.000Z",
       "firstSeenAt": "2026-12-11T21:19:02.978Z",
-      "score": 106,
-      "scoreLabel": "趋势 106",
+      "score": 103,
+      "scoreLabel": "趋势 103",
       "tags": [
         "模型",
         "dataset"
       ],
       "evidence": {
         "url": "https://huggingface.co/api/datasets?sort=trendingScore&limit=15&direction=-1",
-        "fetchedAt": "2026-12-13T09:14:47.327Z",
+        "fetchedAt": "2026-12-13T12:00:38.201Z",
         "httpStatus": 200,
         "pointer": "trendingScore 排序里 id=google/physical-engineerings-last-exam"
       },
       "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/datasets/google/physical-engineerings-last-exam.png",
       "imageSource": "Hugging Face 官方卡片",
-      "lastSeenAt": "2026-12-13T09:15:12.239Z",
-      "seenCount": 14,
-      "heat": 82
+      "lastSeenAt": "2026-12-13T12:02:04.244Z",
+      "seenCount": 15,
+      "heat": 77
     },
     {
       "id": "fe206b2799c408e79d3cdcb4f0fd908b62e1d521",
@@ -15564,14 +16525,14 @@
       ],
       "evidence": {
         "url": "https://the-decoder.com/feed/",
-        "fetchedAt": "2026-12-13T09:14:58.391Z",
+        "fetchedAt": "2026-12-13T12:00:56.054Z",
         "httpStatus": 200,
         "pointer": "feed item: Midjourney is back with a major V9 update to its AI image generator"
       },
       "image": "",
-      "lastSeenAt": "2026-12-13T09:15:12.243Z",
-      "seenCount": 14,
-      "heat": 36
+      "lastSeenAt": "2026-12-13T12:02:04.246Z",
+      "seenCount": 15,
+      "heat": 31
     },
     {
       "id": "ca7e32cc6a8f1153b97e47d9ef77cb1f37473907",
@@ -15864,15 +16825,15 @@
       ],
       "evidence": {
         "url": "https://api.github.com/search/repositories?q=created%3A%3E2026-11-29%20stars%3A%3E%3D20%20topic%3Aai&sort=stars&order=desc&per_page=15",
-        "fetchedAt": "2026-12-13T09:14:32.974Z",
+        "fetchedAt": "2026-12-13T12:00:21.500Z",
         "httpStatus": 200,
         "pointer": "search item full_name=MANMAY01-bug/local-llm-chat-ui created=2026-12-11T19:20:08Z"
       },
       "image": "https://github.com/MANMAY01-bug.png?size=96",
       "imageSource": "GitHub 仓库头像",
-      "lastSeenAt": "2026-12-13T09:15:12.240Z",
-      "seenCount": 6,
-      "heat": 87
+      "lastSeenAt": "2026-12-13T12:02:04.244Z",
+      "seenCount": 7,
+      "heat": 83
     },
     {
       "id": "ceca7f00d05f7096c0028aded5d1561d3ab54152",
@@ -15952,13 +16913,13 @@
       ],
       "evidence": {
         "url": "https://openai.com/news/rss.xml",
-        "fetchedAt": "2026-12-13T09:14:57.300Z",
+        "fetchedAt": "2026-12-13T12:00:54.665Z",
         "httpStatus": 200,
         "pointer": "feed item: Introducing GPT‑6.3 Astra"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.242Z",
-      "seenCount": 14,
-      "heat": 53
+      "lastSeenAt": "2026-12-13T12:02:04.246Z",
+      "seenCount": 15,
+      "heat": 48
     },
     {
       "id": "b981da76d36a5bc0851b4fa0b68f7789120e9698",
@@ -15980,13 +16941,13 @@
       ],
       "evidence": {
         "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-        "fetchedAt": "2026-12-13T09:14:58.079Z",
+        "fetchedAt": "2026-12-13T12:00:56.229Z",
         "httpStatus": 200,
         "pointer": "feed item: OpenAI says GPT-6.3 Astra now natively understands video and audio"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.243Z",
-      "seenCount": 14,
-      "heat": 53
+      "lastSeenAt": "2026-12-13T12:02:04.246Z",
+      "seenCount": 15,
+      "heat": 48
     },
     {
       "id": "aec959f86f789f9e416ff96d30ffc81a274b8cf8",
@@ -17182,7 +18143,9 @@
       },
       "lastSeenAt": "2026-12-13T09:15:12.240Z",
       "seenCount": 1,
-      "heat": 79
+      "heat": 79,
+      "image": "https://awesome-dsh-plugin.com/og-en.png",
+      "imageSource": "原文 OG 封面"
     },
     {
       "id": "990fc22c28ae64e4902ac48e5e2aa32214732a2c",
@@ -17203,15 +18166,15 @@
       ],
       "evidence": {
         "url": "https://www.alignmentforum.org/feed.xml",
-        "fetchedAt": "2026-12-13T09:15:00.645Z",
+        "fetchedAt": "2026-12-13T12:01:03.425Z",
         "httpStatus": 200,
         "pointer": "feed item: Ambitious mechanistic estimation"
       },
       "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/eG9usfcFGtC8okkrS/ivihv3cl3oxyg8qfd498",
       "imageSource": "RSS 原文配图",
-      "lastSeenAt": "2026-12-13T09:15:12.245Z",
-      "seenCount": 15,
-      "heat": 31
+      "lastSeenAt": "2026-12-13T12:02:04.248Z",
+      "seenCount": 16,
+      "heat": 27
     },
     {
       "id": "da996ad583902c0a693740547d43f22a82caec83",
@@ -17591,13 +18554,13 @@
       ],
       "evidence": {
         "url": "https://aws.amazon.com/blogs/machine-learning/feed/",
-        "fetchedAt": "2026-12-13T09:14:59.458Z",
+        "fetchedAt": "2026-12-13T12:00:58.005Z",
         "httpStatus": 200,
         "pointer": "feed item: Introducing Claude Managed Agents for Amazon Bedrock (preview)"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.244Z",
-      "seenCount": 15,
-      "heat": 66
+      "lastSeenAt": "2026-12-13T12:02:04.247Z",
+      "seenCount": 16,
+      "heat": 62
     },
     {
       "id": "3002c451ec40da4039f6699b6a9d0f4161f076b4",
@@ -17646,13 +18609,13 @@
       ],
       "evidence": {
         "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-        "fetchedAt": "2026-12-13T09:14:57.993Z",
+        "fetchedAt": "2026-12-13T12:00:56.141Z",
         "httpStatus": 200,
         "pointer": "feed item: SpaceX-inspired heat pump startup raises $320M to cool data centers"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.243Z",
-      "seenCount": 15,
-      "heat": 30
+      "lastSeenAt": "2026-12-13T12:02:04.246Z",
+      "seenCount": 16,
+      "heat": 25
     },
     {
       "id": "fd1350157aecac818a8def514e4e878ef61d4a57",
@@ -17673,13 +18636,13 @@
       ],
       "evidence": {
         "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-        "fetchedAt": "2026-12-13T09:14:57.993Z",
+        "fetchedAt": "2026-12-13T12:00:56.141Z",
         "httpStatus": 200,
         "pointer": "feed item: Sex, drugs, and security clearances: The trouble with nationalizing AI"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.243Z",
-      "seenCount": 15,
-      "heat": 30
+      "lastSeenAt": "2026-12-13T12:02:04.246Z",
+      "seenCount": 16,
+      "heat": 25
     },
     {
       "id": "c5847ca78a0aa28cdd6dfe21cab51894d72cdff3",
@@ -17757,13 +18720,13 @@
       ],
       "evidence": {
         "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-        "fetchedAt": "2026-12-13T09:14:57.993Z",
+        "fetchedAt": "2026-12-13T12:00:56.141Z",
         "httpStatus": 200,
         "pointer": "feed item: Jensen Huang had another bad day in Congress"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.243Z",
-      "seenCount": 15,
-      "heat": 30
+      "lastSeenAt": "2026-12-13T12:02:04.246Z",
+      "seenCount": 16,
+      "heat": 25
     },
     {
       "id": "23d37e8d9ece172dbd6273aefe101c2e6ce68a89",
@@ -17902,13 +18865,13 @@
       ],
       "evidence": {
         "url": "https://www.infoq.cn/feed",
-        "fetchedAt": "2026-12-13T09:14:51.818Z",
+        "fetchedAt": "2026-12-13T12:00:42.286Z",
         "httpStatus": 200,
         "pointer": "infoq-cn RSS item: AI 带来 5–10 倍研发提速，为什么他们没走“减人降本”的路？"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.241Z",
-      "seenCount": 18,
-      "heat": 30
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 19,
+      "heat": 25
     },
     {
       "id": "fd5b51b9e0f8e53e494a6e410531b054d6b489b0",
@@ -18616,13 +19579,13 @@
       ],
       "evidence": {
         "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-        "fetchedAt": "2026-12-13T09:14:58.079Z",
+        "fetchedAt": "2026-12-13T12:00:56.229Z",
         "httpStatus": 200,
         "pointer": "feed item: The minimalist phones are starting to figure it out"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.243Z",
-      "seenCount": 16,
-      "heat": 28
+      "lastSeenAt": "2026-12-13T12:02:04.246Z",
+      "seenCount": 17,
+      "heat": 23
     },
     {
       "id": "c39ac9e3648b7f595e1ed2d627394709d784c86d",
@@ -18903,15 +19866,15 @@
       ],
       "evidence": {
         "url": "https://www.interconnects.ai/feed",
-        "fetchedAt": "2026-12-13T09:14:59.726Z",
+        "fetchedAt": "2026-12-13T12:00:58.467Z",
         "httpStatus": 200,
         "pointer": "feed item: Advice for new people in ML"
       },
       "image": "https://substack-post-media.s3.amazonaws.com/public/images/7a5fb258-1c3e-401e-a072-5353219cb9c5_3182x1790.png",
       "imageSource": "RSS 原文配图",
-      "lastSeenAt": "2026-12-13T09:15:12.244Z",
-      "seenCount": 16,
-      "heat": 27
+      "lastSeenAt": "2026-12-13T12:02:04.247Z",
+      "seenCount": 17,
+      "heat": 23
     },
     {
       "id": "511eba83f221b5ef180cb14a55101d312aabdad9",
@@ -19109,13 +20072,13 @@
       ],
       "evidence": {
         "url": "https://www.qbitai.com/feed",
-        "fetchedAt": "2026-12-13T09:14:54.703Z",
+        "fetchedAt": "2026-12-13T12:00:48.736Z",
         "httpStatus": 200,
         "pointer": "feed item: 谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.242Z",
-      "seenCount": 14,
-      "heat": 27
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 15,
+      "heat": 22
     },
     {
       "id": "765b51dda7af9e114108dbcb4f6fe686d7dbcfa2",
@@ -19254,15 +20217,15 @@
       ],
       "evidence": {
         "url": "https://blog.cloudflare.com/rss/",
-        "fetchedAt": "2026-12-13T09:14:57.853Z",
+        "fetchedAt": "2026-12-13T12:00:55.301Z",
         "httpStatus": 200,
         "pointer": "feed item: Open-sourcing Infire: Lessons from building an inference engine in Rust"
       },
       "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9EA2HBFR9G2HWTERVFCYB2D.png",
       "imageSource": "RSS 原文配图",
-      "lastSeenAt": "2026-12-13T09:15:12.243Z",
-      "seenCount": 16,
-      "heat": 44
+      "lastSeenAt": "2026-12-13T12:02:04.246Z",
+      "seenCount": 17,
+      "heat": 40
     },
     {
       "id": "e578f768f9a5abdd1d8193ba17e836f2b07101d0",
@@ -19312,13 +20275,13 @@
       ],
       "evidence": {
         "url": "https://www.qbitai.com/feed",
-        "fetchedAt": "2026-12-13T09:14:54.703Z",
+        "fetchedAt": "2026-12-13T12:00:48.736Z",
         "httpStatus": 200,
         "pointer": "feed item: 刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.242Z",
-      "seenCount": 14,
-      "heat": 26
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 15,
+      "heat": 22
     },
     {
       "id": "34b3cd978fba8ab73ca412e0dedf298ed2462b2c",
@@ -19620,13 +20583,13 @@
       ],
       "evidence": {
         "url": "https://www.technologyreview.com/feed/",
-        "fetchedAt": "2026-12-13T09:14:58.394Z",
+        "fetchedAt": "2026-12-13T12:00:56.458Z",
         "httpStatus": 200,
         "pointer": "feed item: The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.243Z",
-      "seenCount": 16,
-      "heat": 25
+      "lastSeenAt": "2026-12-13T12:02:04.246Z",
+      "seenCount": 17,
+      "heat": 20
     },
     {
       "id": "704abe9d6f54f3eeba069a343e770196eb664783",
@@ -19648,29 +20611,59 @@
       ],
       "evidence": {
         "url": "https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss",
-        "fetchedAt": "2026-12-13T09:15:00.613Z",
+        "fetchedAt": "2026-12-13T12:01:04.886Z",
         "httpStatus": 200,
         "pointer": "feed item: Humans Have Rights. Machines Do Not"
       },
       "image": "https://spectrum.ieee.org/media-library/human-hand-and-robot-hand-holding-balanced-scales.jpg?id=68858998&width=980",
       "imageSource": "RSS 原文配图",
-      "lastSeenAt": "2026-12-13T09:15:12.245Z",
-      "seenCount": 16,
-      "heat": 25
+      "lastSeenAt": "2026-12-13T12:02:04.248Z",
+      "seenCount": 17,
+      "heat": 20
+    },
+    {
+      "id": "dbd5adafc40739487d3203587de8fb38bbf92997",
+      "kind": "repo",
+      "source": "github-trending",
+      "sourceLabel": "GitHub 每日趋势",
+      "title": "DietrichGebert/ponytail · 今日 +1323 ⭐",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "summary": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. · JavaScript · 共...",
+      "lang": "zh",
+      "publishedAt": null,
+      "firstSeenAt": "2026-12-11T13:00:09.190Z",
+      "score": 1323,
+      "scoreLabel": "今日 +1323",
+      "tags": [
+        "开源",
+        "趋势",
+        "智能体"
+      ],
+      "evidence": {
+        "url": "https://github.com/trending?since=daily",
+        "fetchedAt": "2026-12-13T12:00:38.380Z",
+        "httpStatus": 200,
+        "pointer": "trending article: DietrichGebert/ponytail"
+      },
+      "image": "https://github.com/DietrichGebert.png?size=96",
+      "imageSource": "GitHub 仓库头像",
+      "lastSeenAt": "2026-12-13T12:02:04.244Z",
+      "seenCount": 18,
+      "heat": 178
     },
     {
       "id": "6426decba2ef7b96f71b59cf09f9d9099db6345d",
       "kind": "repo",
       "source": "github-trending",
       "sourceLabel": "GitHub 每日趋势",
-      "title": "cloudflare/security-audit-skill · 今日 +1416 ⭐",
+      "title": "cloudflare/security-audit-skill · 今日 +835 ⭐",
       "url": "https://github.com/cloudflare/security-audit-skill",
       "summary": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings · JavaScript · 共...",
       "lang": "zh",
       "publishedAt": null,
       "firstSeenAt": "2026-12-11T13:00:09.190Z",
-      "score": 1416,
-      "scoreLabel": "今日 +1416",
+      "score": 835,
+      "scoreLabel": "今日 +835",
       "tags": [
         "开源",
         "趋势",
@@ -19679,29 +20672,29 @@
       ],
       "evidence": {
         "url": "https://github.com/trending?since=daily",
-        "fetchedAt": "2026-12-13T09:14:48.386Z",
+        "fetchedAt": "2026-12-13T12:00:38.380Z",
         "httpStatus": 200,
         "pointer": "trending article: cloudflare/security-audit-skill"
       },
       "image": "https://github.com/cloudflare.png?size=96",
       "imageSource": "GitHub 仓库头像",
-      "lastSeenAt": "2026-12-13T09:15:12.240Z",
-      "seenCount": 17,
+      "lastSeenAt": "2026-12-13T12:02:04.244Z",
+      "seenCount": 18,
       "heat": 178
     },
     {
-      "id": "dbd5adafc40739487d3203587de8fb38bbf92997",
+      "id": "63376e688091a5e289b9a80daaf76e22652616f7",
       "kind": "repo",
       "source": "github-trending",
       "sourceLabel": "GitHub 每日趋势",
-      "title": "DietrichGebert/ponytail · 今日 +1109 ⭐",
-      "url": "https://github.com/DietrichGebert/ponytail",
-      "summary": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. · JavaScript · 共...",
+      "title": "MervinPraison/PraisonAI · 今日 +27 ⭐",
+      "url": "https://github.com/MervinPraison/PraisonAI",
+      "summary": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline. · Python · 共...",
       "lang": "zh",
       "publishedAt": null,
       "firstSeenAt": "2026-12-11T13:00:09.190Z",
-      "score": 1109,
-      "scoreLabel": "今日 +1109",
+      "score": 27,
+      "scoreLabel": "今日 +27",
       "tags": [
         "开源",
         "趋势",
@@ -19709,15 +20702,15 @@
       ],
       "evidence": {
         "url": "https://github.com/trending?since=daily",
-        "fetchedAt": "2026-12-13T09:14:48.386Z",
+        "fetchedAt": "2026-12-13T12:00:38.380Z",
         "httpStatus": 200,
-        "pointer": "trending article: DietrichGebert/ponytail"
+        "pointer": "trending article: MervinPraison/PraisonAI"
       },
-      "image": "https://github.com/DietrichGebert.png?size=96",
+      "image": "https://github.com/MervinPraison.png?size=96",
       "imageSource": "GitHub 仓库头像",
-      "lastSeenAt": "2026-12-13T09:15:12.240Z",
-      "seenCount": 17,
-      "heat": 178
+      "lastSeenAt": "2026-12-13T12:02:04.244Z",
+      "seenCount": 10,
+      "heat": 150
     },
     {
       "id": "2a34e58a55b37feca7a01ecfbfc5e7c888b61386",
@@ -19782,36 +20775,6 @@
       "heat": 200
     },
     {
-      "id": "63376e688091a5e289b9a80daaf76e22652616f7",
-      "kind": "repo",
-      "source": "github-trending",
-      "sourceLabel": "GitHub 每日趋势",
-      "title": "MervinPraison/PraisonAI · 今日 +203 ⭐",
-      "url": "https://github.com/MervinPraison/PraisonAI",
-      "summary": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline. · Python · 共...",
-      "lang": "zh",
-      "publishedAt": null,
-      "firstSeenAt": "2026-12-11T13:00:09.190Z",
-      "score": 203,
-      "scoreLabel": "今日 +203",
-      "tags": [
-        "开源",
-        "趋势",
-        "智能体"
-      ],
-      "evidence": {
-        "url": "https://github.com/trending?since=daily",
-        "fetchedAt": "2026-12-12T11:08:57.668Z",
-        "httpStatus": 200,
-        "pointer": "trending article: MervinPraison/PraisonAI"
-      },
-      "image": "https://github.com/MervinPraison.png?size=96",
-      "imageSource": "GitHub 仓库头像",
-      "lastSeenAt": "2026-12-12T11:09:14.316Z",
-      "seenCount": 9,
-      "heat": 169
-    },
-    {
       "id": "2e75e39e5d59c7fc305fc24f688c143053cf3cf1",
       "kind": "news",
       "source": "verge-ai",
@@ -19829,13 +20792,13 @@
       ],
       "evidence": {
         "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-        "fetchedAt": "2026-12-13T09:14:58.079Z",
+        "fetchedAt": "2026-12-13T12:00:56.229Z",
         "httpStatus": 200,
         "pointer": "feed item: Meta’s Muse Charm is a little too cute"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.243Z",
-      "seenCount": 16,
-      "heat": 25
+      "lastSeenAt": "2026-12-13T12:02:04.246Z",
+      "seenCount": 17,
+      "heat": 20
     },
     {
       "id": "54204154201bc888a598b05c85bf277ab77f5c50",
@@ -19857,13 +20820,13 @@
       ],
       "evidence": {
         "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-        "fetchedAt": "2026-12-13T09:14:58.079Z",
+        "fetchedAt": "2026-12-13T12:00:56.229Z",
         "httpStatus": 200,
         "pointer": "feed item: Elizabeth Warren is sharpening her knives for the AI industry"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.243Z",
-      "seenCount": 17,
-      "heat": 25
+      "lastSeenAt": "2026-12-13T12:02:04.246Z",
+      "seenCount": 18,
+      "heat": 20
     },
     {
       "id": "f2f4f93dbd5cbcd76fcde7b5de7c01ef5f619fae",
@@ -19940,13 +20903,13 @@
       ],
       "evidence": {
         "url": "https://www.sciencedaily.com/rss/computers_math/artificial_intelligence.xml",
-        "fetchedAt": "2026-12-13T09:14:59.017Z",
+        "fetchedAt": "2026-12-13T12:00:57.151Z",
         "httpStatus": 200,
         "pointer": "feed item: AI beats humans at creative writing but has one surprising weakness"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.244Z",
-      "seenCount": 16,
-      "heat": 25
+      "lastSeenAt": "2026-12-13T12:02:04.247Z",
+      "seenCount": 17,
+      "heat": 20
     },
     {
       "id": "484aecea1620c89f43cd6ed96911ffd2b4748f62",
@@ -20163,13 +21126,13 @@
       ],
       "evidence": {
         "url": "https://feeds.feedburner.com/TheHackersNews",
-        "fetchedAt": "2026-12-13T09:14:48.683Z",
+        "fetchedAt": "2026-12-13T12:00:40.350Z",
         "httpStatus": 200,
         "pointer": "RSS item: Inside Pentera Apps: How an AI Agent Reasons Through an Atta"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.241Z",
-      "seenCount": 16,
-      "heat": 42
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 17,
+      "heat": 37
     },
     {
       "id": "4cd9ce86a96b846bdabde820261be723b73aec3e",
@@ -20318,22 +21281,22 @@
       "sourceLabel": "Hacker News",
       "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
       "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-      "summary": "HN 热帖 · 2083 分 · 1006 条评论 · 作者 theorchid",
+      "summary": "HN 热帖 · 2086 分 · 1006 条评论 · 作者 theorchid",
       "lang": "en",
       "publishedAt": "2026-12-11T12:28:05Z",
       "firstSeenAt": "2026-12-11T15:47:17.945Z",
-      "score": 2083,
-      "scoreLabel": "HN 2083 分",
+      "score": 2086,
+      "scoreLabel": "HN 2086 分",
       "tags": [],
       "evidence": {
         "url": "https://hn.algolia.com/api/v1/search?tags=story&query=LLM&numericFilters=points%3E60&hitsPerPage=12",
-        "fetchedAt": "2026-12-13T09:14:48.575Z",
+        "fetchedAt": "2026-12-13T12:00:56.548Z",
         "httpStatus": 200,
         "pointer": "algolia hit objectID=50852005 · 讨论页 https://news.ycombinator.com/item?id=50852005"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.240Z",
-      "seenCount": 16,
-      "heat": 84
+      "lastSeenAt": "2026-12-13T12:02:04.244Z",
+      "seenCount": 17,
+      "heat": 79
     },
     {
       "id": "1ba02a131998e03fc7f6f73eb5118da60f117320",
@@ -20469,15 +21432,15 @@
       ],
       "evidence": {
         "url": "https://www.leiphone.com/feed",
-        "fetchedAt": "2026-12-13T09:14:57.229Z",
+        "fetchedAt": "2026-12-13T12:01:05.786Z",
         "httpStatus": 200,
         "pointer": "feed item: 中国全彩 AR 突破微型化与量产瓶颈，雷鸟创新发布第四代彩色光学系统"
       },
       "image": "https://static.leiphone.com/uploads/new/images/20261211//6b1be9532d9ff.jpg?imageMogr2/quality/90",
       "imageSource": "RSS 原文配图",
-      "lastSeenAt": "2026-12-13T09:15:12.242Z",
-      "seenCount": 16,
-      "heat": 24
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 17,
+      "heat": 19
     },
     {
       "id": "76f457c7ee1f3fabfa57126a992a1dfa9fc787b9",
@@ -20846,13 +21809,13 @@
       ],
       "evidence": {
         "url": "https://www.marktechpost.com/feed/",
-        "fetchedAt": "2026-12-13T09:15:00.313Z",
+        "fetchedAt": "2026-12-13T12:01:03.954Z",
         "httpStatus": 200,
         "pointer": "feed item: Zyphra Releases ZAYA1.5-8B-Diffusion: A Self-Speculative MoE Diffusion LLM..."
       },
-      "lastSeenAt": "2026-12-13T09:15:12.245Z",
-      "seenCount": 17,
-      "heat": 59
+      "lastSeenAt": "2026-12-13T12:02:04.248Z",
+      "seenCount": 18,
+      "heat": 54
     },
     {
       "id": "b9d5e446f8cc91ee0f55d7c6aef8d1bd33ec4979",
@@ -21218,15 +22181,15 @@
       ],
       "evidence": {
         "url": "https://www.leiphone.com/feed",
-        "fetchedAt": "2026-12-13T09:14:57.229Z",
+        "fetchedAt": "2026-12-13T12:01:05.786Z",
         "httpStatus": 200,
         "pointer": "feed item: 小米AI眼镜Pro接入蚂蚁灵影，支持虹膜支付，城市伴游覆盖全国5A景区"
       },
       "image": "https://static.leiphone.com/uploads/new/images/20261211/6b1bdea2397d1.jpg?imageMogr2/quality/90",
       "imageSource": "RSS 原文配图",
-      "lastSeenAt": "2026-12-13T09:15:12.242Z",
-      "seenCount": 16,
-      "heat": 40
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 17,
+      "heat": 35
     },
     {
       "id": "14895112d8a55116b26617da8b33a3c0c126b1d7",
@@ -21721,13 +22684,13 @@
       ],
       "evidence": {
         "url": "https://www.qbitai.com/feed",
-        "fetchedAt": "2026-12-13T09:14:54.703Z",
+        "fetchedAt": "2026-12-13T12:00:48.736Z",
         "httpStatus": 200,
         "pointer": "feed item: MiniMax还有高手！内部模型MIM，今起向科研机构分级开放"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.242Z",
-      "seenCount": 14,
-      "heat": 21
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 15,
+      "heat": 17
     },
     {
       "id": "f2b89f8a2aa297b0ae7ece70b6ab13915932383d",
@@ -21831,15 +22794,15 @@
       ],
       "evidence": {
         "url": "https://www.leiphone.com/feed",
-        "fetchedAt": "2026-12-13T09:14:57.229Z",
+        "fetchedAt": "2026-12-13T12:01:05.786Z",
         "httpStatus": 200,
         "pointer": "feed item: 颜水成新作：当模型匹配最完美的 Harness，9B 小模型或能超过 DeepSeek、GLM"
       },
       "image": "https://static.leiphone.com/uploads/new/images/20261211/6b1bd33d10a30.jpg?imageMogr2/quality/90",
       "imageSource": "RSS 原文配图",
-      "lastSeenAt": "2026-12-13T09:15:12.242Z",
-      "seenCount": 17,
-      "heat": 66
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 18,
+      "heat": 61
     },
     {
       "id": "1f97ca621d1fcdcdc87f56781d7e30ed0f9c70c0",
@@ -21862,15 +22825,15 @@
       ],
       "evidence": {
         "url": "https://www.leiphone.com/feed",
-        "fetchedAt": "2026-12-13T09:14:57.229Z",
+        "fetchedAt": "2026-12-13T12:01:05.786Z",
         "httpStatus": 200,
         "pointer": "feed item: Hugging Face 被要求「下载实名制」，美国这一刀要切向谁？"
       },
       "image": "https://static.leiphone.com/uploads/new/images/20261211/6b1bd24328c66.jpg?imageMogr2/quality/90",
       "imageSource": "RSS 原文配图",
-      "lastSeenAt": "2026-12-13T09:15:12.242Z",
-      "seenCount": 17,
-      "heat": 39
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 18,
+      "heat": 34
     },
     {
       "id": "f908860c96b39031a5c04197f903a5734713aca7",
@@ -21899,7 +22862,9 @@
       },
       "lastSeenAt": "2026-12-13T09:15:12.240Z",
       "seenCount": 1,
-      "heat": 78
+      "heat": 78,
+      "image": "https://awesome-dsh-plugin.com/og-en.png",
+      "imageSource": "原文 OG 封面"
     },
     {
       "id": "c347cb9a36a870eab4c656fd14c79460bb6af802",
@@ -21908,27 +22873,27 @@
       "sourceLabel": "HF 热门数据集",
       "title": "commoncrawl/atlantic-cc-v1.0",
       "url": "https://huggingface.co/datasets/commoncrawl/atlantic-cc-v1.0",
-      "summary": "下载 78.6k 赞 442 趋势 60 · 更新于 2026-12-11",
+      "summary": "下载 78.6k 赞 442 趋势 59 · 更新于 2026-12-11",
       "lang": "en",
       "publishedAt": "2026-12-11T10:29:23.000Z",
       "firstSeenAt": "2026-12-11T13:00:09.085Z",
-      "score": 60,
-      "scoreLabel": "趋势 60",
+      "score": 59,
+      "scoreLabel": "趋势 59",
       "tags": [
         "模型",
         "dataset"
       ],
       "evidence": {
         "url": "https://huggingface.co/api/datasets?sort=trendingScore&limit=15&direction=-1",
-        "fetchedAt": "2026-12-13T09:14:47.327Z",
+        "fetchedAt": "2026-12-13T12:00:38.201Z",
         "httpStatus": 200,
         "pointer": "trendingScore 排序里 id=commoncrawl/atlantic-cc-v1.0"
       },
       "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/datasets/commoncrawl/atlantic-cc-v1.0.png",
       "imageSource": "Hugging Face 官方卡片",
-      "lastSeenAt": "2026-12-13T09:15:12.239Z",
-      "seenCount": 17,
-      "heat": 60
+      "lastSeenAt": "2026-12-13T12:02:04.244Z",
+      "seenCount": 18,
+      "heat": 55
     },
     {
       "id": "f94948121f9430a055b09cdbf08b770c39f32d2f",
@@ -22199,13 +23164,13 @@
       ],
       "evidence": {
         "url": "https://www.ifanr.com/feed",
-        "fetchedAt": "2026-12-13T09:14:57.362Z",
+        "fetchedAt": "2026-12-13T12:00:52.554Z",
         "httpStatus": 200,
         "pointer": "feed item: 老板的需求比战斗机还难追，珠海航展 AI 干活，我看飞机"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.242Z",
-      "seenCount": 18,
-      "heat": 20
+      "lastSeenAt": "2026-12-13T12:02:04.246Z",
+      "seenCount": 19,
+      "heat": 15
     },
     {
       "id": "d969893c47fcfdb26d2ed97c58c40a7a400af193",
@@ -22254,13 +23219,13 @@
       ],
       "evidence": {
         "url": "https://www.technologyreview.com/feed/",
-        "fetchedAt": "2026-12-13T09:14:58.394Z",
+        "fetchedAt": "2026-12-13T12:00:56.458Z",
         "httpStatus": 200,
         "pointer": "feed item: AI is infiltrating IVF. We don’t know if it’s actually helping."
       },
-      "lastSeenAt": "2026-12-13T09:15:12.243Z",
-      "seenCount": 17,
-      "heat": 20
+      "lastSeenAt": "2026-12-13T12:02:04.247Z",
+      "seenCount": 18,
+      "heat": 15
     },
     {
       "id": "c541365d212ef113d23eb00868c42c243f145da9",
@@ -23365,13 +24330,13 @@
       ],
       "evidence": {
         "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-        "fetchedAt": "2026-12-13T09:14:58.079Z",
+        "fetchedAt": "2026-12-13T12:00:56.229Z",
         "httpStatus": 200,
         "pointer": "feed item: After outcry, Chamberlain decides it doesn’t own your data"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.243Z",
-      "seenCount": 18,
-      "heat": 36
+      "lastSeenAt": "2026-12-13T12:02:04.246Z",
+      "seenCount": 19,
+      "heat": 31
     },
     {
       "id": "8686e7481416f77dcb900070539ea472617769fc",
@@ -23422,13 +24387,13 @@
       ],
       "evidence": {
         "url": "https://www.ifanr.com/feed",
-        "fetchedAt": "2026-12-13T09:14:57.362Z",
+        "fetchedAt": "2026-12-13T12:00:52.554Z",
         "httpStatus": 200,
         "pointer": "feed item: Claude 之父卷入「窃书」丑闻，柯达却想给人类文明留份「底稿」"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.242Z",
-      "seenCount": 18,
-      "heat": 36
+      "lastSeenAt": "2026-12-13T12:02:04.246Z",
+      "seenCount": 19,
+      "heat": 31
     },
     {
       "id": "3a021338c46cfb21644837d27d251348ca5fa8e0",
@@ -23449,15 +24414,15 @@
       ],
       "evidence": {
         "url": "https://www.leiphone.com/feed",
-        "fetchedAt": "2026-12-13T09:14:57.229Z",
+        "fetchedAt": "2026-12-13T12:01:05.786Z",
         "httpStatus": 200,
         "pointer": "feed item: 27B掀翻2.74万亿参数！百望自研垂直模型在CTA五模型同题评测中综合第一"
       },
       "image": "https://static.leiphone.com/uploads/new/images/20261211/6b1bba6191c30.png?imageView2/2/w/740",
       "imageSource": "RSS 原文配图",
-      "lastSeenAt": "2026-12-13T09:15:12.242Z",
-      "seenCount": 17,
-      "heat": 63
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 18,
+      "heat": 58
     },
     {
       "id": "65e923e9f80fc22bf46bedecdd5d86e3724acf6a",
@@ -23537,15 +24502,15 @@
       ],
       "evidence": {
         "url": "https://www.leiphone.com/feed",
-        "fetchedAt": "2026-12-13T09:14:57.229Z",
+        "fetchedAt": "2026-12-13T12:01:05.786Z",
         "httpStatus": 200,
         "pointer": "feed item: 不动液冷系统，只换一块冷板，GPU就能再降10℃？"
       },
       "image": "https://static.leiphone.com/uploads/new/images/20261211//6b1bb7094185e.jpg?imageMogr2/quality/90",
       "imageSource": "RSS 原文配图",
-      "lastSeenAt": "2026-12-13T09:15:12.242Z",
-      "seenCount": 17,
-      "heat": 18
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 18,
+      "heat": 13
     },
     {
       "id": "a413c49e80f7d8bee747c6d9af032540a9a19466",
@@ -23595,13 +24560,13 @@
       ],
       "evidence": {
         "url": "https://www.qbitai.com/feed",
-        "fetchedAt": "2026-12-13T09:14:54.703Z",
+        "fetchedAt": "2026-12-13T12:00:48.736Z",
         "httpStatus": 200,
         "pointer": "feed item: 网易有道CEO周枫：2026 年终观察——生产力 AI 的起点"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.242Z",
-      "seenCount": 14,
-      "heat": 17
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 15,
+      "heat": 13
     },
     {
       "id": "b85fbbe4ae275b11b1b38650229f1f467f798eb2",
@@ -23653,13 +24618,13 @@
       ],
       "evidence": {
         "url": "https://www.qbitai.com/feed",
-        "fetchedAt": "2026-12-13T09:14:54.703Z",
+        "fetchedAt": "2026-12-13T12:00:48.736Z",
         "httpStatus": 200,
         "pointer": "feed item: 无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.242Z",
-      "seenCount": 14,
-      "heat": 53
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 15,
+      "heat": 48
     },
     {
       "id": "4ca305deafd761e5419de86f5053658f13710cec",
@@ -23681,13 +24646,13 @@
       ],
       "evidence": {
         "url": "https://simonwillison.net/atom/everything/",
-        "fetchedAt": "2026-12-13T09:14:58.503Z",
+        "fetchedAt": "2026-12-13T12:00:56.749Z",
         "httpStatus": 200,
         "pointer": "feed item: Unpatched critical vulnerabilities in orjson"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.244Z",
-      "seenCount": 18,
-      "heat": 17
+      "lastSeenAt": "2026-12-13T12:02:04.247Z",
+      "seenCount": 19,
+      "heat": 12
     },
     {
       "id": "a10399d12c891ef205e555350cc4672ecc32c132",
@@ -23711,13 +24676,13 @@
       ],
       "evidence": {
         "url": "https://feeds.feedburner.com/TheHackersNews",
-        "fetchedAt": "2026-12-13T09:14:48.683Z",
+        "fetchedAt": "2026-12-13T12:00:40.350Z",
         "httpStatus": 200,
         "pointer": "RSS item: GitLab Quietly Shipped Hidden Instructions for AI Agents, Po"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.241Z",
-      "seenCount": 18,
-      "heat": 35
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 19,
+      "heat": 30
     },
     {
       "id": "fb6220b7d2d56f7b6dfe5f5ba0b7b1d1c392b65c",
@@ -23764,13 +24729,13 @@
       ],
       "evidence": {
         "url": "https://www.oschina.net/news/rss",
-        "fetchedAt": "2026-12-13T09:14:55.810Z",
+        "fetchedAt": "2026-12-13T12:00:45.443Z",
         "httpStatus": 200,
         "pointer": "oschina RSS item: mybatis之🔥 xbatis 1.10.16发版，最好用最简单最方便的ORM !"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.241Z",
-      "seenCount": 18,
-      "heat": 16
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 19,
+      "heat": 12
     },
     {
       "id": "92ce974fbbe3eb193ee8322ec88fa459da2ef3b2",
@@ -23963,13 +24928,13 @@
       ],
       "evidence": {
         "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-        "fetchedAt": "2026-12-13T09:14:57.993Z",
+        "fetchedAt": "2026-12-13T12:00:56.141Z",
         "httpStatus": 200,
         "pointer": "feed item: AI agent Instinct rolls out its own app ahead of WhatsApp removal"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.243Z",
-      "seenCount": 18,
-      "heat": 34
+      "lastSeenAt": "2026-12-13T12:02:04.246Z",
+      "seenCount": 19,
+      "heat": 29
     },
     {
       "id": "99dccb464c5a603de38931b275ef39a6236588c2",
@@ -23990,13 +24955,13 @@
       ],
       "evidence": {
         "url": "https://www.oschina.net/news/rss",
-        "fetchedAt": "2026-12-13T09:14:55.810Z",
+        "fetchedAt": "2026-12-13T12:00:45.443Z",
         "httpStatus": 200,
         "pointer": "oschina RSS item: 【AI 智能运维平台】本周更新：AI 编辑仪表盘支持组合图、筛选分组和数据变量"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.241Z",
-      "seenCount": 18,
-      "heat": 15
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 19,
+      "heat": 11
     },
     {
       "id": "d5ffe104a4e8e6a56dd182eac40f2b9f1dcaef97",
@@ -24122,14 +25087,14 @@
       "kind": "repo",
       "source": "github-trending",
       "sourceLabel": "GitHub 每日趋势",
-      "title": "mksglu/context-mode · 今日 +1274 ⭐",
+      "title": "mksglu/context-mode · 今日 +1067 ⭐",
       "url": "https://github.com/mksglu/context-mode",
       "summary": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry. · JavaScript · 共...",
       "lang": "zh",
       "publishedAt": null,
       "firstSeenAt": "2026-12-11T07:28:38.020Z",
-      "score": 1274,
-      "scoreLabel": "今日 +1274",
+      "score": 1067,
+      "scoreLabel": "今日 +1067",
       "tags": [
         "开源",
         "趋势",
@@ -24138,14 +25103,14 @@
       ],
       "evidence": {
         "url": "https://github.com/trending?since=daily",
-        "fetchedAt": "2026-12-13T09:14:48.386Z",
+        "fetchedAt": "2026-12-13T12:00:38.380Z",
         "httpStatus": 200,
         "pointer": "trending article: mksglu/context-mode"
       },
       "image": "https://github.com/mksglu.png?size=96",
       "imageSource": "GitHub 仓库头像",
-      "lastSeenAt": "2026-12-13T09:15:12.240Z",
-      "seenCount": 19,
+      "lastSeenAt": "2026-12-13T12:02:04.244Z",
+      "seenCount": 20,
       "heat": 205
     },
     {
@@ -24401,15 +25366,15 @@
       ],
       "evidence": {
         "url": "https://www.leiphone.com/feed",
-        "fetchedAt": "2026-12-13T09:14:57.229Z",
+        "fetchedAt": "2026-12-13T12:01:05.786Z",
         "httpStatus": 200,
         "pointer": "feed item: 智源、北大联合发布 StreamDLM：首个基于扩散语言的实时流式视频理解模型"
       },
       "image": "https://static.leiphone.com/uploads/new/images/20261211/6b1ba43df3732.png?imageView2/2/w/740",
       "imageSource": "RSS 原文配图",
-      "lastSeenAt": "2026-12-13T09:15:12.242Z",
-      "seenCount": 18,
-      "heat": 60
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 19,
+      "heat": 56
     },
     {
       "id": "373c46f7344058d131197a6d5e1b0febc8c17577",
@@ -24632,13 +25597,13 @@
       ],
       "evidence": {
         "url": "https://feeds.feedburner.com/TheHackersNews",
-        "fetchedAt": "2026-12-13T09:14:48.683Z",
+        "fetchedAt": "2026-12-13T12:00:40.350Z",
         "httpStatus": 200,
         "pointer": "RSS item: Citrix Patches Six Critical NetScaler Flaws That Could Allow"
       },
-      "lastSeenAt": "2026-12-13T09:15:12.241Z",
-      "seenCount": 18,
-      "heat": 15
+      "lastSeenAt": "2026-12-13T12:02:04.245Z",
+      "seenCount": 19,
+      "heat": 10
     },
     {
       "id": "474a352c1bfdb12a1a7a67502917ce97f809f0cf",
@@ -24895,952 +25860,6 @@
       "heat": 114,
       "image": "https://awesome-dsh-plugin.com/og-en.png",
       "imageSource": "原文 OG 封面"
-    },
-    {
-      "id": "9ce4e8c75085a3a12fc89f0db2b537c0c078a0f5",
-      "kind": "discussion",
-      "source": "mastodon",
-      "sourceLabel": "Mastodon（联邦宇宙）",
-      "title": "Ed Yong on AI: Don't be trapped by \"pluralistic ignorance\"* — \"We have no say over the technology’s existence but a lot to say about its...",
-      "url": "https://mastodon.social/@RunRichRun/117766359821169605",
-      "summary": "Ed Yong on AI: Don't be trapped by \"pluralistic ignorance\"* — \"We have no say over the technology’s existence but a lot to say about its widespread acceptance.\" Bonus: Some really cool bird photos at the very end! https://... — @RunRichRun@mastodon.social（Rich Stein (he/him)） · 0 赞 · 0 转发 · 0 回复",
-      "lang": "en",
-      "publishedAt": "2026-12-11T06:54:03.000Z",
-      "firstSeenAt": "2026-12-11T07:28:45.455Z",
-      "score": 0,
-      "scoreLabel": "0 赞 · 0 转发",
-      "tags": [
-        "社交",
-        "社区",
-        "产品"
-      ],
-      "evidence": {
-        "url": "https://sigmoid.social/api/v1/timelines/tag/ai?limit=20",
-        "fetchedAt": "2026-12-11T07:28:45.454Z",
-        "httpStatus": 200,
-        "pointer": "api/v1/timelines/tag/ai · status id=117766359912598927"
-      },
-      "lastSeenAt": "2026-12-11T07:29:03.009Z",
-      "seenCount": 1,
-      "heat": 111
-    },
-    {
-      "id": "47bb53e76e2bfe49aa99353572d659a45669de7e",
-      "kind": "discussion",
-      "source": "community",
-      "sourceLabel": "V2EX · AI 讨论",
-      "title": "[程序员] 开源上千个 Claude 开号经验，做了一个 Claude 防封网站，能直接抄作业，封了直接回来喷",
-      "url": "https://www.v2ex.com/t/1263908",
-      "summary": "这两年折腾 Claude 和 Claude Code 踩了不少风控的坑，群里和 X 上也经常看到有人问注册弹 KYC、IP 怎么配、被封后怎么申诉或退款，干脆把上千个号的实测经验和收集到的案例系统整理成了一个免费文档站： 网站： https://claudeasy.com GitHub（全文 Markdown 同步）： https://github.com/Pluviobyte/claudeasy 目前站里主要有几块内容： 开号与防封 ：注册要过的 5 道风控、iOS 内购 / 礼品卡路线、家宽 IP 选择、Tun & IPv6 配置、Claude Code 终端环境一致等。 封号自救 ：封号状态判断、英文申诉模板、Apple 订阅退款流程、换号前清理本地残留命令。 数据与案例 ：整理了 2024–2026 年 25 波封号潮记录、18 条带原帖出处的真实申诉案例，以及几组自有账号的实测记录。 站内工具箱 ：30...",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T06:53:48.000Z",
-      "firstSeenAt": "2026-12-11T07:28:45.989Z",
-      "score": null,
-      "scoreLabel": "",
-      "tags": [
-        "中文",
-        "社区",
-        "模型",
-        "开源",
-        "产品"
-      ],
-      "evidence": {
-        "url": "https://www.v2ex.com/index.xml",
-        "fetchedAt": "2026-12-11T07:28:38.854Z",
-        "httpStatus": 200,
-        "pointer": "v2ex RSS item: [程序员] 开源上千个 Claude 开号经验，做了一个 Claude 防封网站，能直接抄作业，封了"
-      },
-      "lastSeenAt": "2026-12-11T07:29:03.008Z",
-      "seenCount": 1,
-      "heat": 147,
-      "image": "https://cdn.v2ex.com/gravatar/598d7aaeb7bec478ba718643217963f5?s=73&d=retro",
-      "imageSource": "原文 OG 封面"
-    },
-    {
-      "id": "0e2b4dd20cc6f7b085654e217c725b7f9649454c",
-      "kind": "repo",
-      "source": "github",
-      "sourceLabel": "GitHub 新仓库",
-      "title": "priyankavergadia/fde-cookbook · 87 stars",
-      "url": "https://github.com/priyankavergadia/fde-cookbook",
-      "summary": "How to become a top 1% Forward Deployed Engineer: 30 AI system design recipes with runnable apps (one a day, 1-30 December), plus the customer skills code won't teach you. · Python · #rag",
-      "lang": "en",
-      "publishedAt": "2026-12-11T06:53:10Z",
-      "firstSeenAt": "2026-12-12T11:08:44.714Z",
-      "score": 87,
-      "scoreLabel": "87 stars",
-      "tags": [
-        "开源",
-        "新仓库",
-        "agents",
-        "ai-agents",
-        "产品"
-      ],
-      "evidence": {
-        "url": "https://api.github.com/search/repositories?q=created%3A%3E2026-11-29%20stars%3A%3E%3D20%20topic%3Arag&sort=stars&order=desc&per_page=15",
-        "fetchedAt": "2026-12-13T09:14:34.590Z",
-        "httpStatus": 200,
-        "pointer": "search item full_name=priyankavergadia/fde-cookbook created=2026-12-11T06:53:10Z"
-      },
-      "image": "https://github.com/priyankavergadia.png?size=96",
-      "imageSource": "GitHub 仓库头像",
-      "lastSeenAt": "2026-12-13T09:15:12.240Z",
-      "seenCount": 9,
-      "heat": 75
-    },
-    {
-      "id": "701b1df4e4fe3684abce1bbd4fb6afbd11ec2da3",
-      "kind": "news",
-      "source": "ithome",
-      "sourceLabel": "IT之家",
-      "title": "OpenAI 在华首家子公司“奥链”落地，布局供应链管理、软件开发等业务",
-      "url": "https://www.ithome.com/1/040/454.htm",
-      "summary": "IT之家 12 月 11 日消息，国家企业信用信息公示系统显示，“奥链（上海）供应链管理有限公司”（下称“奥链”）于 2026 年 10 月 12 日成立，由美国 OAI International, Inc.控股，认缴资本为 50 万元，其法定代表人、财务负责人兼董事为 Stephen Anthony Bonovich，即 OpenAI 税务与贸易事务副总裁。 据《财经》报道，这是 OpenAI 在华落地的首家实体公司 。第三方机构股权穿透数据显示，OAI International, Inc.持股比例为 100%。 OAI International, Inc. 隶属于 OpenAI 营利性主体 OpenAI Group PBC 旗下。根据 OpenAI 披露的关联实体清单，其在爱尔兰、英国和日本的三家海外子公司，母公司均登记为 OAI International, Inc.，共同为 API 及 ChatGPT...",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T06:52:02.000Z",
-      "firstSeenAt": "2026-12-11T07:28:45.630Z",
-      "score": null,
-      "scoreLabel": "",
-      "tags": [
-        "中文",
-        "模型"
-      ],
-      "evidence": {
-        "url": "https://www.ithome.com/rss/",
-        "fetchedAt": "2026-12-11T07:28:45.623Z",
-        "httpStatus": 200,
-        "pointer": "feed item: OpenAI 在华首家子公司“奥链”落地，布局供应链管理、软件开发等业务"
-      },
-      "lastSeenAt": "2026-12-11T07:29:03.009Z",
-      "seenCount": 1,
-      "heat": 129
-    },
-    {
-      "id": "db4850c5926bd3b8efc04c998d9f4942263c60b7",
-      "kind": "discussion",
-      "source": "mastodon",
-      "sourceLabel": "Mastodon（联邦宇宙）",
-      "title": "I think Mastodon needs to see this excellent bluesky post: https:// bsky.app/profile/tedmccormick. bsky.social/post/3n4dno6nl5c2f # ai #...",
-      "url": "https://ecoevo.social/@marcrr/117766334945527137",
-      "summary": "I think Mastodon needs to see this excellent bluesky post: https:// bsky.app/profile/tedmccormick. bsky.social/post/3n4dno6nl5c2f # ai # generativeAI # education — @marcrr@ecoevo.social（Marc Robinson-Rechavi） · 0 赞 · 0 转发 · 0 回复",
-      "lang": "en",
-      "publishedAt": "2026-12-11T06:47:43.000Z",
-      "firstSeenAt": "2026-12-11T07:28:45.455Z",
-      "score": 0,
-      "scoreLabel": "0 赞 · 0 转发",
-      "tags": [
-        "社交",
-        "社区",
-        "产品"
-      ],
-      "evidence": {
-        "url": "https://sigmoid.social/api/v1/timelines/tag/ai?limit=20",
-        "fetchedAt": "2026-12-11T07:28:45.454Z",
-        "httpStatus": 200,
-        "pointer": "api/v1/timelines/tag/ai · status id=117766335018351296"
-      },
-      "lastSeenAt": "2026-12-11T07:29:03.009Z",
-      "seenCount": 1,
-      "heat": 111
-    },
-    {
-      "id": "4ae61d578a428e4c3dd7e8f4bcae8369acf0b71c",
-      "kind": "discussion",
-      "source": "mastodon",
-      "sourceLabel": "Mastodon（联邦宇宙）",
-      "title": "Forward-deployed engineer: Salary, skills and demand for the AI job https://www. byteseu.com/2580468/ # AI # AmazonComInc #...",
-      "url": "https://pubeurope.com/@byteseu/117766318077062373",
-      "summary": "Forward-deployed engineer: Salary, skills and demand for the AI job https://www. byteseu.com/2580468/ # AI # AmazonComInc # ArtificialIntelligence # BreakingNews :Economy # BreakingNews :Technology # BusinessNews # economy # FTSE100 #... — @byteseu@pubeurope.com（Bytes Europe） · 0 赞 · 0 转发 · 0 回复",
-      "lang": "en",
-      "publishedAt": "2026-12-11T06:43:26.000Z",
-      "firstSeenAt": "2026-12-11T07:28:45.455Z",
-      "score": 0,
-      "scoreLabel": "0 赞 · 0 转发",
-      "tags": [
-        "社交",
-        "社区"
-      ],
-      "evidence": {
-        "url": "https://sigmoid.social/api/v1/timelines/tag/ai?limit=20",
-        "fetchedAt": "2026-12-11T07:28:45.454Z",
-        "httpStatus": 200,
-        "pointer": "api/v1/timelines/tag/ai · status id=117766398144952936"
-      },
-      "image": "https://cdn.masto.host/sigmoidsocial/cache/media_attachments/files/117/766/398/075/333/802/small/5d9d7c80fa8e8968.jpeg",
-      "imageSource": "Mastodon 帖子配图",
-      "lastSeenAt": "2026-12-11T07:29:03.009Z",
-      "seenCount": 1,
-      "heat": 111
-    },
-    {
-      "id": "642c1755cb65954fde12511149d2a817e6f4990d",
-      "kind": "discussion",
-      "source": "community",
-      "sourceLabel": "V2EX · AI 讨论",
-      "title": "[分享创造] 做了个 macOS 小工具：歌词按 MIDI 逐字亮，能导出 ProRes 4444 透明字幕层",
-      "url": "https://www.v2ex.com/t/1263902",
-      "summary": "利益相关：我是开发者。做了个 macOS 小工具，来分享下设计取舍，也欢迎拍砖。 mkok 是一个 macOS 小工具，解决做歌词视频时最烦的一步：让歌词逐字跟着音乐亮起来。 它不剪片，也不做 AI 识别。导入音频/视频、主旋律 MIDI、歌词 txt，它按 MIDI 的 note-on 顺序生成逐字时间轴；预览确认后导出。 两种导出： H.264 mp4：字幕烧进画面，横屏 1920×1080 / 竖屏 1080×1920，直接发 B 站 / YouTube / 小红书。 ProRes 4444 mov：只导出字幕层，带 alpha，叠在 Premiere / Final Cut / 达芬奇的实拍素材上。 为什么坚持 MIDI，而不是音频识别： 歌词亮到哪个字由音符顺序决定，同一份 txt + MIDI 每次打开时间轴都一样，可复现；代价是必须有主旋律...",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T06:36:06.000Z",
-      "firstSeenAt": "2026-12-11T07:28:45.989Z",
-      "score": null,
-      "scoreLabel": "",
-      "tags": [
-        "中文",
-        "社区"
-      ],
-      "evidence": {
-        "url": "https://www.v2ex.com/index.xml",
-        "fetchedAt": "2026-12-11T07:28:38.854Z",
-        "httpStatus": 200,
-        "pointer": "v2ex RSS item: [分享创造] 做了个 macOS 小工具：歌词按 MIDI 逐字亮，能导出 ProRes 4444 "
-      },
-      "lastSeenAt": "2026-12-11T07:29:03.008Z",
-      "seenCount": 1,
-      "heat": 110,
-      "image": "https://cdn.v2ex.com/avatar/9a57/c8a1/40067_large.png?m=1666601777",
-      "imageSource": "原文 OG 封面"
-    },
-    {
-      "id": "12fc3e4d921983c8316dbfa28c7ea37b70f5ba27",
-      "kind": "discussion",
-      "source": "mastodon",
-      "sourceLabel": "Mastodon（联邦宇宙）",
-      "title": "I think this is worth reading. https:// buttondown.com/edyong209/archi ve/the-eds-up-ugh-fine-let-s-talk-about-ai/ # AI",
-      "url": "https://mastodon.social/@randulo/117766273292618525",
-      "summary": "I think this is worth reading. https:// buttondown.com/edyong209/archi ve/the-eds-up-ugh-fine-let-s-talk-about-ai/ # AI — @randulo@mastodon.social（randulo (Randy)） · 0 赞 · 0 转发 · 0 回复",
-      "lang": "en",
-      "publishedAt": "2026-12-11T06:32:02.000Z",
-      "firstSeenAt": "2026-12-11T07:28:45.455Z",
-      "score": 0,
-      "scoreLabel": "0 赞 · 0 转发",
-      "tags": [
-        "社交",
-        "社区"
-      ],
-      "evidence": {
-        "url": "https://sigmoid.social/api/v1/timelines/tag/ai?limit=20",
-        "fetchedAt": "2026-12-11T07:28:45.454Z",
-        "httpStatus": 200,
-        "pointer": "api/v1/timelines/tag/ai · status id=117766273374438585"
-      },
-      "lastSeenAt": "2026-12-11T07:29:03.009Z",
-      "seenCount": 1,
-      "heat": 110
-    },
-    {
-      "id": "51d1f14f35fd6829749f85ffa59b2baa8c6a3237",
-      "kind": "discussion",
-      "source": "community",
-      "sourceLabel": "OSCHINA 资讯",
-      "title": "模力方舟入选「2026 AI 引擎独角兽 TOP 50」：打通国产算力与开源模型服务",
-      "url": "https://www.oschina.net/news/504219",
-      "summary": "2026 年 11 月 26 日，由杭州市良渚新城管理委员会指导，极新主办，触手 AI、致趣百川、北航杭研院概念验证中心、良渚芯云影视基地联合主办的「放量 · 2026 极新 AIGC 创新大会」在杭州良渚芯云影视基地举行。 大会期间，「2026 AI 引擎独角兽 TOP50」「2026 AIGC 行业创新榜 TOP100」「2026 AI 出海 TOP50」和「2026 ...",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T06:29:30.000Z",
-      "firstSeenAt": "2026-12-11T07:28:45.989Z",
-      "score": null,
-      "scoreLabel": "",
-      "tags": [
-        "中文",
-        "社区",
-        "模型",
-        "开源"
-      ],
-      "evidence": {
-        "url": "https://www.oschina.net/news/rss",
-        "fetchedAt": "2026-12-13T09:14:55.810Z",
-        "httpStatus": 200,
-        "pointer": "oschina RSS item: 模力方舟入选「2026 AI 引擎独角兽 TOP 50」：打通国产算力与开源模型服务"
-      },
-      "lastSeenAt": "2026-12-13T09:15:12.241Z",
-      "seenCount": 19,
-      "heat": 32
-    },
-    {
-      "id": "7c896758282b5d966cc8c6f67fa17aa6256eb46b",
-      "kind": "discussion",
-      "source": "community",
-      "sourceLabel": "掘金",
-      "title": "手搓 Agent（十）：找来帮手——多 Agent，以及回头看全图",
-      "url": "https://juejin.cn/post/7717621480264318986",
-      "summary": "一个 Agent 的上下文装不下大活怎么办？这篇讲多 Agent：子 Agent 是一次带独立上下文的工具调用，只带回结论；常见的搭法、代价和不该用的时候。最后回头看十篇的全图。",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T06:27:31.000Z",
-      "firstSeenAt": "2026-12-11T10:14:30.908Z",
-      "score": null,
-      "scoreLabel": "",
-      "tags": [
-        "中文",
-        "社区",
-        "智能体"
-      ],
-      "evidence": {
-        "url": "https://juejin.cn/rss",
-        "fetchedAt": "2026-12-11T15:47:17.498Z",
-        "httpStatus": 200,
-        "pointer": "juejin RSS item: 手搓 Agent（十）：找来帮手——多 Agent，以及回头看全图"
-      },
-      "lastSeenAt": "2026-12-11T15:47:59.951Z",
-      "seenCount": 2,
-      "heat": 120
-    },
-    {
-      "id": "5b1f0258ed62237ec52c1e4bb791fc051d87a832",
-      "kind": "news",
-      "source": "tmtpost",
-      "sourceLabel": "钛媒体",
-      "title": "钛媒体「最具创新力数字化场景」揭榜 | 2026 EDGE AWARDS",
-      "url": "https://www.tmtpost.com/8235611.html",
-      "summary": "（本文作者为 TechHorizon，钛媒体经授权发布） 回看2026年，数字化场景最明显的变化体现在需求侧：在此之前，行业更多的关注点在于单点功能的智能化程度与Demo的完成度。企业不再追逐\"演示级\"的惊艳效果，而开始追问AI究竟替代了哪些环节、闭环在哪个节点被打断、复制到下一个工厂或门店需要多少成本、端到端闭环率、跨系统调用成功率与单位场景的投入产出比。 数字化场景正实现跨越，从单点工具嵌入，到Agent在真实业务流中完成从指令到任务闭环的自主执行，实践者们也跑出了各自不同的差异化路径。它们的共同内核是，让数字技术落到真实业务场景中。 12月6日至8日，钛媒体2026 T-EDGE创新大会在硅谷与北京双城联动，围绕\"智能大迁移\"这一主题展开探讨。会上，2026 EDGE AWARDS全球创新评选榜单重磅发布。 作为T-EDGE全球系列创新评选的主要奖项，EDGE...",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T06:25:32.000Z",
-      "firstSeenAt": "2026-12-11T07:28:49.735Z",
-      "score": null,
-      "scoreLabel": "",
-      "tags": [
-        "中文",
-        "智能体",
-        "产品"
-      ],
-      "evidence": {
-        "url": "https://www.tmtpost.com/rss",
-        "fetchedAt": "2026-12-11T07:28:49.732Z",
-        "httpStatus": 200,
-        "pointer": "feed item: 钛媒体「最具创新力数字化场景」揭榜 | 2026 EDGE AWARDS"
-      },
-      "lastSeenAt": "2026-12-11T07:29:03.009Z",
-      "seenCount": 1,
-      "heat": 128
-    },
-    {
-      "id": "25653427761d159eac888c5775c8eab9a8c35612",
-      "kind": "plugin",
-      "source": "dsh-plugins",
-      "sourceLabel": "DSH 新插件",
-      "title": "HermitKit/dsh-hermitkit-channel-connector",
-      "url": "https://awesome-dsh-plugin.com/p/HermitKit/dsh-hermitkit-channel-connector",
-      "summary": "将 DeepSeek Harness 接入 HermitChat 小程序，支持扫码绑定和远程收发会话消息。",
-      "lang": "en",
-      "publishedAt": "2026-12-11T06:20:14.000Z",
-      "firstSeenAt": "2026-12-12T08:23:01.430Z",
-      "score": null,
-      "scoreLabel": "v0.3.10 · remote",
-      "tags": [
-        "插件",
-        "remote",
-        "模型",
-        "智能体"
-      ],
-      "evidence": {
-        "url": "https://awesome-dsh-plugin.com/index.json",
-        "fetchedAt": "2026-12-12T08:23:01.401Z",
-        "httpStatus": 200,
-        "pointer": "plugins[] name=@hermitkit/dsh-hermitkit-channel-connector"
-      },
-      "lastSeenAt": "2026-12-12T08:23:37.411Z",
-      "seenCount": 1,
-      "heat": 113,
-      "image": "https://awesome-dsh-plugin.com/og-en.png",
-      "imageSource": "原文 OG 封面"
-    },
-    {
-      "id": "8c011865ca60b9282ebb34eab584f5c327ee2a5c",
-      "kind": "news",
-      "source": "ithome",
-      "sourceLabel": "IT之家",
-      "title": "新研究：仅十分之一大型企业用先进 AI 模型做网络安全防护",
-      "url": "https://www.ithome.com/1/040/431.htm",
-      "summary": "IT之家 12 月 11 日消息，据路透社报道，当地时间 10 日，凯捷研究院发布的一项调查显示，尽管 82% 的大型企业认为 AI 增强了黑客的攻击能力， 但真正将最先进 AI 模型用于网络安全防护的企业仅占十分之一 。 凯捷指出，在已经使用、测试或等待获得此类模型使用权限的企业中，71% 表示，如果受限模型不能广泛开放，他们会选择自行开发同等能力。这意味着，限制措施可能只是改变技术的开发地点，而无法抑制市场需求。 这项于 8 月开展的调查显示，目前有 19% 的企业正在测试此类模型，另有 17% 等待获得使用权限。调查对象为来自 14 个国家、所在企业年营收超过 10 亿美元 （IT之家注：现汇率约合 66.88 亿元人民币） 的 1050 名网络安全高管。 对于在安全运营中使用这些模型， 企业最担心的是敏感信息泄露 ，87% 的受访者将其列为主要顾虑。此外，73% 的受访者对前沿模型供应商的 可信度 表示担忧。 约...",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T06:14:09.000Z",
-      "firstSeenAt": "2026-12-11T07:28:45.630Z",
-      "score": null,
-      "scoreLabel": "",
-      "tags": [
-        "中文",
-        "论文",
-        "模型",
-        "安全",
-        "产品"
-      ],
-      "evidence": {
-        "url": "https://www.ithome.com/rss/",
-        "fetchedAt": "2026-12-11T07:28:45.623Z",
-        "httpStatus": 200,
-        "pointer": "feed item: 新研究：仅十分之一大型企业用先进 AI 模型做网络安全防护"
-      },
-      "lastSeenAt": "2026-12-11T07:29:03.009Z",
-      "seenCount": 1,
-      "heat": 128
-    },
-    {
-      "id": "e9fadc84361cb42a69387fdb031314e044cee298",
-      "kind": "news",
-      "source": "ithome",
-      "sourceLabel": "IT之家",
-      "title": "虚幻引擎 5.9 发布：AI 智能体深度入驻编辑器，植被会被爆炸吹弯",
-      "url": "https://www.ithome.com/1/040/428.htm",
-      "summary": "IT之家 12 月 11 日消息，Epic Games 昨日（12 月 10 日）发布博文， 宣布推出虚幻引擎 5.9 稳定版。新版本围绕 AI 与自动化展开，把更多工作流程搬进编辑器。 IT之家附上相关视频如下： 在 AI 与脚本方面，Python API 大幅扩展，覆盖音频、建模、物理、Niagara、材质、PCG、动画等模块。 实验性的 Unreal MCP 可随编辑器自动启动，让 AI 智能体查看视口截图、分析性能、调试玩法并搭建关卡。Unreal Assistant 则支持直接调用 Claude Code、Codex、Cursor 或 OpenCode。 实验性的 Unreal Canvas 可在编辑器内生成概念图、图像、3D 网格和视频，并支持接入用户自己的 API 密钥。 动画方面，新增的 Guided Animation 插件首发接入 NVIDIA...",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T06:07:09.000Z",
-      "firstSeenAt": "2026-12-11T07:28:45.630Z",
-      "score": null,
-      "scoreLabel": "",
-      "tags": [
-        "中文",
-        "模型",
-        "智能体",
-        "多模态",
-        "产品"
-      ],
-      "evidence": {
-        "url": "https://www.ithome.com/rss/",
-        "fetchedAt": "2026-12-11T07:28:45.623Z",
-        "httpStatus": 200,
-        "pointer": "feed item: 虚幻引擎 5.9 发布：AI 智能体深度入驻编辑器，植被会被爆炸吹弯"
-      },
-      "lastSeenAt": "2026-12-11T07:29:03.009Z",
-      "seenCount": 1,
-      "heat": 155
-    },
-    {
-      "id": "d23ffd2a52f5343c6facf344e45c058a5bdb675f",
-      "kind": "discussion",
-      "source": "lesswrong",
-      "sourceLabel": "LessWrong",
-      "title": "An Essay Containing My Contempt",
-      "url": "https://www.lesswrong.com/posts/HWzvs8FEXFE4Nvoug/an-essay-containing-my-contempt",
-      "summary": "The frontier AI tech companies are doing some of the most exciting work in history. The people working there are solving the biggest math problems of the last century, are becoming billionaires, are invited into the halls of power, and are surrounded by some of the smartest and most competent people in the world. They are also building swarms of AIs that are liable to break out into the world, take control, and...",
-      "lang": "en",
-      "publishedAt": "2026-12-11T05:56:23.000Z",
-      "firstSeenAt": "2026-12-11T07:28:50.821Z",
-      "score": null,
-      "scoreLabel": "",
-      "tags": [
-        "社区"
-      ],
-      "evidence": {
-        "url": "https://www.lesswrong.com/feed.xml",
-        "fetchedAt": "2026-12-11T15:47:27.155Z",
-        "httpStatus": 200,
-        "pointer": "feed item: An Essay Containing My Contempt"
-      },
-      "lastSeenAt": "2026-12-11T15:47:59.954Z",
-      "seenCount": 4,
-      "heat": 83,
-      "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/v1654295382/new_mississippi_river_fjdmww.jpg",
-      "imageSource": "原文 OG 封面"
-    },
-    {
-      "id": "2863923d22d8f9c2f1c1282324d7857d93a7193a",
-      "kind": "news",
-      "source": "ithome",
-      "sourceLabel": "IT之家",
-      "title": "报道称英伟达 AI 商业模式大调整，从卖铲子转向收租金",
-      "url": "https://www.ithome.com/1/040/421.htm",
-      "summary": "IT之家 12 月 11 日消息，科技媒体 The Information 昨日（12 月 10 日）发布博文，报道称英伟达计划调整商业模式， 不再向“区域云服务商”直接出售芯片，改为出租算力，意味着从“卖铲子”转向“收租金”。 IT之家援引博文介绍，本次商业模式转型的背后，是新云厂商（Neocloud，指专门出租 GPU 算力的云服务商）正面临融资压力。由英伟达支持的英国新云公司 Nscale 已宣布暂停建设位于西弗吉尼亚州的 Monarch 计算园区。 该园区原本用于为 Anthropic 提供算力，Nscale 表示公司没有出售该地块，只是在敲定整体项目融资期间暂时停工。 Monarch 园区计划投资超过 690 亿美元 （IT之家注：现汇率约合 4,614.86 亿元人民币） ，是 Nscale 与 Anthropic 达成的 450 亿美元 （现汇率约合 3,009.69 亿元人民币）...",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T05:50:20.000Z",
-      "firstSeenAt": "2026-12-11T07:28:45.630Z",
-      "score": null,
-      "scoreLabel": "",
-      "tags": [
-        "中文",
-        "推理",
-        "产品"
-      ],
-      "evidence": {
-        "url": "https://www.ithome.com/rss/",
-        "fetchedAt": "2026-12-11T07:28:45.623Z",
-        "httpStatus": 200,
-        "pointer": "feed item: 报道称英伟达 AI 商业模式大调整，从卖铲子转向收租金"
-      },
-      "lastSeenAt": "2026-12-11T07:29:03.009Z",
-      "seenCount": 1,
-      "heat": 109
-    },
-    {
-      "id": "e3871af45938cde7ca0accd86874954a3430244d",
-      "kind": "discussion",
-      "source": "mastodon",
-      "sourceLabel": "Mastodon（联邦宇宙）",
-      "title": "https://www. europesays.com/3435322/ $10 million+ losses more common at firms hit by both AI agent and identity incidents # AgenticAI #...",
-      "url": "https://pubeurope.com/@europesays/117766100382034279",
-      "summary": "https://www. europesays.com/3435322/ $10 million+ losses more common at firms hit by both AI agent and identity incidents # AgenticAI # AgenticArtificialIntelligence # AI # ArtificialIntelligence # Government # healthcare #... — @europesays@pubeurope.com（Europe Says） · 0 赞 · 0 转发 · 0 回复",
-      "lang": "en",
-      "publishedAt": "2026-12-11T05:48:04.000Z",
-      "firstSeenAt": "2026-12-11T07:28:45.455Z",
-      "score": 0,
-      "scoreLabel": "0 赞 · 0 转发",
-      "tags": [
-        "社交",
-        "社区",
-        "智能体"
-      ],
-      "evidence": {
-        "url": "https://sigmoid.social/api/v1/timelines/tag/ai?limit=20",
-        "fetchedAt": "2026-12-11T07:28:45.454Z",
-        "httpStatus": 200,
-        "pointer": "api/v1/timelines/tag/ai · status id=117766162782617379"
-      },
-      "image": "https://cdn.masto.host/sigmoidsocial/cache/media_attachments/files/117/766/162/742/533/476/small/f45117f7090cc896.webp",
-      "imageSource": "Mastodon 帖子配图",
-      "lastSeenAt": "2026-12-11T07:29:03.009Z",
-      "seenCount": 1,
-      "heat": 127
-    },
-    {
-      "id": "9de257e976f43ef322933b3bf4d42e6a6988e309",
-      "kind": "news",
-      "source": "leiphone",
-      "sourceLabel": "雷峰网",
-      "title": "扩散智能创始人孔令鹏：扩散模型的价值不止于提速，更在于贯通语言、视觉与动作",
-      "url": "https://www.leiphone.com/category/industrynews/IZqRCmpRHQPOnOmK.html",
-      "summary": "12月11日，在 XAIR 2026 大会上，香港大学教授、扩散智能创始人孔令鹏提出，扩散模型有望成为具身智能的统一多模态底座。机器人要完成复杂任务，需要把眼前的场景、任务目标和后续动作一起考虑。扩散模型能够从整体入手，并行生成、逐步调整动作。 孔令鹏以团队研究为例，在扩散语言模型Dream 7B 的基础上，训练出具备视觉能力的 Dream-VL，再用约 97 万条机器人操作轨迹继续训练，即可得到动作模型Dream-VLA。测试显示，Dream-VL 在未经机器人数据预训练、仅用仿真任务数据微调的情况下，LIBERO-Long 长程任务成功率比同规模自回归模型高出 25 个百分点。 据介绍，扩散智能成立于深圳，核心团队自 2022 年起研究扩散语言模型。今年 10 月，公司发布并开源 Clover-35B，并计划继续推出多模态模型。目前，扩散智能自主研发并开源的扩散语言模型累计下载量已接近300万。 雷峰网",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T05:48:00.000Z",
-      "firstSeenAt": "2026-12-11T10:14:36.828Z",
-      "score": null,
-      "scoreLabel": "",
-      "tags": [
-        "中文",
-        "论文",
-        "模型",
-        "开源",
-        "产品"
-      ],
-      "evidence": {
-        "url": "https://www.leiphone.com/feed",
-        "fetchedAt": "2026-12-13T06:29:23.069Z",
-        "httpStatus": 200,
-        "pointer": "feed item: 扩散智能创始人孔令鹏：扩散模型的价值不止于提速，更在于贯通语言、视觉与动作"
-      },
-      "image": "https://static.leiphone.com/uploads/new/images/20261211//6b1b8e02b3dda.jpg?imageMogr2/quality/90",
-      "imageSource": "RSS 原文配图",
-      "lastSeenAt": "2026-12-13T06:29:27.667Z",
-      "seenCount": 17,
-      "heat": 62
-    },
-    {
-      "id": "0a2c4e2e6ad5d8dfb1a5b8089fc7399957b19194",
-      "kind": "discussion",
-      "source": "mastodon",
-      "sourceLabel": "Mastodon（联邦宇宙）",
-      "title": "https://www. europesays.com/3435320/ Connected TV, retail media, agentic AI to steer ad industry into 2027 # AdvertisingInIndia #...",
-      "url": "https://pubeurope.com/@europesays/117766096489833153",
-      "summary": "https://www. europesays.com/3435320/ Connected TV, retail media, agentic AI to steer ad industry into 2027 # AdvertisingInIndia # AgenticAI # AgenticArtificialIntelligence # AI # AIInAdvertising # ArtificialIntelligence # CommerceMedia #... — @europesays@pubeurope.com（Europe Says） · 0 赞 · 0 转发 · 0 回复",
-      "lang": "en",
-      "publishedAt": "2026-12-11T05:47:05.000Z",
-      "firstSeenAt": "2026-12-11T07:28:45.455Z",
-      "score": 0,
-      "scoreLabel": "0 赞 · 0 转发",
-      "tags": [
-        "社交",
-        "社区",
-        "智能体"
-      ],
-      "evidence": {
-        "url": "https://sigmoid.social/api/v1/timelines/tag/ai?limit=20",
-        "fetchedAt": "2026-12-11T07:28:45.454Z",
-        "httpStatus": 200,
-        "pointer": "api/v1/timelines/tag/ai · status id=117766160671413036"
-      },
-      "image": "https://cdn.masto.host/sigmoidsocial/cache/media_attachments/files/117/766/160/595/752/009/small/979a46ea06a4c8b0.jpeg",
-      "imageSource": "Mastodon 帖子配图",
-      "lastSeenAt": "2026-12-11T07:29:03.009Z",
-      "seenCount": 1,
-      "heat": 127
-    },
-    {
-      "id": "d9ed9cc9e2bd398a9ff65faf49aaf571d2a26fa2",
-      "kind": "news",
-      "source": "ithome",
-      "sourceLabel": "IT之家",
-      "title": "英伟达股价承压：黄仁勋回归行情落幕，近 1 万亿美元市值涨幅已回吐",
-      "url": "https://www.ithome.com/1/040/418.htm",
-      "summary": "IT之家 12 月 11 日消息，科技媒体 TechCrunch 今天（12 月 11 日）发布博文，报道称英伟达股价周四收于 125.57 美元 （现汇率约合 839.8 元人民币） ，单日下跌 5.5%，已吐出黄仁勋复职后的近 1 万亿美元 （现汇率约合 6.69 万亿元人民币） 市值涨幅。 IT之家此前报道， 英伟达公司股价于当地时间 11 月 23 日盘中上涨 34.3% ，创下自 2003 年 5 月以来最大单日增幅，带动黄仁勋个人财富单日增加约 330 亿美元 （IT之家注：现汇率约合 2,203.8 亿元人民币） ， 并为英伟达新增近 1 万亿美元 （现汇率约合 6.69 万亿元人民币） 市值。 11 月 23 日英伟达美股股价创 23 年最大单日涨幅 截至美国东部时间 12 月 10 日 16 点（北京时间 12 月 11 日凌晨 5 点）美股收盘，英伟达股价为 125.57 美元 （现汇率约合 839.8...",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T05:36:49.000Z",
-      "firstSeenAt": "2026-12-11T07:28:45.630Z",
-      "score": null,
-      "scoreLabel": "",
-      "tags": [
-        "中文",
-        "产品"
-      ],
-      "evidence": {
-        "url": "https://www.ithome.com/rss/",
-        "fetchedAt": "2026-12-11T07:28:45.623Z",
-        "httpStatus": 200,
-        "pointer": "feed item: 英伟达股价承压：黄仁勋回归行情落幕，近 1 万亿美元市值涨幅已回吐"
-      },
-      "lastSeenAt": "2026-12-11T07:29:03.009Z",
-      "seenCount": 1,
-      "heat": 109
-    },
-    {
-      "id": "01b485d44be7a68c99592db82af6cfe37b4bf916",
-      "kind": "news",
-      "source": "ithome",
-      "sourceLabel": "IT之家",
-      "title": "Kimi Work 接入超 30 款办公插件：含飞书、钉钉、企业微信、腾讯会议、WPS 云文档、百度网盘等",
-      "url": "https://www.ithome.com/1/040/417.htm",
-      "summary": "IT之家 12 月 11 日消息，Kimi 官方今日宣布，Kimi Work 接入了 30+ 款办公插件， 飞书、钉钉、企业微信、腾讯会议、WPS 云文档、百度网盘、夸克网盘、Notion 等都可以让 Kimi 直接帮用户操作。 连接并授权相关插件后，Kimi 就可以在授权范围内调用这些办公工具，协助用户完成跨软件的工作。 IT之家附操作步骤： 打开 Kimi，点击侧边栏的「插件」 在「效率与办公」分类中找到常用的软件 安装插件，按照提示完成账号授权 回到对话界面，告诉 Kimi 想完成什么任务 用户也可以直接在对话中提出需求，如果任务需要使用尚未安装的插件，再根据 Kimi 的提示完成安装和授权。 此外，这次更新还带来了「技能录制」（Record-to-Skill）功能（目前仅支持 macOS 版 Kimi Work 桌面端）。对于那些需要反复执行、又很难用几句话描述清楚的工作流程，用户可以亲自操作一遍，让 Kimi...",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T05:34:35.000Z",
-      "firstSeenAt": "2026-12-11T07:28:45.630Z",
-      "score": null,
-      "scoreLabel": "",
-      "tags": [
-        "中文",
-        "模型"
-      ],
-      "evidence": {
-        "url": "https://www.ithome.com/rss/",
-        "fetchedAt": "2026-12-11T07:28:45.623Z",
-        "httpStatus": 200,
-        "pointer": "feed item: Kimi Work 接入超 30 款办公插件：含飞书、钉钉、企业微信、腾讯会议、WPS 云文档、百度网盘等"
-      },
-      "lastSeenAt": "2026-12-11T07:29:03.009Z",
-      "seenCount": 1,
-      "heat": 127
-    },
-    {
-      "id": "da265506425ab8b8968816e22dd22ee449f10111",
-      "kind": "news",
-      "source": "qbitai",
-      "sourceLabel": "量子位",
-      "title": "刚刚，OpenAI被曝解散了数学团队",
-      "url": "https://www.qbitai.com/2026/12/516523.html",
-      "summary": "前脚还在冲击世纪猜想，后脚就传出「原地解散」，亏贼！",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T05:29:48.000Z",
-      "firstSeenAt": "2026-12-11T18:33:31.563Z",
-      "score": null,
-      "scoreLabel": "",
-      "tags": [
-        "中文"
-      ],
-      "evidence": {
-        "url": "https://www.qbitai.com/feed",
-        "fetchedAt": "2026-12-13T09:14:54.703Z",
-        "httpStatus": 200,
-        "pointer": "feed item: 刚刚，OpenAI被曝解散了数学团队"
-      },
-      "lastSeenAt": "2026-12-13T09:15:12.242Z",
-      "seenCount": 14,
-      "heat": 12
-    },
-    {
-      "id": "1f79dd4603e206f222d4100c86568b4d5f5b9832",
-      "kind": "news",
-      "source": "leiphone",
-      "sourceLabel": "雷峰网",
-      "title": "工具派失灵，三元课堂兴起：AI 教育走到新的分水岭",
-      "url": "https://www.leiphone.com/category/yanxishe/KXZ8lk5nY3m7rOhL.html",
-      "summary": "2026 年秋天，AI 教育硬件的高速增长踩下了一脚急刹，根据洛图科技统计，第三季度学习平板全渠道销量同比下滑 30.8%。连“暑假 + 开学季”的传统旺季，也没能托住这条下滑的曲线。 孩子们的提问场景，正快速流向豆包爱学、小猿 AI 这类可以对话追问的免费应用。无论是几千块的专用硬件，还是手机里的免费 App，本质都只是更聪明的“答案机”。这些“工具派”产品擅长输出标准答案与解题思路，却很难判断学生是否真正听懂，更触碰不到学习动力这类深层问题。 前大厂 AI 商业化负责人李牧青认为，要打破这一僵局，就要将 AI 从“学生手里的外挂”，变成“长在真实教育里的 AI”。这就是他所说的三元课堂派。它跳出学生 + AI、老师 + AI 的二元模式，让 AI 成为嵌入课堂的协作角色。...",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T05:28:00.000Z",
-      "firstSeenAt": "2026-12-11T10:14:36.828Z",
-      "score": null,
-      "scoreLabel": "",
-      "tags": [
-        "中文",
-        "产品"
-      ],
-      "evidence": {
-        "url": "https://www.leiphone.com/feed",
-        "fetchedAt": "2026-12-13T06:29:23.069Z",
-        "httpStatus": 200,
-        "pointer": "feed item: 工具派失灵，三元课堂兴起：AI 教育走到新的分水岭"
-      },
-      "image": "https://static.leiphone.com/uploads/new/images/20261211/6b1b795cb8d97.jpg?imageView2/2/w/740",
-      "imageSource": "RSS 原文配图",
-      "lastSeenAt": "2026-12-13T06:29:27.667Z",
-      "seenCount": 17,
-      "heat": 17
-    },
-    {
-      "id": "e9a2519660ece3010462f377edd7bf387ec70b3c",
-      "kind": "news",
-      "source": "ithome",
-      "sourceLabel": "IT之家",
-      "title": "Anthropic CEO 阿莫迪百度经历曝光：简历险被筛，与吴恩达产生分歧最终离职",
-      "url": "https://www.ithome.com/1/040/414.htm",
-      "summary": "IT之家 12 月 11 日消息，当地时间 12 月 10 日，美国《时代》杂志（TIME）公布了 2026 年度人物，Anthropic 联合创始人兼 CEO 达里奥 · 阿莫迪（Dario Amodei）当选。 据报道，阿莫迪在 2014 年申请百度旧金山人工智能实验室时因缺乏相关工作经验且简历“怪异”险些被扔进垃圾桶；随后在语音识别研究发表后，因与实验室首席科学家吴恩达（Andrew Ng）在发展方向（商业化产品 vs. 基础研究）上存在分歧而离开百度。 2014 年，阿莫迪申请加入百度旧金山人工智能实验室。由于完全缺乏机器学习领域的相关工作经验，他的求职申请在最初几乎被直接扔进垃圾桶。当时负责招聘的经理格雷格 · 迪亚莫斯（Greg Diamos）回忆称：“他的申请非常怪异。” 然而，迪亚莫斯无意中读到了阿莫迪在斯坦福从事癌症研究期间参与撰写的一篇论文，对其印象深刻，从而邀请他参加面试。...",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T05:23:17.000Z",
-      "firstSeenAt": "2026-12-11T07:28:45.631Z",
-      "score": null,
-      "scoreLabel": "",
-      "tags": [
-        "中文",
-        "论文",
-        "多模态"
-      ],
-      "evidence": {
-        "url": "https://www.ithome.com/rss/",
-        "fetchedAt": "2026-12-11T07:28:45.623Z",
-        "httpStatus": 200,
-        "pointer": "feed item: Anthropic CEO 阿莫迪百度经历曝光：简历险被筛，与吴恩达产生分歧最终离职"
-      },
-      "lastSeenAt": "2026-12-11T07:29:03.009Z",
-      "seenCount": 1,
-      "heat": 108
-    },
-    {
-      "id": "802001b8553d032d8f91b48d4ad656d750684195",
-      "kind": "discussion",
-      "source": "community",
-      "sourceLabel": "OSCHINA 资讯",
-      "title": "QuotaPanel v0.5.0 额度快满时自动提醒，详情能看额度历史曲线",
-      "url": "https://www.oschina.net/news/504213",
-      "summary": "额度用到八成，一条提醒就会推到你填的地址上。 QuotaPanel 是一款桌面应用： 把 Claude、Codex、Cursor、Kimi 这些服务的剩余额度收进一张面板，一个账号一张卡片，写清用了多少、还剩多少、什么时候重置。v0.5.0 给这块面板补上两件事——额度快满时自动提醒，以及最近 30 天的额度曲线。 ▶ 曲线不会替你省钱，但它能...",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T05:17:58.000Z",
-      "firstSeenAt": "2026-12-11T07:28:45.989Z",
-      "score": null,
-      "scoreLabel": "",
-      "tags": [
-        "中文",
-        "社区",
-        "模型"
-      ],
-      "evidence": {
-        "url": "https://www.oschina.net/news/rss",
-        "fetchedAt": "2026-12-13T09:14:55.810Z",
-        "httpStatus": 200,
-        "pointer": "oschina RSS item: QuotaPanel v0.5.0 额度快满时自动提醒，详情能看额度历史曲线"
-      },
-      "lastSeenAt": "2026-12-13T09:15:12.241Z",
-      "seenCount": 19,
-      "heat": 48
-    },
-    {
-      "id": "734afa3ee1509e64888e2ada5fd82dfe5bb1f4ed",
-      "kind": "news",
-      "source": "ifanr",
-      "sourceLabel": "爱范儿",
-      "title": "TGA 2026 汇总：《逆转裁判》十年归来，GTA 6 领跑诸神之战",
-      "url": "https://www.ifanr.com/1700415?amp%3Butm_medium=rss&amp%3Butm_campaign=",
-      "summary": "刚刚，一年一度的 TGA（The Game Awards）游戏颁奖典礼在美国洛杉矶落幕。 让玩家等了十三年的《GTA VI》成为今年的最大赢家，一举拿下包括年度最佳游戏、最佳游戏指导、最佳叙事在内的八项大奖。 国产游戏也迎来了自己的高光时刻，《影之刃零》和《燕云十六声》分别拿下最佳动作游戏和最佳移动游戏。 除了颁奖，今年的 TGA 也带来了不少重磅新作。《巫师 4》公布了全新预告，沉寂十多年的《生化奇兵》系列一口气官宣了两款新游戏，《双人成行》迎来了续作，《逆转裁判》系列之父巧舟也将亲自操刀系列新作。 而在这个属于游戏创作者的舞台上，还有一个被反复提及的话题：AI。 《GTA VI》狂揽八项大奖，国产武侠拿下两冠 年度最佳游戏：《GTA VI》 图｜《GTA VI》主视觉｜Rockstar Games 从《GTA V》到《GTA VI》，玩家等了整整十三年。 今年，《GTA...",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T05:17:44.000Z",
-      "firstSeenAt": "2026-12-11T07:28:47.848Z",
-      "score": null,
-      "scoreLabel": "",
-      "tags": [
-        "中文"
-      ],
-      "evidence": {
-        "url": "https://www.ifanr.com/feed",
-        "fetchedAt": "2026-12-13T09:14:57.362Z",
-        "httpStatus": 200,
-        "pointer": "feed item: TGA 2026 汇总：《逆转裁判》十年归来，GTA 6 领跑诸神之战"
-      },
-      "lastSeenAt": "2026-12-13T09:15:12.242Z",
-      "seenCount": 19,
-      "heat": 12
-    },
-    {
-      "id": "ad480423b15e5a7434819eab38b76b496ad66a5e",
-      "kind": "discussion",
-      "source": "community",
-      "sourceLabel": "OSCHINA 资讯",
-      "title": "LinkAndroid v2.7.0 投屏不再中断，AI 会话可查过程日志",
-      "url": "https://www.oschina.net/news/504212",
-      "summary": "2.7.0 修的是几处会打断手头工作的问题： 投屏窗口关了，卡片还停在「投屏中」；命令行查一次设备，整排手机和投屏一起被踢掉；AI 跑到一半出错，事后只能凭记忆复述。 这几种情况现在都有了对策，控制手机的每一步也留下可查的记录。 ▶ 断开不该由一次查询决定，投屏也不该困在一个已经退出的进程里。 投屏卡住时，它能...",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T05:13:43.000Z",
-      "firstSeenAt": "2026-12-11T07:28:45.989Z",
-      "score": null,
-      "scoreLabel": "",
-      "tags": [
-        "中文",
-        "社区"
-      ],
-      "evidence": {
-        "url": "https://www.oschina.net/news/rss",
-        "fetchedAt": "2026-12-13T09:14:55.810Z",
-        "httpStatus": 200,
-        "pointer": "oschina RSS item: LinkAndroid v2.7.0 投屏不再中断，AI 会话可查过程日志"
-      },
-      "lastSeenAt": "2026-12-13T09:15:12.241Z",
-      "seenCount": 19,
-      "heat": 12
-    },
-    {
-      "id": "db6ecca4d4dd9e36983e88de1c865d613032ce20",
-      "kind": "news",
-      "source": "tmtpost",
-      "sourceLabel": "钛媒体",
-      "title": "「年度全球化公司」榜单正式揭晓 | 2026 EDGE AWARDS",
-      "url": "https://www.tmtpost.com/8234484.html",
-      "summary": "（本文作者为 出海参考，钛媒体经授权发布） 2026年，中国企业全球化进入争夺全球产业话语权的新阶段。 以新能源汽车、消费电子、高端制造为代表的中国全球化品牌，正在从全球市场的产品供应者走向技术创新者、品类定义者和产业生态建设者。技术领先、高附加值产品与自主品牌成为中国企业参与全球竞争的新优势，中国品牌也在不断突破全球高端市场的竞争壁垒。 AI成为2026年中国企业全球化的新生力量。从大模型进入国际主流技术生态，到智能体、AI应用在海外实现规模化商业变现，再到具身智能、AI硬件走进全球消费者的生活和企业的生产场景，中国企业正在全球AI产业竞争中建立自己的技术优势与商业价值。 与此同时，中国企业的全球化经营进一步走向纵深。海外建厂、本地研发、国际并购、本土渠道及服务体系建设，成为越来越多企业的战略布局。在这一进程中，跨境电商、物流、资本及数字化服务企业也在不断完善全球服务网络，与中国品牌携手开拓国际市场。...",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T05:09:16.000Z",
-      "firstSeenAt": "2026-12-11T07:28:49.735Z",
-      "score": null,
-      "scoreLabel": "",
-      "tags": [
-        "中文",
-        "模型",
-        "智能体",
-        "产品"
-      ],
-      "evidence": {
-        "url": "https://www.tmtpost.com/rss",
-        "fetchedAt": "2026-12-11T07:28:49.732Z",
-        "httpStatus": 200,
-        "pointer": "feed item: 「年度全球化公司」榜单正式揭晓 | 2026 EDGE AWARDS"
-      },
-      "lastSeenAt": "2026-12-11T07:29:03.009Z",
-      "seenCount": 1,
-      "heat": 126
-    },
-    {
-      "id": "0bc4a4a47f2d0c97151f44e717e70fe1f21cdef1",
-      "kind": "news",
-      "source": "tmtpost",
-      "sourceLabel": "钛媒体",
-      "title": "260天市值缩水3500亿，MiniMax败给了自己的毛利率？",
-      "url": "https://www.tmtpost.com/8236907.html",
-      "summary": "（本文作者为 解码Decode，钛媒体经授权发布） 文 | 解码Decode MiniMax在2026年走出一条近乎荒诞的股价曲线的同时，也只用了九个月时间，把给股价抬轿子的故事换了一茬。 3月18日，MiniMax股价盘中冲到1330港元，市值站上4100亿港元，一度超过百度。支撑这个数字的是一个清晰的C端故事： Talkie在海外积累数亿用户，星野在国内做AI陪伴，一家中国AI公司用虚拟恋人敲开了全球消费市场的大门。 八个月后，同一只股票盘中最低触及86.8港元，较3月高点跌去约93.5%，市值缩水到约300亿港元。 触发这轮雪崩的不是模型能力的突然崩塌，而是一连串几乎同时落下的信号。 7月9日约1.457亿股限售股解禁、占总股本46.44%，单日大跌17.98%；11月苹果以包含色情内容为由将Talkie从全球App Store移除；同月，4.7%的毛利率继续发酵。...",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T05:07:23.000Z",
-      "firstSeenAt": "2026-12-11T07:28:49.735Z",
-      "score": null,
-      "scoreLabel": "",
-      "tags": [
-        "中文",
-        "模型",
-        "产品"
-      ],
-      "evidence": {
-        "url": "https://www.tmtpost.com/rss",
-        "fetchedAt": "2026-12-11T07:28:49.732Z",
-        "httpStatus": 200,
-        "pointer": "feed item: 260天市值缩水3500亿，MiniMax败给了自己的毛利率？"
-      },
-      "lastSeenAt": "2026-12-11T07:29:03.009Z",
-      "seenCount": 1,
-      "heat": 108
-    },
-    {
-      "id": "3d1d7934e03ad097f9d8e9a839480cef3a550169",
-      "kind": "news",
-      "source": "tmtpost",
-      "sourceLabel": "钛媒体",
-      "title": "独家｜千台新能源重卡大单开标，陕汽、远程等4家车企中标",
-      "url": "https://www.tmtpost.com/8236922.html",
-      "summary": "（本文作者为 产联社CLS，钛媒体经授权发布） 文 | 产联社CLS AI物流平台易达宝2000辆新能源卡车集采收官。12月11日，产联社从物流业内人士处获悉，继千台轻卡签约后，易达宝新能源重卡集采项目已完成磋商评审，陕西重型汽车有限公司、东风柳州汽车有限公司、浙江远程智通科技有限公司、上汽红岩汽车有限公司在内的4家主机厂与易达宝完成签约。 此前，易达宝发布2000台新能源卡车集采项目，11月27日，轻卡已经率先完成招标。今年已累计采购3000台新能源商用车。 此次重卡集采，车型全部为纯电动标载版牵引车，按电池容量分为400度、448度、450度、600度多个组别，覆盖钢厂、电厂周边短倒及支线运输等场景。从选型标准看，能耗表现、整车质量与性价比是核心准入门槛。从落地模式看，车型开发前置匹配真实运输场景，而非先采购、再寻货。...",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T05:07:17.000Z",
-      "firstSeenAt": "2026-12-11T07:28:49.735Z",
-      "score": null,
-      "scoreLabel": "",
-      "tags": [
-        "中文",
-        "产品"
-      ],
-      "evidence": {
-        "url": "https://www.tmtpost.com/rss",
-        "fetchedAt": "2026-12-11T07:28:49.732Z",
-        "httpStatus": 200,
-        "pointer": "feed item: 独家｜千台新能源重卡大单开标，陕汽、远程等4家车企中标"
-      },
-      "lastSeenAt": "2026-12-11T07:29:03.009Z",
-      "seenCount": 1,
-      "heat": 108
-    },
-    {
-      "id": "10a182432c65541448bdb259db143e3ccb5bda57",
-      "kind": "plugin",
-      "source": "dsh-plugins",
-      "sourceLabel": "DSH 新插件",
-      "title": "RicardoZengg/braid",
-      "url": "https://awesome-dsh-plugin.com/p/RicardoZengg/braid",
-      "summary": "用同一个 CLI、MCP 服务与 DSH 侧栏，把编码任务交给 Codex、Claude Code、Antigravity、DeepSeek Harness 或 Grok Build，并跟踪任务的事件流、工作区差异、验收结果与跨 harness 交接。",
-      "lang": "en",
-      "publishedAt": "2026-12-11T05:06:37.000Z",
-      "firstSeenAt": "2026-12-12T08:23:01.431Z",
-      "score": null,
-      "scoreLabel": "v1.4.1 · workflow",
-      "tags": [
-        "插件",
-        "workflow",
-        "模型",
-        "智能体"
-      ],
-      "evidence": {
-        "url": "https://awesome-dsh-plugin.com/index.json",
-        "fetchedAt": "2026-12-12T08:23:01.401Z",
-        "httpStatus": 200,
-        "pointer": "plugins[] name=@ricardozengg/braid"
-      },
-      "lastSeenAt": "2026-12-12T08:23:37.411Z",
-      "seenCount": 1,
-      "heat": 111,
-      "image": "https://awesome-dsh-plugin.com/og-en.png",
-      "imageSource": "原文 OG 封面"
-    },
-    {
-      "id": "32ba190779af10e1b79c0a659d44844f9fcb2b5d",
-      "kind": "discussion",
-      "source": "community",
-      "sourceLabel": "V2EX · AI 讨论",
-      "title": "[程序员] 大家是怎么搭配模型使用的，如何区分各模型的强项和弱项",
-      "url": "https://www.v2ex.com/t/1263865",
-      "summary": "工作一直用的 GPT，基本不咋使用其他模型，一直觉得它挺万能的，但最近有个电话会议准备整理会议纪要，整理的很差，还根据以前的对话记录和业务记录虚构会议纪要 后面换了豆包就整理的很好 所以想知道这块大家是怎么搭配使用的",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T04:42:21.000Z",
-      "firstSeenAt": "2026-12-11T04:43:05.131Z",
-      "score": null,
-      "scoreLabel": "",
-      "tags": [
-        "中文",
-        "社区",
-        "模型"
-      ],
-      "evidence": {
-        "url": "https://www.v2ex.com/index.xml",
-        "fetchedAt": "2026-12-11T04:43:01.270Z",
-        "httpStatus": 200,
-        "pointer": "v2ex RSS item: [程序员] 大家是怎么搭配模型使用的，如何区分各模型的强项和弱项"
-      },
-      "lastSeenAt": "2026-12-11T04:43:15.659Z",
-      "seenCount": 1,
-      "heat": 130,
-      "image": "https://cdn.v2ex.com/gravatar/8fb7bccdc9559120f4df9bda6c74b33b?s=73&d=retro",
-      "imageSource": "原文 OG 封面"
-    },
-    {
-      "id": "186e860b17f0130992433d5ac493c6ab23620052",
-      "kind": "discussion",
-      "source": "mastodon",
-      "sourceLabel": "Mastodon（联邦宇宙）",
-      "title": "Interesting dialog from Starblazers that is an exact prediction of where we are with AI, and the idiots in charge pushing it into...",
-      "url": "https://infosec.exchange/@scottymace/117765821784116903",
-      "summary": "Interesting dialog from Starblazers that is an exact prediction of where we are with AI, and the idiots in charge pushing it into everything. https:// youtu.be/OYVJP6TqvrQ?t=637 # AI # aiidiocy — @scottymace@infosec.exchange（Insubordinant） · 0 赞 · 1 转发 · 0 回复",
-      "lang": "en",
-      "publishedAt": "2026-12-11T04:37:13.000Z",
-      "firstSeenAt": "2026-12-11T04:43:02.926Z",
-      "score": 2,
-      "scoreLabel": "0 赞 · 1 转发",
-      "tags": [
-        "社交",
-        "社区"
-      ],
-      "evidence": {
-        "url": "https://mastodon.social/api/v1/timelines/tag/ai?limit=20",
-        "fetchedAt": "2026-12-11T04:43:02.925Z",
-        "httpStatus": 200,
-        "pointer": "api/v1/timelines/tag/ai · status id=117765821823221361"
-      },
-      "lastSeenAt": "2026-12-11T04:43:15.660Z",
-      "seenCount": 1,
-      "heat": 122
     }
   ]
 }
