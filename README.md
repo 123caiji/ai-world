@@ -40,14 +40,14 @@
 | 订阅（RSS 2.0，热度前 40 条） | [`feed.xml`](https://123caiji.github.io/ai-world/feed.xml) |
 
 <!-- RADAR:START -->
-**最近一次采集**：2026/12/14 01:33:36 · 库内 900 条 · 本轮新增 571 条 · 数据源 59/59 正常（另有 2 个待配置凭据）
+**最近一次采集**：2026/12/14 04:19:10 · 库内 900 条 · 本轮新增 576 条 · 数据源 59/59 正常（另有 2 个待配置凭据）
 
 | 热度 | 条目 | 来源 |
 | ---: | --- | --- |
-| 217 | [mksglu/context-mode · 今日 +1067 ⭐](https://github.com/mksglu/context-mode) | GitHub 每日趋势 |
-| 203 | [ollama/ollama 涨 123 星](https://github.com/ollama/ollama) | GitHub 涨星榜 |
+| 205 | [mksglu/context-mode · 今日 +1067 ⭐](https://github.com/mksglu/context-mode) | GitHub 每日趋势 |
 | 200 | [KKKKhazix/khazix-skills · 今日 +321 ⭐](https://github.com/KKKKhazix/khazix-skills) | GitHub 每日趋势 |
-| 194 | [deepseek-ai/deepseek-harness 涨 431 星](https://github.com/deepseek-ai/deepseek-harness) | GitHub 涨星榜 |
+| 194 | [deepseek-ai/deepseek-harness 涨 430 星](https://github.com/deepseek-ai/deepseek-harness) | GitHub 涨星榜 |
+| 191 | [ollama/ollama 涨 120 星](https://github.com/ollama/ollama) | GitHub 涨星榜 |
 | 178 | [NousResearch/hermes-agent · 今日 +579 ⭐](https://github.com/NousResearch/hermes-agent) | GitHub 每日趋势 |
 | 178 | [koala73/worldmonitor · 今日 +606 ⭐](https://github.com/koala73/worldmonitor) | GitHub 每日趋势 |
 <!-- RADAR:END -->

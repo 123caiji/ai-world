@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-13T17:33:16.543Z",
-  "total": 8194,
+  "generatedAt": "2026-12-13T20:18:54.380Z",
+  "total": 8186,
   "newCount": 0,
   "firstRun": false,
   "categories": [
     {
       "name": "ui",
-      "count": 1517
+      "count": 1515
     },
     {
       "name": "tools",
@@ -18,7 +18,7 @@
     },
     {
       "name": "workflow",
-      "count": 584
+      "count": 583
     },
     {
       "name": "dev",
@@ -26,7 +26,7 @@
     },
     {
       "name": "model",
-      "count": 426
+      "count": 424
     },
     {
       "name": "usage",
@@ -34,23 +34,23 @@
     },
     {
       "name": "memory",
-      "count": 357
+      "count": 356
     },
     {
       "name": "remote",
       "count": 260
     },
     {
-      "name": "skill",
+      "name": "theme",
       "count": 251
     },
     {
-      "name": "theme",
+      "name": "skill",
       "count": 250
     },
     {
       "name": "fun",
-      "count": 250
+      "count": 249
     },
     {
       "name": "notify",
@@ -248,7 +248,7 @@
       "url": "https://awesome-dsh-plugin.com/p/fubai-fenzhi/dsh-publish-helper/",
       "repo": "https://github.com/fubai-fenzhi/dsh-publish-helper",
       "category": "tools",
-      "description": "DSH 插件发布助手：自检、提交审核、发布到 npm、按版本撤回，带设置面板与 AI 工具。",
+      "description": "DSH 插件发布助手：按 topic 发现、检查上架就绪、生成登记条目、开 PR，带设置页。",
       "version": "0.24.2",
       "publishedAt": "2026-12-13T01:31:51.000Z"
     },
@@ -288,7 +288,7 @@
       "url": "https://awesome-dsh-plugin.com/p/fubai-fenzhi/dsh-capability-index/",
       "repo": "https://github.com/fubai-fenzhi/dsh-capability-index",
       "category": "tools",
-      "description": "DSH 能力索引：一个工具 + 一个按需技能，按插件套列出已安装的工具和技能。实测 5 个套件（17 个 publish 工具、3 个 bili 工具、3 个按需技能）；索引约 120 token/轮，技能命中约 600 token/次、不命中 0；经验卡单次命中省 86.5%（6,491 → 879…",
+      "description": "给 DSH 用户查清已装插件有哪些工具和技能，按套件选型、不再重复造轮子。",
       "version": "0.1.4",
       "publishedAt": "2026-12-13T01:16:45.000Z"
     },
@@ -298,7 +298,7 @@
       "url": "https://awesome-dsh-plugin.com/p/swrabbit/dsh-keeper/",
       "repo": "https://github.com/swrabbit/dsh-keeper",
       "category": "session",
-      "description": "DSH 管家：按工作区浏览会话，归档、移入回收站或永久删除，清理空会话；开关已装插件的侧栏入口，并设置任务通知。",
+      "description": "DSH 管家：集中管理 DSH 的会话、插件与通知——按工作区浏览与搜索（含对话内容）、归档/回收站/彻底删除、自动整理空会话与闲置/超大会话、会话统计与合并导出、插件检查更新、桌面通知与免打扰、备份恢复。",
       "version": "0.4.1",
       "publishedAt": "2026-12-13T01:13:20.000Z"
     },
