@@ -40,16 +40,16 @@
 | 订阅（RSS 2.0，热度前 40 条） | [`feed.xml`](https://123caiji.github.io/ai-world/feed.xml) |
 
 <!-- RADAR:START -->
-**最近一次采集**：2026/12/14 18:08:31 · 库内 900 条 · 本轮新增 629 条 · 数据源 59/59 正常（另有 2 个待配置凭据）
+**最近一次采集**：2026/12/14 20:54:08 · 库内 900 条 · 本轮新增 600 条 · 数据源 59/59 正常（另有 2 个待配置凭据）
 
 | 热度 | 条目 | 来源 |
 | ---: | --- | --- |
-| 205 | [mksglu/context-mode · 今日 +1059 ⭐](https://github.com/mksglu/context-mode) | GitHub 每日趋势 |
-| 194 | [deepseek-ai/deepseek-harness 涨 455 星](https://github.com/deepseek-ai/deepseek-harness) | GitHub 涨星榜 |
+| 207 | [Alishahryar1/free-claude-code · 今日 +500 ⭐](https://github.com/Alishahryar1/free-claude-code) | GitHub 每日趋势 |
+| 205 | [mksglu/context-mode · 今日 +1524 ⭐](https://github.com/mksglu/context-mode) | GitHub 每日趋势 |
+| 195 | [deepseek-ai/deepseek-harness 涨 480 星](https://github.com/deepseek-ai/deepseek-harness) | GitHub 涨星榜 |
 | 191 | [ollama/ollama 涨 120 星](https://github.com/ollama/ollama) | GitHub 涨星榜 |
+| 190 | [heygen-com/hyperframes · 今日 +2731 ⭐](https://github.com/heygen-com/hyperframes) | GitHub 每日趋势 |
 | 178 | [cloudflare/security-audit-skill · 今日 +820 ⭐](https://github.com/cloudflare/security-audit-skill) | GitHub 每日趋势 |
-| 178 | [DietrichGebert/ponytail · 今日 +1316 ⭐](https://github.com/DietrichGebert/ponytail) | GitHub 每日趋势 |
-| 178 | [NousResearch/hermes-agent · 今日 +576 ⭐](https://github.com/NousResearch/hermes-agent) | GitHub 每日趋势 |
 <!-- RADAR:END -->
 
 ## 一条情报长什么样
