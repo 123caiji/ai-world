@@ -40,16 +40,16 @@
 | 订阅（RSS 2.0，热度前 40 条） | [`feed.xml`](https://123caiji.github.io/ai-world/feed.xml) |
 
 <!-- RADAR:START -->
-**最近一次采集**：2026/12/15 21:45:10 · 库内 900 条 · 本轮新增 554 条 · 数据源 58/59 正常（另有 2 个待配置凭据）
+**最近一次采集**：2026/12/16 00:31:24 · 库内 900 条 · 本轮新增 520 条 · 数据源 58/59 正常（另有 2 个待配置凭据）
 
 | 热度 | 条目 | 来源 |
 | ---: | --- | --- |
-| 217 | [mksglu/context-mode · 今日 +970 ⭐](https://github.com/mksglu/context-mode) | GitHub 每日趋势 |
-| 196 | [deepseek-ai/deepseek-harness 涨 524 星](https://github.com/deepseek-ai/deepseek-harness) | GitHub 涨星榜 |
+| 205 | [mksglu/context-mode · 今日 +970 ⭐](https://github.com/mksglu/context-mode) | GitHub 每日趋势 |
+| 195 | [deepseek-ai/deepseek-harness 涨 505 星](https://github.com/deepseek-ai/deepseek-harness) | GitHub 涨星榜 |
 | 195 | [Alishahryar1/free-claude-code · 今日 +496 ⭐](https://github.com/Alishahryar1/free-claude-code) | GitHub 每日趋势 |
-| 188 | [OpenAI’s GPT 6.3 Astra Is Getting Harder To Control](https://www.youtube.com/watch?v=OvlxQGTuwow) | YouTube · Two Minute Papers |
 | 178 | [BitterSecurity/Decepticon · 今日 +1689 ⭐](https://github.com/BitterSecurity/Decepticon) | GitHub 每日趋势 |
 | 178 | [mattpocock/skills · 今日 +904 ⭐](https://github.com/mattpocock/skills) | GitHub 每日趋势 |
+| 178 | [NousResearch/hermes-agent · 今日 +671 ⭐](https://github.com/NousResearch/hermes-agent) | GitHub 每日趋势 |
 <!-- RADAR:END -->
 
 ## 一条情报长什么样
