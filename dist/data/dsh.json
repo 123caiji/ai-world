@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T22:03:21.526Z",
+  "generatedAt": "2026-12-16T00:49:09.516Z",
   "total": 8330,
   "newCount": 0,
   "firstRun": false,
@@ -62,6 +62,16 @@
     }
   ],
   "recent": [
+    {
+      "name": "dsh-zentao-hub",
+      "title": "SivanCola/dsh-zentao-hub",
+      "url": "https://awesome-dsh-plugin.com/p/SivanCola/dsh-zentao-hub/",
+      "repo": "https://github.com/SivanCola/dsh-zentao-hub",
+      "category": "workflow",
+      "description": "DSH 的禅道面板：通过 REST v1/v2 或官方 zentao-cli 读取指派给你的需求、任务与 Bug，在你指定的分支上派发 Agent，并在展示请求原文后把状态流转回写禅道。",
+      "version": "0.4.0",
+      "publishedAt": "2026-12-15T06:21:23.000Z"
+    },
     {
       "name": "dsh-gsd",
       "title": "pfmiles/dsh-gsd",
@@ -451,16 +461,6 @@
       "description": "把 Atlassian Cloud 以及自托管的 Jira、Confluence 接入 DeepSeek Harness，提供工具和 Jira 问题看板。",
       "version": "0.1.23",
       "publishedAt": "2026-12-15T02:20:08.000Z"
-    },
-    {
-      "name": "dsh-task-worktree",
-      "title": "Letter2025/dsh-task-worktree",
-      "url": "https://awesome-dsh-plugin.com/p/Letter2025/dsh-task-worktree/",
-      "repo": "https://github.com/Letter2025/dsh-task-worktree",
-      "category": "git",
-      "description": "任务级 git worktree：per-repo manifest 持久保存；Worktree 模式在首条消息注入创建指引并统一 worktree/ 分支前缀，头部徽标替代工作区注册，支持带回主目录或强制删除收尾。",
-      "version": "0.5.5",
-      "publishedAt": "2026-12-15T02:20:00.000Z"
     }
   ]
 }
