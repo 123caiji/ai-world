@@ -40,16 +40,16 @@
 | 订阅（RSS 2.0，热度前 40 条） | [`feed.xml`](https://123caiji.github.io/ai-world/feed.xml) |
 
 <!-- RADAR:START -->
-**最近一次采集**：2026/12/18 10:31:27 · 库内 900 条 · 本轮新增 514 条 · 数据源 58/59 正常（另有 2 个待配置凭据）
+**最近一次采集**：2026/12/18 13:17:02 · 库内 900 条 · 本轮新增 543 条 · 数据源 58/59 正常（另有 2 个待配置凭据）
 
 | 热度 | 条目 | 来源 |
 | ---: | --- | --- |
+| 208 | [shanraisshan/claude-code-best-practice · 今日 +1265 ⭐](https://github.com/shanraisshan/claude-code-best-practice) | GitHub 每日趋势 |
 | 204 | [ollama/ollama 涨 133 星](https://github.com/ollama/ollama) | GitHub 涨星榜 |
-| 196 | [deepseek-ai/deepseek-harness 涨 537 星](https://github.com/deepseek-ai/deepseek-harness) | GitHub 涨星榜 |
+| 196 | [deepseek-ai/deepseek-harness 涨 527 星](https://github.com/deepseek-ai/deepseek-harness) | GitHub 涨星榜 |
 | 189 | [google-gemini/gemini-skills · 今日 +265 ⭐](https://github.com/google-gemini/gemini-skills) | GitHub 每日趋势 |
+| 187 | [Zaneris/passenger · 今日 +386 ⭐](https://github.com/Zaneris/passenger) | GitHub 每日趋势 |
 | 178 | [mattpocock/skills · 今日 +1347 ⭐](https://github.com/mattpocock/skills) | GitHub 每日趋势 |
-| 178 | [BitterSecurity/Decepticon · 今日 +1419 ⭐](https://github.com/BitterSecurity/Decepticon) | GitHub 每日趋势 |
-| 168 | [DeepSeek released V4.1 Flash 1214 on 14 December, an open-weight model with a 1M-token context window, trained on NVIDIA and Huawei Ascend...](https://mastodon.social/@koltregaskes/117799759492038019) | Mastodon（联邦宇宙） |
 <!-- RADAR:END -->
 
 ## 一条情报长什么样
