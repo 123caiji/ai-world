@@ -40,16 +40,16 @@
 | 订阅（RSS 2.0，热度前 40 条） | [`feed.xml`](https://123caiji.github.io/ai-world/feed.xml) |
 
 <!-- RADAR:START -->
-**最近一次采集**：2026/12/18 18:48:52 · 库内 900 条 · 本轮新增 503 条 · 数据源 58/59 正常（另有 2 个待配置凭据）
+**最近一次采集**：2026/12/18 21:34:34 · 库内 900 条 · 本轮新增 495 条 · 数据源 58/59 正常（另有 2 个待配置凭据）
 
 | 热度 | 条目 | 来源 |
 | ---: | --- | --- |
 | 204 | [ollama/ollama 涨 133 星](https://github.com/ollama/ollama) | GitHub 涨星榜 |
-| 196 | [deepseek-ai/deepseek-harness 涨 533 星](https://github.com/deepseek-ai/deepseek-harness) | GitHub 涨星榜 |
-| 196 | [shanraisshan/claude-code-best-practice · 今日 +1265 ⭐](https://github.com/shanraisshan/claude-code-best-practice) | GitHub 每日趋势 |
-| 190 | [Leonxlnx/cinetic · 今日 +812 ⭐](https://github.com/Leonxlnx/cinetic) | GitHub 每日趋势 |
-| 189 | [google-gemini/gemini-skills · 今日 +265 ⭐](https://github.com/google-gemini/gemini-skills) | GitHub 每日趋势 |
-| 178 | [mattpocock/skills · 今日 +1347 ⭐](https://github.com/mattpocock/skills) | GitHub 每日趋势 |
+| 196 | [deepseek-ai/deepseek-harness 涨 525 星](https://github.com/deepseek-ai/deepseek-harness) | GitHub 涨星榜 |
+| 196 | [shanraisshan/claude-code-best-practice · 今日 +1179 ⭐](https://github.com/shanraisshan/claude-code-best-practice) | GitHub 每日趋势 |
+| 196 | [google-gemini/gemini-skills · 今日 +711 ⭐](https://github.com/google-gemini/gemini-skills) | GitHub 每日趋势 |
+| 178 | [Leonxlnx/cinetic · 今日 +812 ⭐](https://github.com/Leonxlnx/cinetic) | GitHub 每日趋势 |
+| 178 | [mattpocock/skills · 今日 +1242 ⭐](https://github.com/mattpocock/skills) | GitHub 每日趋势 |
 <!-- RADAR:END -->
 
 ## 一条情报长什么样
