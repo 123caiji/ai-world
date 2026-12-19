@@ -246,7 +246,7 @@ function renderSources(sources) {
     (failed.length ? failed.map((row) => '<div class="src-err">× ' + esc(row.label) + '：' + esc(String(row.error || '').slice(0, 90)) + '</div>').join('') : '') +
     (skipped.length ? '<div class="src-note">未启用 ' + skipped.length + ' 个：' + esc(skipped.map((row) => row.label).join('、')) + '（配好仓库 Secrets 凭据后自动开始采集）</div>' : '');
   const okCount = rows.filter((row) => row.status === 'ok').length;
-  $('radar-caption').textContent = '数据源 ' + okCount + '/' + (rows.length - skipped.length) + ' 在线' + (skipped.length ? ' · ' + skipped.length + ' 个未启用' : '') + ' · 每 3 小时一批';
+  $('radar-caption').textContent = '数据源 ' + okCount + '/' + (rows.length - skipped.length) + ' 在线' + (skipped.length ? ' · ' + skipped.length + ' 个未启用' : '') + ' · 每 165 分钟一批';
   $('pulseText').textContent = okCount === rows.length ? '采集在线' : failed.length ? '部分源异常' : '采集在线';
 }
 
