@@ -22,7 +22,7 @@
 
 1. **抓情报** —— 61 个数据源并发采集（中英新闻、官方博客、arXiv 多分区、Hugging Face 论文/模型/数据集/Space 趋势、GitHub 每日趋势、Hacker News / Show HN / Lobsters、YouTube 技术频道、AI 安全事件、中文技术社区、Anthropic 官方、Product Hunt、OpenRouter 模型目录、AI 垂直媒体（MarkTechPost / Synced / AI Business / IEEE Spectrum / Unite.AI），以及**社交媒体**：Bluesky、Mastodon、Reddit 的 AI 讨论）。
 2. **扫 GitHub** —— 最近两周的 AI 新仓库、话题榜、涨星榜（自己存 stars 快照算 delta）、关注仓库的最新 Release。
-3. **查插件** —— 扫 DSH 插件索引的 3000+ 插件，diff 出新增。
+3. **查插件** —— 扫 DSH 插件索引的 8596 个插件（2026-12-19 快照），diff 出新增。
 4. **发网页** —— 生成静态站推到 GitHub Pages，并把最热的 6 条写回本 README。
 
 和别人的「AI 新闻聚合」不同，这里**每一条都能当场验证**：打开任意条目的「证据」，就能看到它是从哪个端点、什么时候、什么 HTTP 状态下抓来的。
@@ -36,7 +36,7 @@
 | DSH 插件生态：总量、分类分布、最近更新、新增 diff | 网页右侧栏、`data/dsh.json` |
 | 数据源健康度：哪个源活着、抓了几条、多久 | 网页右下角、`data/sources.json` |
 | 本轮快照（Markdown） | [`data/digest.md`](data/digest.md) |
-| 全量机器可读数据 | [`data/feed.json`](data/feed.json)（每条 16 个字段，含 evidence） |
+| 全量机器可读数据 | [`data/feed.json`](data/feed.json)（每条 19 个字段，含 evidence） |
 | 订阅（RSS 2.0，热度前 40 条） | [`feed.xml`](https://123caiji.github.io/ai-world/feed.xml) |
 
 <!-- RADAR:START -->
@@ -99,7 +99,7 @@
 | 英文 | The Verge AI · Wired AI · Ars Technica · NVIDIA · BAIR · ScienceDaily | 各自 RSS |
 | 中文 | 雷锋网 · 极客公园 · 爱范儿 · 钛媒体 | 各自 RSS |
 | 热帖 | Hacker News（Algolia，按分值过滤） | `hn.algolia.com/api/v1/search` |
-| 插件 | DSH 插件索引（3900+ 插件） | `awesome-dsh-plugin.com/index.json` |
+| 插件 | DSH 插件索引（8596 个插件，2026-12-19 快照） | `awesome-dsh-plugin.com/index.json` |
 | 中文 | 量子位 · 36氪 · IT之家 | 各自 RSS |
 | 官方 | OpenAI · Google DeepMind · Hugging Face · GitHub · Cloudflare | 各自 RSS |
 | 英文 | The Decoder · TechCrunch AI · MIT 科技评论 · Latent Space · Simon Willison | 各自 RSS |
@@ -183,7 +183,7 @@ ai-world/
 │  ├─ lib/{http,feed,util,store,archive,keeper,media,window,rssSource}.mjs
 │  └─ sources/                # 61 个适配器，一个文件管一个源
 ├─ data/
-│  ├─ feed.json               # 主数据（近 600 条，带 evidence）
+│  ├─ feed.json               # 主数据（上限 900 条，带 evidence）
 │  ├─ github.json             # 新仓库 / 涨星 / Release / 话题
 │  ├─ dsh.json                # 插件生态
 │  ├─ sources.json            # 数据源健康度
@@ -204,6 +204,7 @@ ai-world/
 - 兜底：`conductor.yml` 每小时看一次，只在「radar 一个在跑/排队的 run 都没有」且「feed 超过 120 分钟没更新」时才补派一轮，所以永远不会顶掉链子已经排好的下一环（cron 以前就会，实测顶出 21 个 cancelled）。
 - 开关：`config/keeper.json` 的 `enabled`（关掉后不再自动续链，只能靠 conductor 兜底，不推荐）、`maxWaitMinutes`（默认 180）。
 - 想立刻采一轮：`FORCE_COLLECT=1 node scripts/collect.mjs && node scripts/render.mjs`；`COLLECT_INTERVAL_MIN` 可临时改窗口。本地想试链条而不真采集：`RADAR_KEEPER=1 COLLECT_INTERVAL_MIN=10000 RADAR_KEEPER_MAX_WAIT_MIN=0.05 node scripts/collect.mjs`。
+  - **本地安全说明**：`syncToRemoteMain()` 只在 GitHub Actions 里执行同步；普通本地环境直接跳过（返回 `skipped: 'not-in-actions'`），不会 `git fetch` / `git reset --hard`，**不改写本地分支，也不动未提交的改动**。
 - `pages.yml`：`dist/` 有变化就部署 Pages（与采集解耦，采集失败时线上仍是上一版）。
 - 线上站点：<https://123caiji.github.io/ai-world/>
 - 提交身份是 `123caiji <166346449+123caiji@users.noreply.github.com>`，所以自动提交也计入贡献图。

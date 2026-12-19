@@ -35,8 +35,15 @@ export const SLEEP_CHUNK_MS = Number(process.env.KEEPER_SLEEP_CHUNK_MS || 60000)
  * 实测出现过一次（run 41008410610 的「提交数据」失败）。
  *
  * 采集是在临时 runner 上跑的，工作区可以随便重置，所以直接 reset --hard 到 origin/main。
+ *
+ * 只在 GitHub Actions 里执行：本地跑（README 里 `RADAR_KEEPER=1 ... node scripts/collect.mjs`
+ * 那条调试命令）如果也 reset --hard，就会抹掉未提交的改动、甚至本地领先 origin 的提交。
  */
 export function syncToRemoteMain({ root = process.cwd(), log = console.log } = {}) {
+  if (!isActions()) {
+    // 本地环境一律不动工作区：不改写分支、不 fetch、不 reset。
+    return { synced: false, skipped: 'not-in-actions' };
+  }
   const git = (args) => execFileSync('git', args, {
     cwd: root,
     encoding: 'utf8',
