@@ -40,14 +40,14 @@
 | 订阅（RSS 2.0，热度前 40 条） | [`feed.xml`](https://123caiji.github.io/ai-world/feed.xml) |
 
 <!-- RADAR:START -->
-**最近一次采集**：2026/12/20 03:57:03 · 库内 900 条 · 本轮新增 522 条 · 数据源 58/59 正常（另有 2 个待配置凭据）
+**最近一次采集**：2026/12/20 06:42:37 · 库内 900 条 · 本轮新增 525 条 · 数据源 58/59 正常（另有 2 个待配置凭据）
 
 | 热度 | 条目 | 来源 |
 | ---: | --- | --- |
 | 201 | [0x4m4/hexstrike-ai · 今日 +334 ⭐](https://github.com/0x4m4/hexstrike-ai) | GitHub 每日趋势 |
 | 196 | [shanraisshan/claude-code-best-practice · 今日 +1184 ⭐](https://github.com/shanraisshan/claude-code-best-practice) | GitHub 每日趋势 |
 | 195 | [google-gemini/gemini-skills · 今日 +464 ⭐](https://github.com/google-gemini/gemini-skills) | GitHub 每日趋势 |
-| 192 | [deepseek-ai/deepseek-harness 涨 359 星](https://github.com/deepseek-ai/deepseek-harness) | GitHub 涨星榜 |
+| 192 | [deepseek-ai/deepseek-harness 涨 362 星](https://github.com/deepseek-ai/deepseek-harness) | GitHub 涨星榜 |
 | 191 | [ollama/ollama 涨 121 星](https://github.com/ollama/ollama) | GitHub 涨星榜 |
 | 187 | [sickn33/agentic-awesome-skills · 今日 +83 ⭐](https://github.com/sickn33/agentic-awesome-skills) | GitHub 每日趋势 |
 <!-- RADAR:END -->
