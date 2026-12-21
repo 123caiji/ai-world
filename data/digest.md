@@ -1,50 +1,50 @@
 # AI 大世界 · 采集快照
 
-- 生成时间：2026/12/22 00:09:30（Asia/Shanghai）
-- 库内条目：900 条；最近一次新增：606 条
+- 生成时间：2026/12/22 02:55:06（Asia/Shanghai）
+- 库内条目：900 条；最近一次新增：584 条
 - 数据源：58/61 正常
 
 ## 本次新增
 
-- [This, my friends, is the future and it didn't need hallucinogenic drugs either. Image Courtesy The BBC. # AI # Folly # Bankrupt](https://mastodonapp.uk/@wisegreyowl/117825163538400229) · Mastodon（联邦宇宙） · 2026/12/22 00:08:36
-- [Tom Hollingsworth, Alastair Cooke, and I shared our enterprise IT predictions for 2027 on the Tech Field Day Podcast. After years of...](https://techfieldday.net/@sfoskett/117825156538506613) · Mastodon（联邦宇宙） · 2026/12/22 00:06:49
-- [There's an uprise lately with people using Claude to create OSM edits for them and people just manually pressing the upload button. And...](https://infosec.exchange/@jimkats/117825146540984019) · Mastodon（联邦宇宙） · 2026/12/22 00:04:17
-- [Imagine for a second that you and your landlord are both deeply in debt and on meth. https:// futurism.com/artificial-intell...](https://indieweb.social/@jbz/117825140988504237) · Mastodon（联邦宇宙） · 2026/12/22 00:02:52
-- [我只想改个UI样式，不想先替 AI 找半天代码](https://juejin.cn/post/7721604146080006187) · 掘金 · 2026/12/22 00:02:32
-- [[程序员] Claude Code 和 Codex 跑完自动弹 Mac 通知：两段配置，复制就能用](https://www.v2ex.com/t/1266465) · V2EX · AI 讨论 · 2026/12/22 00:01:06
-- [The Top 6 Tech Policy Stories of 2026](https://spectrum.ieee.org/top-tech-policy-news-2026) · IEEE Spectrum · AI · 2026/12/22 00:00:02
-- [These are the Copilot skills GitHub employees use every day](https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day) · GitHub 博客 · 2026/12/22 00:00:00
-- [How Y Combinator Reinvented Itself for AI — Jared Friedman \| Forward Deployed](https://latent.space/p/yc-ai) · Latent Space · 2026/12/22 00:00:00
-- [Ach ja? "In der Mitteilung zur Lancierung von Metas persönlichem KI-Assistenten Muse hiess es recht eindeutig: "Muse gibt weder die...](https://nrw.social/@Boerps/117825119318364524) · Mastodon（联邦宇宙） · 2026/12/21 23:57:21
-- [Stagwell Adds AI-Agent Advertising to The Media Machine](https://www.unite.ai/stagwell-adds-ai-agent-advertising-to-the-media-machine) · Unite.AI · 2026/12/21 23:56:08
-- [[分享创造] 做了个专门把文字和漫画分镜做成动漫短片的小工具](https://www.v2ex.com/t/1266464) · V2EX · AI 讨论 · 2026/12/21 23:55:33
-- [Got a copy of the definitive resource for building MCP server and client apps with # dotnet . Get yours from Amazon and @PacktPublishing...](https://hachyderm.io/@alvinashcraft/117825089367243434) · Mastodon（联邦宇宙） · 2026/12/21 23:49:44
-- [RE: https:// mastodon.social/@AlSweigart/11 7824963179802144 If you are open to the use of AI in education you either don't understand AI,...](https://helvede.net/@jwcph/117825081700556241) · Mastodon（联邦宇宙） · 2026/12/21 23:47:47
-- [Anthropic's shares fall as much as 11%, the biggest intraday drop since November 24, as it joins the Nasdaq 100 Index, following a six-day rally for the stock (Ryan Vlastelica/Bloomberg)](https://www.techmeme.com/261221/p26) · Techmeme · 2026/12/21 23:45:12
-- [Longsys Launches Pluggable LPDDR5/5X Memory for Edge AI Devices](https://www.unite.ai/longsys-launches-pluggable-lpddr5-5x-memory-for-edge-ai-devices) · Unite.AI · 2026/12/21 23:45:02
-- [Newer AI Models Still Invent Fake Software for Criminals to Exploit](https://www.unite.ai/newer-ai-models-still-invent-fake-software-for-criminals-to-exploit) · Unite.AI · 2026/12/21 23:37:49
-- [[OpenAI] 用 astra 做浏览器自动化真好呀，基本不出错](https://www.v2ex.com/t/1266460) · V2EX · AI 讨论 · 2026/12/21 23:37:32
-- [# Fediverse POSTs on Fediverse ( 2026-12-21 ) https:// mnmm.top/hj5 [Tips are appreciated.] https:// mnmm.top/tip...](https://mammut.cyou/@altarf/117825035465978745) · Mastodon（联邦宇宙） · 2026/12/21 23:36:02
-- [Number of posts on #Fediverse ( 2026-12-21 ) 1 : #Bluesky 2 : #Threads 42 : Pinky.st #Misskey 11 : mammut.cyou #mastodon 0 : Others...](https://pinky.st/notes/av103il1mazn0wu8) · Mastodon（联邦宇宙） · 2026/12/21 23:35:23
-- [Looking In The Mirror I’ve been saying this for the entire segment of our lives quarreling over Artificial Intelligence but Elizabeth...](https://warnercrocker.com/2026/12/21/looking-in-the-mirror) · Mastodon（联邦宇宙） · 2026/12/21 23:34:49
-- [Because it wouldn't be capitalism if you could sell to just anybody... Senate unanimously passes bill to curb AI chip exports amid China...](https://toot.majorshouse.com/@majorlinux/117825014727251123) · Mastodon（联邦宇宙） · 2026/12/21 23:30:46
-- [Amsterdam-based Desert Ant Labs, which builds compact on-device AI models for phones, laptops, and robotics, raised a €21M seed led by Plural and Relentless (Jeremy Kahn/Fortune)](https://www.techmeme.com/261221/p25) · Techmeme · 2026/12/21 23:30:01
-- [NCUA Makes Credit Union AI Projects Eligible for Federal Grants](https://www.unite.ai/ncua-makes-credit-union-ai-projects-eligible-for-federal-grants) · Unite.AI · 2026/12/21 23:28:02
+- [This is interesting coming from an AI booster. TL;DR any asshole can spend $20 on tokens to shit up your project so have to shut down PRs....](https://friendica.myportal.social/display/e65e1095-846b-2975-e492-7e5633006095) · Mastodon（联邦宇宙） · 2026/12/22 02:54:28
+- [Our (both my wife Chris and I had books stolen for AI) first payments from the Anthropic AI lawsuit settlement hit the bank today. It's...](https://mastodon.social/@jstevenyork/117825797458327759) · Mastodon（联邦宇宙） · 2026/12/22 02:49:49
+- [The Rise and Fall of the Nudger in the AI Village](https://www.lesswrong.com/posts/fQZnxtdSoPGfSdN6w/the-rise-and-fall-of-the-nudger-in-the-ai-village) · LessWrong · 2026/12/22 02:49:45
+- [OpenAI готовит хурму для постоянных подписчиков ChatGPT В недрах ChatGPT обнаружена некая программа лояльности под кодовым названием...](https://mastodon.ml/@ashed/117825780054288733) · Mastodon（联邦宇宙） · 2026/12/22 02:45:23
+- [# anthropic stock drops on report of an under-construction data center collapsing. The builder has completed 1% of its committed data...](https://beige.party/@CheapPontoon/117825755691493172) · Mastodon（联邦宇宙） · 2026/12/22 02:39:12
+- [Americans voted against data centers. They're getting them ANYWAY. U.S. data centers can already draw 65 GIGAWATTS, six and a half New...](https://mastodon.social/@cbarbermd/117825748991641355) · Mastodon（联邦宇宙） · 2026/12/22 02:37:29
+- [I've compiled my articles, books, videos, syllabi, literature reviews, and other resources about learning to continue thinking critically...](https://mastodon.social/@hrheingold/117825747608785311) · Mastodon（联邦宇宙） · 2026/12/22 02:37:08
+- [Liquid AI Releases DFlash2 Drafters for 4-Bit LFM3 on Edge Devices](https://www.unite.ai/liquid-ai-releases-dflash2-drafters-for-4-bit-lfm3-on-edge-devices) · Unite.AI · 2026/12/22 02:32:03
+- [Anthropic Says High Claude Test Scores Cannot Rule Out Misalignment](https://www.unite.ai/anthropic-says-high-claude-test-scores-cannot-rule-out-misalignment) · Unite.AI · 2026/12/22 02:29:03
+- [Doordat overheden jarenlang in de val van snelle Big Tech jongens getrapt zijn https:// eenvandaag.avrotros.nl/doe-mee...](https://mastodon.social/@Matthijs85/117825712742636489) · Mastodon（联邦宇宙） · 2026/12/22 02:28:16
+- [AI training data startup Micro1 agrees to acquire AI coding startup OpenHands for $100M+, paid mostly in stock that values Micro1 at $8B (Business Insider)](https://www.techmeme.com/261221/p33) · Techmeme · 2026/12/22 02:25:01
+- [Meta ryhtyy käyttämään Muse -tekoälyavustajan kanssa käytyjä keskustelujasi mainonnan kohdentamiseen Metan palveluissa Käytännössä Musen...](https://mementomori.social/@afterdawn/117825699700352238) · Mastodon（联邦宇宙） · 2026/12/22 02:24:57
+- [I wrote code 30-40+ years ago to do things equiv to that (and in BASIC, C, etc.) not hard not impressive would never make front page of...](https://social.vivaldi.net/@synlogic4242/117825688508828443) · Mastodon（联邦宇宙） · 2026/12/22 02:22:07
+- [Always Communist China causing problems in America and never corrupt captialist... funny that. # TomCotton # AI # LLM # China # Anthropic...](https://partyon.xyz/@nullagent/117825676631306289) · Mastodon（联邦宇宙） · 2026/12/22 02:19:05
+- [Apkudo Secures $105M Financing to Expand AI and Device Passport Platform](https://www.unite.ai/apkudo-secures-105m-financing-to-expand-ai-and-device-passport-platform) · Unite.AI · 2026/12/22 02:18:04
+- [Anthropic Adds Multi-Agent Oversight Rules to Claude’s Constitution](https://www.unite.ai/anthropic-adds-multi-agent-oversight-rules-to-claudes-constitution) · Unite.AI · 2026/12/22 02:16:03
+- [[推广] [台灣站長不跑路] 評論送 5 刀，不降智 GPT 6.3，高穩定 Claude 中轉，1 元=1 刀](https://www.v2ex.com/t/1266472) · V2EX · AI 讨论 · 2026/12/22 02:13:58
+- [Another AI employee leaves Google over frontier pacing concerns](https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns) · TechCrunch AI · 2026/12/22 02:13:37
+- [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2) · Hugging Face 博客 · 2026/12/22 02:12:39
+- [OpenAI wants partners for GPT-Ada, a powerful unreleased AI model](https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model) · TechCrunch AI · 2026/12/22 02:05:35
+- [Anthropic details Claude's alignment training and evals, including filtering AI misalignment examples from pretraining data and rewarding safe behavior in RL (Anthropic)](https://www.techmeme.com/261221/p32) · Techmeme · 2026/12/22 02:05:00
+- [A social net with a shrinking audience is now 1/2 of a # NuclearFusion co— & the price tag on that combo collapsed before the p/w was even...](https://toad.social/@KimPerales/117825602553480858) · Mastodon（联邦宇宙） · 2026/12/22 02:00:15
+- [Most interesting exchange re:FOSS which gets at what I used to call "FOSS has failed". https:// floss.social/@doctormo/1178205 50128903941...](https://social.coop/@smallcircles/117825601511445976) · Mastodon（联邦宇宙） · 2026/12/22 01:59:59
+- [Proton Launches AI Translator and API With No Training on User Data](https://www.unite.ai/proton-launches-ai-translator-and-api-with-no-training-on-user-data) · Unite.AI · 2026/12/22 01:56:03
 
 ## 热度榜
 
 | 热度 | 标题 | 来源 | 时间 |
 | ---: | --- | --- | --- |
 | 205 | [affaan-m/ECC · 今日 +630 ⭐](https://github.com/affaan-m/ECC) | GitHub 每日趋势 | - |
-| 205 | [sickn33/agentic-awesome-skills · 今日 +752 ⭐](https://github.com/sickn33/agentic-awesome-skills) | GitHub 每日趋势 | - |
-| 205 | [0x4m4/hexstrike-ai · 今日 +632 ⭐](https://github.com/0x4m4/hexstrike-ai) | GitHub 每日趋势 | - |
+| 196 | [MengTo/Skills · 今日 +550 ⭐](https://github.com/MengTo/Skills) | GitHub 每日趋势 | - |
 | 195 | [louiesantiago/landing-page-macos-kit · 361 stars](https://github.com/louiesantiago/landing-page-macos-kit) | GitHub 新仓库 | 2026/12/21 18:47:29 |
 | 195 | [deepseek-ai/3FS · 今日 +482 ⭐](https://github.com/deepseek-ai/3FS) | GitHub 每日趋势 | - |
-| 195 | [MengTo/Skills · 今日 +462 ⭐](https://github.com/MengTo/Skills) | GitHub 每日趋势 | - |
 | 195 | [rolandglass79/threejs-shaders-kit · 272 stars](https://github.com/rolandglass79/threejs-shaders-kit) | GitHub 新仓库 | 2026/12/21 17:30:46 |
-| 195 | [HiveForensics-AI/knolo-core · 今日 +471 ⭐](https://github.com/HiveForensics-AI/knolo-core) | GitHub 每日趋势 | - |
 | 194 | [1jehuang/jcode · 今日 +454 ⭐](https://github.com/1jehuang/jcode) | GitHub 每日趋势 | - |
+| 193 | [deepseek-ai/deepseek-harness 涨 391 星](https://github.com/deepseek-ai/deepseek-harness) | GitHub 涨星榜 | 2026/12/22 02:54:32 |
 | 193 | [scree5909/openapi-rest-design-kit · 361 stars](https://github.com/scree5909/openapi-rest-design-kit) | GitHub 新仓库 | 2026/12/21 17:45:40 |
+| 193 | [mullen48/bun-hono-kit · 361 stars](https://github.com/mullen48/bun-hono-kit) | GitHub 新仓库 | 2026/12/21 17:21:31 |
+| 191 | [ollama/ollama 涨 120 星](https://github.com/ollama/ollama) | GitHub 涨星榜 | 2026/12/20 14:59:09 |
 
 ## 数据源健康度
 
@@ -54,62 +54,62 @@
 | arXiv 相邻领域 | 正常 | 200 | 20 | 3.2s | 见每条 item 的 evidence.url |
 | Hugging Face 每日论文 | 正常 | 200 | 40 | 0.1s | 见每条 item 的 evidence.url |
 | Hugging Face 热门模型 / 数据集 / Space | 正常 | 200 | 55 | 0.1s | 见每条 item 的 evidence.url |
-| GitHub · 新仓库 / 涨星 / Releases | 正常 | 200 | 50 | 16.5s | 见每条 item 的 evidence.url |
-| GitHub 每日趋势 | 正常 | 200 | 12 | 0.1s | 见每条 item 的 evidence.url |
+| GitHub · 新仓库 / 涨星 / Releases | 正常 | 200 | 46 | 14.7s | 见每条 item 的 evidence.url |
+| GitHub 每日趋势 | 正常 | 200 | 11 | 1s | 见每条 item 的 evidence.url |
 | DSH 插件索引 | 正常 | 200 | 0 | 0.5s | 见每条 item 的 evidence.url |
 | OpenRouter 模型目录 | 正常 | 200 | 0 | 0.1s | 见每条 item 的 evidence.url |
-| Hacker News · AI 热帖 | 正常 | 200 | 58 | 4.4s | 见每条 item 的 evidence.url |
-| Hacker News · Show HN | 正常 | 200 | 20 | 0.6s | 见每条 item 的 evidence.url |
+| Hacker News · AI 热帖 | 正常 | 200 | 58 | 3.9s | 见每条 item 的 evidence.url |
+| Hacker News · Show HN | 正常 | 200 | 20 | 0.3s | 见每条 item 的 evidence.url |
 | Lobsters | 正常 | 200 | 1 | 0.3s | 见每条 item 的 evidence.url |
-| AI 视频频道 | 正常 | 200 | 15 | 0s | 见每条 item 的 evidence.url |
+| AI 视频频道 | 正常 | 200 | 15 | 0.1s | 见每条 item 的 evidence.url |
 | AI 安全情报 | 正常 | 200 | 14 | 0.2s | 见每条 item 的 evidence.url |
-| 中文技术社区 | 正常 | 200 | 30 | 5.9s | 见每条 item 的 evidence.url |
-| Anthropic 官方新闻 | 正常 | 200 | 12 | 2.6s | 见每条 item 的 evidence.url |
+| 中文技术社区 | 正常 | 200 | 22 | 3.2s | 见每条 item 的 evidence.url |
+| Anthropic 官方新闻 | 正常 | 200 | 12 | 1.2s | 见每条 item 的 evidence.url |
 | Bluesky · AI 讨论 | 失败 | - | 0 | 0s |  |
-| Mastodon · AI 话题 | 正常 | 200 | 18 | 8.5s | 见每条 item 的 evidence.url |
+| Mastodon · AI 话题 | 正常 | 200 | 19 | 6.3s | 见每条 item 的 evidence.url |
 | Reddit · AI 版块 | 失败 | - | 0 | 0s |  |
-| 量子位 | 正常 | 200 | 10 | 5.3s | 见每条 item 的 evidence.url |
-| 36氪 | 正常 | 200 | 0 | 1.9s | 见每条 item 的 evidence.url |
+| 量子位 | 正常 | 200 | 10 | 2.7s | 见每条 item 的 evidence.url |
+| 36氪 | 正常 | 200 | 0 | 1s | 见每条 item 的 evidence.url |
 | IT之家 | 正常 | 200 | 12 | 0.4s | 见每条 item 的 evidence.url |
-| 雷峰网 | 正常 | 200 | 12 | 3.6s | 见每条 item 的 evidence.url |
-| 极客公园 | 失败 | - | 0 | 4s | HTTP 403 |
+| 雷峰网 | 正常 | 200 | 12 | 12.8s | 见每条 item 的 evidence.url |
+| 极客公园 | 失败 | - | 0 | 1s | HTTP 403 |
 | 爱范儿 | 正常 | 200 | 10 | 1.5s | 见每条 item 的 evidence.url |
-| 钛媒体 | 正常 | 200 | 9 | 3.3s | 见每条 item 的 evidence.url |
+| 钛媒体 | 正常 | 200 | 9 | 2.9s | 见每条 item 的 evidence.url |
 | OpenAI 官方博客 | 正常 | 200 | 12 | 0.1s | 见每条 item 的 evidence.url |
 | Google DeepMind | 正常 | 200 | 10 | 0.2s | 见每条 item 的 evidence.url |
-| Hugging Face 博客 | 正常 | 200 | 10 | 0s | 见每条 item 的 evidence.url |
-| NVIDIA 博客 | 正常 | 200 | 10 | 0.2s | 见每条 item 的 evidence.url |
-| GitHub 博客 | 正常 | 200 | 8 | 0.2s | 见每条 item 的 evidence.url |
+| Hugging Face 博客 | 正常 | 200 | 10 | 0.1s | 见每条 item 的 evidence.url |
+| NVIDIA 博客 | 正常 | 200 | 10 | 0.1s | 见每条 item 的 evidence.url |
+| GitHub 博客 | 正常 | 200 | 8 | 0.1s | 见每条 item 的 evidence.url |
 | Cloudflare 博客 | 正常 | 200 | 8 | 0.1s | 见每条 item 的 evidence.url |
 | The Decoder | 正常 | 200 | 10 | 0.5s | 见每条 item 的 evidence.url |
 | TechCrunch AI | 正常 | 200 | 10 | 0.1s | 见每条 item 的 evidence.url |
-| The Verge AI | 正常 | 200 | 10 | 0.2s | 见每条 item 的 evidence.url |
+| The Verge AI | 正常 | 200 | 10 | 0.1s | 见每条 item 的 evidence.url |
 | WIRED AI | 正常 | 200 | 8 | 0.1s | 见每条 item 的 evidence.url |
 | Ars Technica | 正常 | 200 | 7 | 0.1s | 见每条 item 的 evidence.url |
 | MIT 科技评论 | 正常 | 200 | 6 | 0.1s | 见每条 item 的 evidence.url |
-| Latent Space | 正常 | 200 | 8 | 0.5s | 见每条 item 的 evidence.url |
+| Latent Space | 正常 | 200 | 8 | 0.2s | 见每条 item 的 evidence.url |
 | Simon Willison | 正常 | 200 | 8 | 0.1s | 见每条 item 的 evidence.url |
 | BAIR 伯克利 | 正常 | 200 | 6 | 0.5s | 见每条 item 的 evidence.url |
 | ScienceDaily AI | 正常 | 200 | 8 | 0.3s | 见每条 item 的 evidence.url |
 | Google AI 博客 | 正常 | 200 | 10 | 0.1s | 见每条 item 的 evidence.url |
-| Qwen 官方博客 | 正常 | 200 | 8 | 0.1s | 见每条 item 的 evidence.url |
-| 微软研究院 | 正常 | 200 | 8 | 0.5s | 见每条 item 的 evidence.url |
-| Apple 机器学习 | 正常 | 200 | 8 | 0.1s | 见每条 item 的 evidence.url |
-| AWS 机器学习 | 正常 | 200 | 10 | 0.1s | 见每条 item 的 evidence.url |
-| AI News (smol.ai) | 正常 | 200 | 8 | 0.4s | 见每条 item 的 evidence.url |
-| Interconnects | 正常 | 200 | 6 | 0.2s | 见每条 item 的 evidence.url |
+| Qwen 官方博客 | 正常 | 200 | 8 | 0s | 见每条 item 的 evidence.url |
+| 微软研究院 | 正常 | 200 | 8 | 0.3s | 见每条 item 的 evidence.url |
+| Apple 机器学习 | 正常 | 200 | 8 | 0.2s | 见每条 item 的 evidence.url |
+| AWS 机器学习 | 正常 | 200 | 10 | 0.2s | 见每条 item 的 evidence.url |
+| AI News (smol.ai) | 正常 | 200 | 8 | 0.3s | 见每条 item 的 evidence.url |
+| Interconnects | 正常 | 200 | 6 | 0.1s | 见每条 item 的 evidence.url |
 | One Useful Thing | 正常 | 200 | 6 | 0.2s | 见每条 item 的 evidence.url |
 | Ahead of AI | 正常 | 200 | 6 | 0.2s | 见每条 item 的 evidence.url |
-| The Gradient | 正常 | 200 | 6 | 0.8s | 见每条 item 的 evidence.url |
-| Techmeme | 正常 | 200 | 10 | 0.6s | 见每条 item 的 evidence.url |
+| The Gradient | 正常 | 200 | 6 | 1.4s | 见每条 item 的 evidence.url |
+| Techmeme | 正常 | 200 | 10 | 0.5s | 见每条 item 的 evidence.url |
 | Alignment Forum | 正常 | 200 | 8 | 0.3s | 见每条 item 的 evidence.url |
-| LessWrong | 正常 | 200 | 8 | 0.4s | 见每条 item 的 evidence.url |
+| LessWrong | 正常 | 200 | 8 | 0.2s | 见每条 item 的 evidence.url |
 | MarkTechPost | 正常 | 200 | 10 | 0.1s | 见每条 item 的 evidence.url |
 | Synced Review | 正常 | 200 | 10 | 0.1s | 见每条 item 的 evidence.url |
 | AI Business | 正常 | 200 | 12 | 0.4s | 见每条 item 的 evidence.url |
-| IEEE Spectrum · AI | 正常 | 200 | 10 | 0.2s | 见每条 item 的 evidence.url |
-| Unite.AI | 正常 | 200 | 10 | 0.2s | 见每条 item 的 evidence.url |
-| Together AI 博客 | 正常 | 200 | 8 | 0.2s | 见每条 item 的 evidence.url |
+| IEEE Spectrum · AI | 正常 | 200 | 10 | 0.4s | 见每条 item 的 evidence.url |
+| Unite.AI | 正常 | 200 | 10 | 0.1s | 见每条 item 的 evidence.url |
+| Together AI 博客 | 正常 | 200 | 8 | 0.1s | 见每条 item 的 evidence.url |
 | Product Hunt | 正常 | 200 | 10 | 0.1s | 见每条 item 的 evidence.url |
 
 > 每条条目都带 `evidence` 字段（抓取端点、抓取时间、HTTP 状态、在响应里的定位），机器可读版本见 `data/feed.json`。
