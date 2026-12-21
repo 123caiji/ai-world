@@ -40,14 +40,14 @@
 | 订阅（RSS 2.0，热度前 40 条） | [`feed.xml`](https://123caiji.github.io/ai-world/feed.xml) |
 
 <!-- RADAR:START -->
-**最近一次采集**：2026/12/21 10:20:29 · 库内 900 条 · 本轮新增 585 条 · 数据源 58/59 正常（另有 2 个待配置凭据）
+**最近一次采集**：2026/12/21 13:06:50 · 库内 900 条 · 本轮新增 588 条 · 数据源 58/59 正常（另有 2 个待配置凭据）
 
 | 热度 | 条目 | 来源 |
 | ---: | --- | --- |
 | 205 | [sickn33/agentic-awesome-skills · 今日 +613 ⭐](https://github.com/sickn33/agentic-awesome-skills) | GitHub 每日趋势 |
 | 205 | [0x4m4/hexstrike-ai · 今日 +632 ⭐](https://github.com/0x4m4/hexstrike-ai) | GitHub 每日趋势 |
 | 196 | [google-gemini/gemini-skills · 今日 +564 ⭐](https://github.com/google-gemini/gemini-skills) | GitHub 每日趋势 |
-| 192 | [deepseek-ai/deepseek-harness 涨 353 星](https://github.com/deepseek-ai/deepseek-harness) | GitHub 涨星榜 |
+| 191 | [deepseek-ai/deepseek-harness 涨 332 星](https://github.com/deepseek-ai/deepseek-harness) | GitHub 涨星榜 |
 | 191 | [ollama/ollama 涨 120 星](https://github.com/ollama/ollama) | GitHub 涨星榜 |
 | 191 | [HiveForensics-AI/knolo-core · 今日 +327 ⭐](https://github.com/HiveForensics-AI/knolo-core) | GitHub 每日趋势 |
 <!-- RADAR:END -->
