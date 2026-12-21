@@ -40,16 +40,16 @@
 | 订阅（RSS 2.0，热度前 40 条） | [`feed.xml`](https://123caiji.github.io/ai-world/feed.xml) |
 
 <!-- RADAR:START -->
-**最近一次采集**：2026/12/21 21:23:53 · 库内 900 条 · 本轮新增 601 条 · 数据源 58/59 正常（另有 2 个待配置凭据）
+**最近一次采集**：2026/12/22 00:09:30 · 库内 900 条 · 本轮新增 606 条 · 数据源 58/59 正常（另有 2 个待配置凭据）
 
 | 热度 | 条目 | 来源 |
 | ---: | --- | --- |
 | 205 | [affaan-m/ECC · 今日 +630 ⭐](https://github.com/affaan-m/ECC) | GitHub 每日趋势 |
 | 205 | [sickn33/agentic-awesome-skills · 今日 +752 ⭐](https://github.com/sickn33/agentic-awesome-skills) | GitHub 每日趋势 |
 | 205 | [0x4m4/hexstrike-ai · 今日 +632 ⭐](https://github.com/0x4m4/hexstrike-ai) | GitHub 每日趋势 |
-| 204 | [falconer1340/vector-search-rag-kit · 272 stars](https://github.com/falconer1340/vector-search-rag-kit) | GitHub 新仓库 |
-| 197 | [journald85/agent-browser-kit · 270 stars](https://github.com/journald85/agent-browser-kit) | GitHub 新仓库 |
-| 197 | [embersocket/docs-ai-kit · 270 stars](https://github.com/embersocket/docs-ai-kit) | GitHub 新仓库 |
+| 195 | [louiesantiago/landing-page-macos-kit · 361 stars](https://github.com/louiesantiago/landing-page-macos-kit) | GitHub 新仓库 |
+| 195 | [deepseek-ai/3FS · 今日 +482 ⭐](https://github.com/deepseek-ai/3FS) | GitHub 每日趋势 |
+| 195 | [MengTo/Skills · 今日 +462 ⭐](https://github.com/MengTo/Skills) | GitHub 每日趋势 |
 <!-- RADAR:END -->
 
 ## 一条情报长什么样
