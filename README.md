@@ -40,16 +40,16 @@
 | 订阅（RSS 2.0，热度前 40 条） | [`feed.xml`](https://123caiji.github.io/ai-world/feed.xml) |
 
 <!-- RADAR:START -->
-**最近一次采集**：2026/12/22 02:55:06 · 库内 900 条 · 本轮新增 584 条 · 数据源 58/59 正常（另有 2 个待配置凭据）
+**最近一次采集**：2026/12/22 05:41:19 · 库内 900 条 · 本轮新增 597 条 · 数据源 58/59 正常（另有 2 个待配置凭据）
 
 | 热度 | 条目 | 来源 |
 | ---: | --- | --- |
-| 205 | [affaan-m/ECC · 今日 +630 ⭐](https://github.com/affaan-m/ECC) | GitHub 每日趋势 |
+| 207 | [HiveForensics-AI/knolo-core · 今日 +471 ⭐](https://github.com/HiveForensics-AI/knolo-core) | GitHub 每日趋势 |
+| 205 | [affaan-m/ECC · 今日 +605 ⭐](https://github.com/affaan-m/ECC) | GitHub 每日趋势 |
 | 196 | [MengTo/Skills · 今日 +550 ⭐](https://github.com/MengTo/Skills) | GitHub 每日趋势 |
 | 195 | [louiesantiago/landing-page-macos-kit · 361 stars](https://github.com/louiesantiago/landing-page-macos-kit) | GitHub 新仓库 |
 | 195 | [deepseek-ai/3FS · 今日 +482 ⭐](https://github.com/deepseek-ai/3FS) | GitHub 每日趋势 |
 | 195 | [rolandglass79/threejs-shaders-kit · 272 stars](https://github.com/rolandglass79/threejs-shaders-kit) | GitHub 新仓库 |
-| 194 | [1jehuang/jcode · 今日 +454 ⭐](https://github.com/1jehuang/jcode) | GitHub 每日趋势 |
 <!-- RADAR:END -->
 
 ## 一条情报长什么样
