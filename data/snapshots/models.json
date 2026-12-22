@@ -7,9 +7,17 @@
     "created": 1797877359,
     "name": "Anthropic: Claude Opus 5.6"
   },
+  "anthropic/claude-opus-5.6:batch": {
+    "created": 1797877359,
+    "name": "Anthropic: Claude Opus 5.6 (batch)"
+  },
   "anthropic/claude-sonnet-5.6": {
     "created": 1797877358,
     "name": "Anthropic: Claude Sonnet 5.6"
+  },
+  "anthropic/claude-sonnet-5.6:batch": {
+    "created": 1797877358,
+    "name": "Anthropic: Claude Sonnet 5.6 (batch)"
   },
   "subquadratic/subq-savant-1.5": {
     "created": 1797869677,
@@ -59,9 +67,9 @@
     "created": 1797368414,
     "name": "MagicPath: Juice 1"
   },
-  "scaledown/toolcall-fast:free": {
+  "scaledown/toolcall-fast": {
     "created": 1797356898,
-    "name": "ScaleDown: Toolcall Fast (free)"
+    "name": "ScaleDown: Toolcall Fast"
   },
   "deepseek/deepseek-v4.1-flash-1214": {
     "created": 1797250980,
@@ -858,10 +866,6 @@
   "anthropic/claude-opus-5:batch": {
     "created": 1784912544,
     "name": "Anthropic: Claude Opus 5 (batch)"
-  },
-  "inclusionai/ling-3.0-flash": {
-    "created": 1784818580,
-    "name": "inclusionAI: Ling 3.0 Flash"
   },
   "google/gemini-3.6-flash": {
     "created": 1784646733,

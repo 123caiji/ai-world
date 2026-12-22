@@ -1,32 +1,32 @@
 {
-  "generatedAt": "2026-12-22T17:02:55.419Z",
-  "total": 8961,
+  "generatedAt": "2026-12-22T19:49:21.632Z",
+  "total": 8906,
   "newCount": 0,
   "firstRun": false,
   "categories": [
     {
       "name": "ui",
-      "count": 1659
+      "count": 1646
     },
     {
       "name": "tools",
-      "count": 1436
+      "count": 1431
     },
     {
       "name": "session",
-      "count": 721
+      "count": 714
     },
     {
       "name": "workflow",
-      "count": 641
+      "count": 638
     },
     {
       "name": "dev",
-      "count": 518
+      "count": 515
     },
     {
       "name": "model",
-      "count": 471
+      "count": 468
     },
     {
       "name": "usage",
@@ -34,19 +34,19 @@
     },
     {
       "name": "memory",
-      "count": 386
+      "count": 384
     },
     {
       "name": "skill",
-      "count": 279
+      "count": 276
     },
     {
       "name": "theme",
-      "count": 275
+      "count": 274
     },
     {
       "name": "remote",
-      "count": 274
+      "count": 271
     },
     {
       "name": "fun",
@@ -58,10 +58,20 @@
     },
     {
       "name": "security",
-      "count": 234
+      "count": 233
     }
   ],
   "recent": [
+    {
+      "name": "dsh-screenkit",
+      "title": "MarcoHoo/dsh-screenkit",
+      "url": "https://awesome-dsh-plugin.com/p/MarcoHoo/dsh-screenkit/",
+      "repo": "https://github.com/MarcoHoo/dsh-screenkit",
+      "category": "tools",
+      "description": "在 Windows 10/11 x64 上用 DSH 配置的模型划词翻译，标注截图并置顶贴图，或将选区录制为 MP4 视频或 GIF 动图。连续按 Alt+W 可从新到旧逐张找回本地历史截图。",
+      "version": "1.3.4",
+      "publishedAt": "2026-12-22T12:27:46.000Z"
+    },
     {
       "name": "dsh-sr-ledger",
       "title": "PerryLink/dsh-sr-ledger",
@@ -391,16 +401,6 @@
       "description": "在桌面版顶部菜单栏加「刷新 / 重启」按钮。重启交给独立后台进程：关闭应用壳、等端口释放、清理膨胀的认证 Cookie、再重新拉起应用，全程无可见窗口、不弹恢复对话框。仅支持 Windows 桌面版。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。",
       "version": "1.17.0",
       "publishedAt": "2026-12-22T02:12:57.000Z"
-    },
-    {
-      "name": "dsh-screenkit",
-      "title": "MarcoHoo/dsh-screenkit",
-      "url": "https://awesome-dsh-plugin.com/p/MarcoHoo/dsh-screenkit/",
-      "repo": "https://github.com/MarcoHoo/dsh-screenkit",
-      "category": "tools",
-      "description": "在 Windows 10/11 x64 上用 DSH 配置的模型划词翻译，标注截图并置顶贴图，或将选区录制为 MP4 视频或 GIF 动图。连续按 Alt+W 可从新到旧逐张找回本地历史截图。",
-      "version": "1.3.2",
-      "publishedAt": "2026-12-22T02:11:29.000Z"
     },
     {
       "name": "@gnanesh/dsh-duet",
