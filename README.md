@@ -40,13 +40,13 @@
 | 订阅（RSS 2.0，热度前 40 条） | [`feed.xml`](https://123caiji.github.io/ai-world/feed.xml) |
 
 <!-- RADAR:START -->
-**最近一次采集**：2026/12/24 01:55:23 · 库内 900 条 · 本轮新增 526 条 · 数据源 58/59 正常（另有 2 个待配置凭据）
+**最近一次采集**：2026/12/24 04:40:56 · 库内 900 条 · 本轮新增 487 条 · 数据源 58/59 正常（另有 2 个待配置凭据）
 
 | 热度 | 条目 | 来源 |
 | ---: | --- | --- |
 | 196 | [MengTo/Skills · 今日 +571 ⭐](https://github.com/MengTo/Skills) | GitHub 每日趋势 |
 | 195 | [deepseek-ai/3FS · 今日 +494 ⭐](https://github.com/deepseek-ai/3FS) | GitHub 每日趋势 |
-| 194 | [deepseek-ai/deepseek-harness 涨 437 星](https://github.com/deepseek-ai/deepseek-harness) | GitHub 涨星榜 |
+| 194 | [deepseek-ai/deepseek-harness 涨 439 星](https://github.com/deepseek-ai/deepseek-harness) | GitHub 涨星榜 |
 | 189 | [1jehuang/jcode · 今日 +269 ⭐](https://github.com/1jehuang/jcode) | GitHub 每日趋势 |
 | 178 | [HKUDS/Vibe-Trading · 今日 +744 ⭐](https://github.com/HKUDS/Vibe-Trading) | GitHub 每日趋势 |
 | 178 | [earendil-works/pi · 今日 +534 ⭐](https://github.com/earendil-works/pi) | GitHub 每日趋势 |

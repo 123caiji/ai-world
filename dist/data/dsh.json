@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-23T17:55:06.693Z",
-  "total": 8980,
-  "newCount": 1,
+  "generatedAt": "2026-12-23T20:40:42.291Z",
+  "total": 8979,
+  "newCount": 0,
   "firstRun": false,
   "categories": [
     {
@@ -10,7 +10,7 @@
     },
     {
       "name": "tools",
-      "count": 1440
+      "count": 1439
     },
     {
       "name": "session",
@@ -63,6 +63,16 @@
   ],
   "recent": [
     {
+      "name": "deepseek-flow",
+      "title": "kanghelyu/dsh-deepseek-flow",
+      "url": "https://awesome-dsh-plugin.com/p/kanghelyu/dsh-deepseek-flow/",
+      "repo": "https://github.com/kanghelyu/dsh-deepseek-flow",
+      "category": "workflow",
+      "description": "DeepSeek Harness 的可视化 Markdown 工作流编辑器：Markdown 直接驱动执行，自动创建带路由门、基准门的真正 DSF-* Skill，支持实时步骤追踪（含滚轮缩放与运行中步骤自动聚焦）、内置 RSI——一次跑完并为下一轮准备候选，效果更好自动晋升、否则自动回滚，以及版本历史、JSON…",
+      "version": "0.11.4",
+      "publishedAt": "2026-12-23T07:55:10.000Z"
+    },
+    {
       "name": "dsh-onboard-sync",
       "title": "kanghelyu/dsh-onboard-sync",
       "url": "https://awesome-dsh-plugin.com/p/kanghelyu/dsh-onboard-sync/",
@@ -71,6 +81,26 @@
       "description": "把团队开发流程与踩坑守则放在同一个 GitHub 仓库共享，自动同步为 DeepSeek Harness 中可预览、可按场景注入的上下文，并提供规范创作、PR 审阅、DeepSeek Flow 流程桥、体检、时光机、团队洞察和交付前检查。",
       "version": "10.0.0",
       "publishedAt": "2026-12-23T07:53:09.000Z"
+    },
+    {
+      "name": "dsh-session-split",
+      "title": "lfslang/dsh-session-split",
+      "url": "https://awesome-dsh-plugin.com/p/lfslang/dsh-session-split/",
+      "repo": "https://github.com/lfslang/dsh-session-split",
+      "category": "ui",
+      "description": "将 DSH 会话区域分割为最多 6 列 × 6 行共 36 个实时会话窗格并共用一个输入框，支持聚焦模式、逐格会话切换/新建/重命名、历史进退、关闭窗格和状态提醒。",
+      "version": "0.5.0",
+      "publishedAt": "2026-12-23T06:59:12.000Z"
+    },
+    {
+      "name": "dsh-desktop-remote",
+      "title": "cjb1234567/dsh-desktop-remote",
+      "url": "https://awesome-dsh-plugin.com/p/cjb1234567/dsh-desktop-remote/",
+      "repo": "https://github.com/cjb1234567/dsh-desktop-remote",
+      "category": "remote",
+      "description": "通过可信局域网，从另一台已安装 Harness 的电脑进入远程主机的原生 DeepSeek Harness 界面、工作区与会话，并可操作主机上的 CodeX 与 ACP Agent 工作区；支持连接 URL 导入、Noise IK 业务流量加密、受限文件传输与 Host 本地控制的终端。 插件 0.3.x 要求…",
+      "version": "0.3.2",
+      "publishedAt": "2026-12-23T06:03:46.000Z"
     },
     {
       "name": "dsh-message-gateway",
@@ -431,36 +461,6 @@
       "description": "清理垃圾与对话残留：把每个会话里 write/edit 写过的路径和 DSH 溢出文件，与会话日志、磁盘、git 三方对账，一周内没被工具再用过的文件分「无脑删」「需要你判断」两档，一键清理或逐项勾选，文件只移入回收站、可整批恢复。用来清理对话垃圾与残留、清理缓存与临时文件，释放磁盘空间、清理被占用的空间——常被搜作「…",
       "version": "1.9.37",
       "publishedAt": "2026-12-23T01:18:04.000Z"
-    },
-    {
-      "name": "dsh-sundry",
-      "title": "Slammingbang/dsh-sundry",
-      "url": "https://awesome-dsh-plugin.com/p/Slammingbang/dsh-sundry/",
-      "repo": "https://github.com/Slammingbang/dsh-sundry",
-      "category": "dev",
-      "description": "日常 DSH 小改动合集：实验性终端保活，桌面「工具」菜单（刷新/重启 DSH/查看当前版本更新内容），原生文件标签页与 dsh-better-sidebar 的「添加到对话」@引用，以及设置页插件更新（优先 npm/GitHub，dshmarket 兜底）。",
-      "version": "1.6.2",
-      "publishedAt": "2026-12-23T01:13:19.000Z"
-    },
-    {
-      "name": "dsh-geo-map",
-      "title": "gischina2/dsh-geo-map",
-      "url": "https://awesome-dsh-plugin.com/p/gischina2/dsh-geo-map/",
-      "repo": "https://github.com/gischina2/dsh-geo-map",
-      "category": "ui",
-      "description": "在 DeepSeek Harness 右侧边栏提供地图面板，基于 ArcGIS Maps SDK 离线渲染 13 类空间数据（矢量、栅格与 ArcGIS 服务），支持文件上传与拖拽、工作区选择、URL、粘贴图层 JSON 四种入口，图层管理（绘制顺序、数据源分组、重命名、显隐、样式、透明度、定位、刷新）、属性弹窗、Ge…",
-      "version": "0.8.0",
-      "publishedAt": "2026-12-23T01:08:17.000Z"
-    },
-    {
-      "name": "dsh-arcgis-services-viewer",
-      "title": "wenyuan12345/dsh-arcgis-services-viewer",
-      "url": "https://awesome-dsh-plugin.com/p/wenyuan12345/dsh-arcgis-services-viewer/",
-      "repo": "https://github.com/wenyuan12345/dsh-arcgis-services-viewer",
-      "category": "ui",
-      "description": "在 DSH 右侧栏添加 ArcGIS 地图工作台，支持多视图、Portal 与 ArcGIS 服务加载、Agent 驱动图层样式、只读 Web Map/Web Scene 以及 PNG/JPG/PDF 快速出图。注：注册了未接入 DSH 路由准入的 HTTP 路由。",
-      "version": "0.18.4",
-      "publishedAt": "2026-12-23T01:05:03.000Z"
     }
   ]
 }
