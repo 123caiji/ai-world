@@ -40,15 +40,15 @@
 | 订阅（RSS 2.0，热度前 40 条） | [`feed.xml`](https://123caiji.github.io/ai-world/feed.xml) |
 
 <!-- RADAR:START -->
-**最近一次采集**：2026/12/23 09:21:16 · 库内 900 条 · 本轮新增 505 条 · 数据源 57/59 正常（另有 2 个待配置凭据）
+**最近一次采集**：2026/12/23 12:07:04 · 库内 900 条 · 本轮新增 551 条 · 数据源 58/59 正常（另有 2 个待配置凭据）
 
 | 热度 | 条目 | 来源 |
 | ---: | --- | --- |
-| 208 | [deepseek-ai/3FS · 今日 +568 ⭐](https://github.com/deepseek-ai/3FS) | GitHub 每日趋势 |
-| 208 | [MengTo/Skills · 今日 +920 ⭐](https://github.com/MengTo/Skills) | GitHub 每日趋势 |
 | 205 | [sickn33/agentic-awesome-skills · 今日 +828 ⭐](https://github.com/sickn33/agentic-awesome-skills) | GitHub 每日趋势 |
+| 196 | [deepseek-ai/3FS · 今日 +568 ⭐](https://github.com/deepseek-ai/3FS) | GitHub 每日趋势 |
+| 196 | [MengTo/Skills · 今日 +920 ⭐](https://github.com/MengTo/Skills) | GitHub 每日趋势 |
 | 195 | [HiveForensics-AI/knolo-core · 今日 +471 ⭐](https://github.com/HiveForensics-AI/knolo-core) | GitHub 每日趋势 |
-| 194 | [deepseek-ai/deepseek-harness 涨 413 星](https://github.com/deepseek-ai/deepseek-harness) | GitHub 涨星榜 |
+| 194 | [deepseek-ai/deepseek-harness 涨 438 星](https://github.com/deepseek-ai/deepseek-harness) | GitHub 涨星榜 |
 | 192 | [1jehuang/jcode · 今日 +338 ⭐](https://github.com/1jehuang/jcode) | GitHub 每日趋势 |
 <!-- RADAR:END -->
 
