@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T20:40:42.291Z",
+  "generatedAt": "2026-12-23T23:26:14.024Z",
   "total": 8979,
   "newCount": 0,
   "firstRun": false,
@@ -91,16 +91,6 @@
       "description": "将 DSH 会话区域分割为最多 6 列 × 6 行共 36 个实时会话窗格并共用一个输入框，支持聚焦模式、逐格会话切换/新建/重命名、历史进退、关闭窗格和状态提醒。",
       "version": "0.5.0",
       "publishedAt": "2026-12-23T06:59:12.000Z"
-    },
-    {
-      "name": "dsh-desktop-remote",
-      "title": "cjb1234567/dsh-desktop-remote",
-      "url": "https://awesome-dsh-plugin.com/p/cjb1234567/dsh-desktop-remote/",
-      "repo": "https://github.com/cjb1234567/dsh-desktop-remote",
-      "category": "remote",
-      "description": "通过可信局域网，从另一台已安装 Harness 的电脑进入远程主机的原生 DeepSeek Harness 界面、工作区与会话，并可操作主机上的 CodeX 与 ACP Agent 工作区；支持连接 URL 导入、Noise IK 业务流量加密、受限文件传输与 Host 本地控制的终端。 插件 0.3.x 要求…",
-      "version": "0.3.2",
-      "publishedAt": "2026-12-23T06:03:46.000Z"
     },
     {
       "name": "dsh-message-gateway",
@@ -461,6 +451,16 @@
       "description": "清理垃圾与对话残留：把每个会话里 write/edit 写过的路径和 DSH 溢出文件，与会话日志、磁盘、git 三方对账，一周内没被工具再用过的文件分「无脑删」「需要你判断」两档，一键清理或逐项勾选，文件只移入回收站、可整批恢复。用来清理对话垃圾与残留、清理缓存与临时文件，释放磁盘空间、清理被占用的空间——常被搜作「…",
       "version": "1.9.37",
       "publishedAt": "2026-12-23T01:18:04.000Z"
+    },
+    {
+      "name": "dsh-sundry",
+      "title": "Slammingbang/dsh-sundry",
+      "url": "https://awesome-dsh-plugin.com/p/Slammingbang/dsh-sundry/",
+      "repo": "https://github.com/Slammingbang/dsh-sundry",
+      "category": "dev",
+      "description": "日常 DSH 小改动合集：实验性终端保活，桌面「工具」菜单（刷新/重启 DSH/查看当前版本更新内容），原生文件标签页与 dsh-better-sidebar 的「添加到对话」@引用，以及设置页插件更新（优先 npm/GitHub，dshmarket 兜底）。",
+      "version": "1.6.2",
+      "publishedAt": "2026-12-23T01:13:19.000Z"
     }
   ]
 }
