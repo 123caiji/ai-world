@@ -40,16 +40,16 @@
 | 订阅（RSS 2.0，热度前 40 条） | [`feed.xml`](https://123caiji.github.io/ai-world/feed.xml) |
 
 <!-- RADAR:START -->
-**最近一次采集**：2026/12/24 12:58:15 · 库内 900 条 · 本轮新增 566 条 · 数据源 58/59 正常（另有 2 个待配置凭据）
+**最近一次采集**：2026/12/24 15:44:01 · 库内 900 条 · 本轮新增 612 条 · 数据源 58/59 正常（另有 2 个待配置凭据）
 
 | 热度 | 条目 | 来源 |
 | ---: | --- | --- |
 | 196 | [MengTo/Skills · 今日 +571 ⭐](https://github.com/MengTo/Skills) | GitHub 每日趋势 |
-| 195 | [deepseek-ai/deepseek-harness 涨 464 星](https://github.com/deepseek-ai/deepseek-harness) | GitHub 涨星榜 |
+| 195 | [deepseek-ai/deepseek-harness 涨 504 星](https://github.com/deepseek-ai/deepseek-harness) | GitHub 涨星榜 |
 | 195 | [deepseek-ai/3FS · 今日 +494 ⭐](https://github.com/deepseek-ai/3FS) | GitHub 每日趋势 |
-| 178 | [HKUDS/Vibe-Trading · 今日 +744 ⭐](https://github.com/HKUDS/Vibe-Trading) | GitHub 每日趋势 |
-| 170 | [appwrite/appwrite · 今日 +34 ⭐](https://github.com/appwrite/appwrite) | GitHub 每日趋势 |
-| 169 | [$ANT Exit liquidity secured. The American people should be screaming about the $2T heist taking place in the average persons 401k.... But...](https://partyon.xyz/@nullagent/117831062910194589) | Mastodon（联邦宇宙） |
+| 194 | [bharinosha/deepseek-harness-pojia · 253 stars](https://github.com/bharinosha/deepseek-harness-pojia) | GitHub 新仓库 |
+| 190 | [kalil0321/reverse-api-engineer · 今日 +851 ⭐](https://github.com/kalil0321/reverse-api-engineer) | GitHub 每日趋势 |
+| 190 | [NVIDIA/NOCA · 今日 +2957 ⭐](https://github.com/NVIDIA/NOCA) | GitHub 每日趋势 |
 <!-- RADAR:END -->
 
 ## 一条情报长什么样
