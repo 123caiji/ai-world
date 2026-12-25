@@ -40,16 +40,16 @@
 | 订阅（RSS 2.0，热度前 40 条） | [`feed.xml`](https://123caiji.github.io/ai-world/feed.xml) |
 
 <!-- RADAR:START -->
-**最近一次采集**：2026/12/25 05:33:38 · 库内 900 条 · 本轮新增 509 条 · 数据源 57/59 正常（另有 2 个待配置凭据）
+**最近一次采集**：2026/12/25 08:19:35 · 库内 900 条 · 本轮新增 503 条 · 数据源 56/59 正常（另有 2 个待配置凭据）
 
 | 热度 | 条目 | 来源 |
 | ---: | --- | --- |
-| 196 | [deepseek-ai/deepseek-harness 涨 533 星](https://github.com/deepseek-ai/deepseek-harness) | GitHub 涨星榜 |
-| 178 | [google-gemini/demolab · 今日 +550 ⭐](https://github.com/google-gemini/demolab) | GitHub 每日趋势 |
-| 178 | [stablyai/orca · 今日 +3015 ⭐](https://github.com/stablyai/orca) | GitHub 每日趋势 |
-| 178 | [pingdotgg/t3code · 今日 +1050 ⭐](https://github.com/pingdotgg/t3code) | GitHub 每日趋势 |
-| 178 | [NVIDIA/NOCA · 今日 +1654 ⭐](https://github.com/NVIDIA/NOCA) | GitHub 每日趋势 |
-| 178 | [kalil0321/reverse-api-engineer · 今日 +1391 ⭐](https://github.com/kalil0321/reverse-api-engineer) | GitHub 每日趋势 |
+| 195 | [deepseek-ai/deepseek-harness 涨 493 星](https://github.com/deepseek-ai/deepseek-harness) | GitHub 涨星榜 |
+| 178 | [google-gemini/demolab · 今日 +560 ⭐](https://github.com/google-gemini/demolab) | GitHub 每日趋势 |
+| 178 | [stablyai/orca · 今日 +3035 ⭐](https://github.com/stablyai/orca) | GitHub 每日趋势 |
+| 178 | [pingdotgg/t3code · 今日 +1051 ⭐](https://github.com/pingdotgg/t3code) | GitHub 每日趋势 |
+| 178 | [NVIDIA/NOCA · 今日 +1669 ⭐](https://github.com/NVIDIA/NOCA) | GitHub 每日趋势 |
+| 178 | [kalil0321/reverse-api-engineer · 今日 +986 ⭐](https://github.com/kalil0321/reverse-api-engineer) | GitHub 每日趋势 |
 <!-- RADAR:END -->
 
 ## 一条情报长什么样
