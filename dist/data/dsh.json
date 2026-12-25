@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T16:53:04.087Z",
-  "total": 9140,
+  "generatedAt": "2026-12-25T19:38:38.598Z",
+  "total": 9139,
   "newCount": 0,
   "firstRun": false,
   "categories": [
@@ -42,7 +42,7 @@
     },
     {
       "name": "theme",
-      "count": 283
+      "count": 282
     },
     {
       "name": "remote",
@@ -108,7 +108,7 @@
       "url": "https://awesome-dsh-plugin.com/p/iibyteCoder/dsh-plugins--packages-control-hub/",
       "repo": "https://github.com/iibyteCoder/dsh-plugins",
       "category": "session",
-      "description": "DeepSeek Harness 的 10 个跨会话工具——列出、查看、搜索、创建、修改、归档、恢复会话，以及投递消息、唤醒、等待；每个工具都有独立策略，并在插件详情页提供中文配置台。",
+      "description": "DeepSeek Harness 的 19 个工具：10 个跨会话工具——列出、查看、搜索、创建、修改、归档、恢复会话，以及投递消息、唤醒、等待；9 个工作区管理工具——workspace_list、workspace_create、workspace_rename、workspace_move、workspace_d…",
       "version": "0.2.0",
       "publishedAt": "2026-12-25T02:25:43.000Z"
     },
@@ -188,7 +188,7 @@
       "url": "https://awesome-dsh-plugin.com/p/chen1pengvincent/dsh-archived-manager/",
       "repo": "https://github.com/chen1pengvincent/dsh-archived-manager",
       "category": "session",
-      "description": "检索 DSH 已归档会话、还原到侧边栏，并支持批量清理、可恢复的「最近删除」、可配置的保留期限和彻底删除前预览。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。",
+      "description": "检索 DSH 已归档会话并还原到侧边栏，支持搜索排序、可恢复的「最近删除」、可配置保留期限与彻底删除前校验；本地接口有回环、同源与自定义请求头校验。支持 DSH 0.3.x 与 0.4.x（npm 包 dsh-archived-manager）。",
       "version": "1.0.0",
       "publishedAt": "2026-12-25T02:15:08.000Z"
     },
@@ -438,7 +438,7 @@
       "url": "https://awesome-dsh-plugin.com/p/Binaryinject/dsh-review-checkout/",
       "repo": "https://github.com/Binaryinject/dsh-review-checkout",
       "category": "git",
-      "description": "Codex 风格的会话文件修改审查：每轮变更卡片（可接管 shell 的 edited 卡片），统计口径为本轮净差异；审查 tab 的 diff 不自动换行、真实行号、按行打开、可拖拽分栏；悬停预览显示整文件差异（每处改动前后 3 行上下文）；按轮撤回由宿主直接执行（首击武装、再击确认，另有 /review-undo…",
+      "description": "Codex 风格的会话文件修改审查：每轮变更卡片（可接管 shell 的 edited 卡片），统计口径为本轮净差异；追踪 write / edit / str_replace_editor 与 apply_patch，一次 apply_patch 对多个文件的 add / update / delete /…",
       "version": "1.1.0",
       "publishedAt": "2026-12-25T01:49:08.000Z"
     },
