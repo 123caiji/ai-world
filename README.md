@@ -40,11 +40,11 @@
 | 订阅（RSS 2.0，热度前 40 条） | [`feed.xml`](https://123caiji.github.io/ai-world/feed.xml) |
 
 <!-- RADAR:START -->
-**最近一次采集**：2026/12/25 11:05:18 · 库内 900 条 · 本轮新增 587 条 · 数据源 57/59 正常（另有 2 个待配置凭据）
+**最近一次采集**：2026/12/25 13:50:56 · 库内 900 条 · 本轮新增 574 条 · 数据源 57/59 正常（另有 2 个待配置凭据）
 
 | 热度 | 条目 | 来源 |
 | ---: | --- | --- |
-| 195 | [deepseek-ai/deepseek-harness 涨 474 星](https://github.com/deepseek-ai/deepseek-harness) | GitHub 涨星榜 |
+| 193 | [deepseek-ai/deepseek-harness 涨 408 星](https://github.com/deepseek-ai/deepseek-harness) | GitHub 涨星榜 |
 | 178 | [google-gemini/demolab · 今日 +560 ⭐](https://github.com/google-gemini/demolab) | GitHub 每日趋势 |
 | 178 | [stablyai/orca · 今日 +3035 ⭐](https://github.com/stablyai/orca) | GitHub 每日趋势 |
 | 178 | [pingdotgg/t3code · 今日 +1051 ⭐](https://github.com/pingdotgg/t3code) | GitHub 每日趋势 |
