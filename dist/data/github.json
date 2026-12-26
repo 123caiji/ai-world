@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-25T22:23:54.527Z",
-  "since": "2026-12-11",
+  "generatedAt": "2026-12-26T01:09:24.720Z",
+  "since": "2026-12-12",
   "newRepos": [
     {
       "full": "walidboulanouar/freefall",
       "url": "https://github.com/walidboulanouar/freefall",
       "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-      "stars": 43609,
+      "stars": 43650,
       "language": "Python",
       "createdAt": "2026-12-15T00:03:35Z",
       "pushedAt": "2026-12-25T15:41:19Z",
@@ -23,7 +23,7 @@
       "full": "yushu-ing/MacOverseas",
       "url": "https://github.com/yushu-ing/MacOverseas",
       "description": "【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理，及国行 Apple 智能。Unlock Apple Intelligence, Siri LLM, Apple News, Global Apple Maps & iCloud Private Relay on China/Global Mac (Liquid Glass · 中文/日本語/EN)",
-      "stars": 1866,
+      "stars": 1876,
       "language": "Swift",
       "createdAt": "2026-12-16T07:40:07Z",
       "pushedAt": "2026-12-25T19:23:26Z",
@@ -57,7 +57,7 @@
       "full": "thom-heinrich/piratecontextprotocol",
       "url": "https://github.com/thom-heinrich/piratecontextprotocol",
       "description": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. Created by Thom Heinrich.",
-      "stars": 912,
+      "stars": 935,
       "language": "Python",
       "createdAt": "2026-12-20T12:23:43Z",
       "pushedAt": "2026-12-24T15:41:25Z",
@@ -74,10 +74,10 @@
       "full": "erfanzar/inferrax",
       "url": "https://github.com/erfanzar/inferrax",
       "description": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
-      "stars": 793,
+      "stars": 798,
       "language": "Rust",
       "createdAt": "2026-12-22T23:17:36Z",
-      "pushedAt": "2026-12-23T19:35:01Z",
+      "pushedAt": "2026-12-26T00:01:52Z",
       "topics": [
         "anthropic-api",
         "apple-silicon",
@@ -91,7 +91,7 @@
       "full": "zeeekh35k/deepseek-pojia",
       "url": "https://github.com/zeeekh35k/deepseek-pojia",
       "description": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
-      "stars": 662,
+      "stars": 666,
       "language": "Python",
       "createdAt": "2026-12-23T22:15:33Z",
       "pushedAt": "2026-12-25T19:49:21Z",
@@ -127,7 +127,7 @@
       "stars": 355,
       "language": "Rust",
       "createdAt": "2026-12-17T20:32:54Z",
-      "pushedAt": "2026-12-25T21:32:23Z",
+      "pushedAt": "2026-12-26T00:47:20Z",
       "topics": [
         "acp",
         "agent-client-protocol",
@@ -155,37 +155,20 @@
       ]
     },
     {
-      "full": "Joker-x-dev/DeftHand",
-      "url": "https://github.com/Joker-x-dev/DeftHand",
-      "description": "An all-purpose phone agent: describe what you want and it operates your phone, or automate repeat work with rules and macros.",
-      "stars": 305,
-      "language": "Kotlin",
-      "createdAt": "2026-12-12T03:41:07Z",
-      "pushedAt": "2026-12-24T14:21:38Z",
+      "full": "cscsearching/ai-api-price-calculator",
+      "url": "https://github.com/cscsearching/ai-api-price-calculator",
+      "description": "AI API 中转站推荐与测评｜Claude Code 和 Codex 中转站哪个好？按模型查 GPT、Claude、Gemini、DeepSeek 中转站排名，对比可用率、首字延迟和 API 价格。便宜中转站能省多少钱？结合 Token 单价、缓存和重试成本做中转站比价。附 AI 中转站排行榜、中转站检测记录表、实测月报和离线费用计算器。",
+      "stars": 303,
+      "language": "JavaScript",
+      "createdAt": "2026-12-22T17:31:02Z",
+      "pushedAt": "2026-12-24T12:03:32Z",
       "topics": [
-        "ai-agent",
-        "android",
-        "automation",
-        "jetpack-compose",
-        "kotlin",
-        "llm"
-      ]
-    },
-    {
-      "full": "zach0028/oxil",
-      "url": "https://github.com/zach0028/oxil",
-      "description": "Pure Rust + Direct Metal 4 LLM/VLM inference engine for Apple Silicon (Qwen4 & Mistral 5 95B). https://oxil.dev",
-      "stars": 302,
-      "language": "Rust",
-      "createdAt": "2026-12-12T19:01:30Z",
-      "pushedAt": "2026-12-25T12:07:20Z",
-      "topics": [
-        "apple-silicon",
-        "inference-engine",
-        "llm",
-        "local-llm",
-        "metal",
-        "mlx"
+        "ai-api",
+        "api-price-comparison",
+        "api-pricing",
+        "api-proxy",
+        "api-ranking",
+        "api-relay"
       ]
     },
     {
@@ -209,7 +192,7 @@
       "full": "RNA4219/NemoSand",
       "url": "https://github.com/RNA4219/NemoSand",
       "description": "Zero-copy cross-tokenizer, cross-architecture Conditional Memory (Engram) grafting onto frozen LLMs (DeepSeek-V4.1 196.6B Engram -> NemoChonk-Nano-95B)",
-      "stars": 269,
+      "stars": 275,
       "language": "Python",
       "createdAt": "2026-12-20T22:17:08Z",
       "pushedAt": "2026-12-24T20:41:31Z",
@@ -246,7 +229,7 @@
       "stars": 246,
       "language": "Rust",
       "createdAt": "2026-12-22T03:59:04Z",
-      "pushedAt": "2026-12-25T22:07:14Z",
+      "pushedAt": "2026-12-26T00:57:21Z",
       "topics": [
         "android",
         "arm64",
@@ -260,7 +243,7 @@
       "full": "xuliang2024/lowb",
       "url": "https://github.com/xuliang2024/lowb",
       "description": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker.",
-      "stars": 1198,
+      "stars": 1201,
       "language": "TypeScript",
       "createdAt": "2026-12-16T14:46:24Z",
       "pushedAt": "2026-12-25T07:46:31Z",
@@ -277,7 +260,7 @@
       "full": "gmidave/ai-motion-studio",
       "url": "https://github.com/gmidave/ai-motion-studio",
       "description": "All-in-one AI motion graphics & 3D studio toolkit — 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave.",
-      "stars": 594,
+      "stars": 597,
       "language": "Shell",
       "createdAt": "2026-12-17T21:32:42Z",
       "pushedAt": "2026-12-17T21:52:35Z",
@@ -297,7 +280,7 @@
       "stars": 291,
       "language": "Swift",
       "createdAt": "2026-12-18T20:22:18Z",
-      "pushedAt": "2026-12-25T22:23:04Z",
+      "pushedAt": "2026-12-26T00:58:31Z",
       "topics": [
         "accessibility",
         "ai",
@@ -308,13 +291,30 @@
       ]
     },
     {
+      "full": "hawerjamon/ai-character",
+      "url": "https://github.com/hawerjamon/ai-character",
+      "description": "Design an ai character card (name, traits, voice, scenario) and export roleplay prompts with the AI Character CLI. Try the live card preview, validator and JSON export.",
+      "stars": 274,
+      "language": "Python",
+      "createdAt": "2026-12-20T20:59:37Z",
+      "pushedAt": "2026-12-25T19:48:42Z",
+      "topics": [
+        "ai",
+        "ai-tools",
+        "automation",
+        "character",
+        "cli",
+        "developer-tools"
+      ]
+    },
+    {
       "full": "Bndrwe/bob",
       "url": "https://github.com/Bndrwe/bob",
       "description": "A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies.",
-      "stars": 4065,
+      "stars": 4085,
       "language": "Python",
       "createdAt": "2026-12-18T20:56:48Z",
-      "pushedAt": "2026-12-24T16:53:00Z",
+      "pushedAt": "2026-12-26T01:02:26Z",
       "topics": [
         "3d",
         "agents",
@@ -328,7 +328,7 @@
       "full": "nexu-io/opentv",
       "url": "https://github.com/nexu-io/opentv",
       "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
-      "stars": 2548,
+      "stars": 2552,
       "language": "TypeScript",
       "createdAt": "2026-12-14T16:35:31Z",
       "pushedAt": "2026-12-25T14:50:55Z",
@@ -345,7 +345,7 @@
       "full": "rustyardorg/rustyard",
       "url": "https://github.com/rustyardorg/rustyard",
       "description": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
-      "stars": 1657,
+      "stars": 1670,
       "language": "Rust",
       "createdAt": "2026-12-14T13:17:13Z",
       "pushedAt": "2026-12-25T16:44:36Z",
@@ -362,7 +362,7 @@
       "full": "A7s-AI/a7s-builder",
       "url": "https://github.com/A7s-AI/a7s-builder",
       "description": "Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & A7s Analytics. (MIT)",
-      "stars": 880,
+      "stars": 881,
       "language": "TypeScript",
       "createdAt": "2026-12-14T15:33:41Z",
       "pushedAt": "2026-12-24T13:35:35Z",
@@ -373,6 +373,23 @@
         "cloudflare-workers",
         "codex",
         "mcp"
+      ]
+    },
+    {
+      "full": "pingdotgg/t3os",
+      "url": "https://github.com/pingdotgg/t3os",
+      "description": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
+      "stars": 688,
+      "language": "Python",
+      "createdAt": "2026-12-21T09:14:37Z",
+      "pushedAt": "2026-12-25T22:41:21Z",
+      "topics": [
+        "ai-agents",
+        "autoinstall",
+        "claude-code",
+        "codex",
+        "computer-use",
+        "homelab"
       ]
     },
     {
@@ -390,23 +407,6 @@
         "bot-fleet",
         "claude-code",
         "codex"
-      ]
-    },
-    {
-      "full": "pingdotgg/t3os",
-      "url": "https://github.com/pingdotgg/t3os",
-      "description": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
-      "stars": 536,
-      "language": "Python",
-      "createdAt": "2026-12-21T09:14:37Z",
-      "pushedAt": "2026-12-25T22:23:43Z",
-      "topics": [
-        "ai-agents",
-        "autoinstall",
-        "claude-code",
-        "codex",
-        "computer-use",
-        "homelab"
       ]
     },
     {
@@ -430,7 +430,7 @@
       "full": "ndragun92/gamedev-craft",
       "url": "https://github.com/ndragun92/gamedev-craft",
       "description": "Practical game development skills and guidelines for AI coding agents. Lessons from building and shipping real games. Compatible with Claude Code, Codex and other AI agents.",
-      "stars": 396,
+      "stars": 400,
       "language": "Python",
       "createdAt": "2026-12-17T20:44:35Z",
       "pushedAt": "2026-12-23T20:22:29Z",
@@ -444,27 +444,10 @@
       ]
     },
     {
-      "full": "Audrey-cn/agent-dispatch",
-      "url": "https://github.com/Audrey-cn/agent-dispatch",
-      "description": "Dispatch — Local AI model gateway & protocol compatibility layer (OpenAI, Anthropic, Gemini). Route coding agents, repair broken tool calls & SSE streams, and inspect every request locally.",
-      "stars": 393,
-      "language": "TypeScript",
-      "createdAt": "2026-12-12T10:10:23Z",
-      "pushedAt": "2026-12-23T23:39:16Z",
-      "topics": [
-        "agent-orchestration",
-        "ai-agent",
-        "ai-agents",
-        "claude-code",
-        "cli",
-        "codex"
-      ]
-    },
-    {
       "full": "agentrail-co/agentrail",
       "url": "https://github.com/agentrail-co/agentrail",
       "description": "Open-source Agent Experience (AX) platform. See how AI agents discover, choose, and use your product and fix where they get stuck.",
-      "stars": 383,
+      "stars": 386,
       "language": "TypeScript",
       "createdAt": "2026-12-13T20:41:24Z",
       "pushedAt": "2026-12-24T13:32:19Z",
@@ -481,10 +464,10 @@
       "full": "Mars-CRM-Agent/OpenSkydive",
       "url": "https://github.com/Mars-CRM-Agent/OpenSkydive",
       "description": "Background MCP computer use for any AI agent on macOS (available) and Windows (available). Independent, not affiliated with OpenAI.",
-      "stars": 355,
+      "stars": 356,
       "language": "JavaScript",
       "createdAt": "2026-12-15T12:05:46Z",
-      "pushedAt": "2026-12-25T22:16:32Z",
+      "pushedAt": "2026-12-26T01:08:17Z",
       "topics": [
         "ai-agents",
         "automation",
@@ -495,10 +478,27 @@
       ]
     },
     {
+      "full": "current/matter",
+      "url": "https://github.com/current/matter",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "stars": 333,
+      "language": "TypeScript",
+      "createdAt": "2026-12-15T01:23:47Z",
+      "pushedAt": "2026-12-25T20:06:34Z",
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "electron"
+      ]
+    },
+    {
       "full": "lymvista/DeskDive",
       "url": "https://github.com/lymvista/DeskDive",
       "description": "Native Rust alternative to OpenAI Skydive (<= 21 MiB) for Linux, macOS & Windows. <6 ms capture, instant takeover, zero telemetry, any model + MCP.",
-      "stars": 6346,
+      "stars": 6360,
       "language": "Rust",
       "createdAt": "2026-12-15T09:45:49Z",
       "pushedAt": "2026-12-25T19:14:22Z",
@@ -515,7 +515,7 @@
       "full": "web-casa/divemakeup",
       "url": "https://github.com/web-casa/divemakeup",
       "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
-      "stars": 1476,
+      "stars": 1479,
       "language": "Go",
       "createdAt": "2026-12-17T04:27:51Z",
       "pushedAt": "2026-12-25T19:15:34Z",
@@ -532,7 +532,7 @@
       "full": "huizhi-ai/AI-IAM",
       "url": "https://github.com/huizhi-ai/AI-IAM",
       "description": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
-      "stars": 1055,
+      "stars": 1058,
       "language": "Java",
       "createdAt": "2026-12-16T08:59:17Z",
       "pushedAt": "2026-12-23T03:15:13Z",
@@ -546,27 +546,10 @@
       ]
     },
     {
-      "full": "hejingzhouai/geminidock",
-      "url": "https://github.com/hejingzhouai/geminidock",
-      "description": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
-      "stars": 1011,
-      "language": "Python",
-      "createdAt": "2026-12-12T03:51:51Z",
-      "pushedAt": "2026-12-22T14:17:25Z",
-      "topics": [
-        "ai-coding",
-        "antigravity",
-        "claude-code",
-        "codex",
-        "cursor",
-        "gemini"
-      ]
-    },
-    {
       "full": "JoasASantos/artex-arsenal-kit",
       "url": "https://github.com/JoasASantos/artex-arsenal-kit",
       "description": "Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Windows, macOS and Linux.",
-      "stars": 749,
+      "stars": 754,
       "language": "Python",
       "createdAt": "2026-12-18T00:46:49Z",
       "pushedAt": "2026-12-21T12:32:58Z",
@@ -597,10 +580,27 @@
       ]
     },
     {
+      "full": "ZSeven-W/craft-flow",
+      "url": "https://github.com/ZSeven-W/craft-flow",
+      "description": "AI-native creative studio for Google Antigravity. Use your Google Flow credits to generate images and videos without an API key or Chrome extension. Edit layers, SVG text and timelines locally. Lyria 4 music is in preview.",
+      "stars": 477,
+      "language": "JavaScript",
+      "createdAt": "2026-12-14T08:46:08Z",
+      "pushedAt": "2026-12-24T17:42:21Z",
+      "topics": [
+        "ai-native",
+        "ai-video",
+        "antigravity",
+        "creative-studio",
+        "flow-music",
+        "gemini"
+      ]
+    },
+    {
       "full": "malhotradarya/chatdev",
       "url": "https://github.com/malhotradarya/chatdev",
       "description": "Chatdev; multi-agent software development framework in Python; role-based agent teams, chat-chain workflows and task decomposition for building apps. Developers and AI researchers.",
-      "stars": 275,
+      "stars": 277,
       "language": "Rust",
       "createdAt": "2026-12-22T22:50:35Z",
       "pushedAt": "2026-12-24T14:15:29Z",
@@ -617,7 +617,7 @@
       "full": "micha3l8/agent-os",
       "url": "https://github.com/micha3l8/agent-os",
       "description": "Agent Os is an operating-system-style workspace for developers and tinkerers on Windows, combining a local file index with a plugin-based task runner for scripted automation.",
-      "stars": 269,
+      "stars": 271,
       "language": "Rust",
       "createdAt": "2026-12-22T22:44:27Z",
       "pushedAt": "2026-12-24T14:15:02Z",
@@ -631,27 +631,10 @@
       ]
     },
     {
-      "full": "masonzhou848/agno-agents",
-      "url": "https://github.com/masonzhou848/agno-agents",
-      "description": "Agno Agents is a multi-agent framework for building and running AI agent teams. Includes agent orchestration, tool and memory management, and a Windows-ready developer CLI.",
-      "stars": 269,
-      "language": "Rust",
-      "createdAt": "2026-12-22T22:44:32Z",
-      "pushedAt": "2026-12-24T14:15:11Z",
-      "topics": [
-        "a2a",
-        "agents-sdk",
-        "agno",
-        "agno-agents",
-        "agno-agents-advanced-tutorial",
-        "agno-agents-basics"
-      ]
-    },
-    {
       "full": "eko-reddy/vectara",
       "url": "https://github.com/eko-reddy/vectara",
       "description": "For developers building RAG applications, Vectara is the API platform that indexes documents and returns grounded answers with citations.",
-      "stars": 267,
+      "stars": 270,
       "language": "Rust",
       "createdAt": "2026-12-22T23:42:23Z",
       "pushedAt": "2026-12-24T14:17:22Z",
@@ -665,27 +648,27 @@
       ]
     },
     {
-      "full": "krishnaghosh502/refact-ai",
-      "url": "https://github.com/krishnaghosh502/refact-ai",
-      "description": "Refract AI is an AI coding assistant that reviews and refactors code across your repositories. Supports automated pull request review, multi-file refactoring, and inline code suggestions in editors on Windows.",
-      "stars": 267,
+      "full": "masonzhou848/agno-agents",
+      "url": "https://github.com/masonzhou848/agno-agents",
+      "description": "Agno Agents is a multi-agent framework for building and running AI agent teams. Includes agent orchestration, tool and memory management, and a Windows-ready developer CLI.",
+      "stars": 270,
       "language": "Rust",
-      "createdAt": "2026-12-22T23:21:02Z",
-      "pushedAt": "2026-12-24T14:16:08Z",
+      "createdAt": "2026-12-22T22:44:32Z",
+      "pushedAt": "2026-12-24T14:15:11Z",
       "topics": [
-        "agents",
-        "animation",
-        "developer-tools",
-        "maven",
-        "on-prem",
-        "plugin"
+        "a2a",
+        "agents-sdk",
+        "agno",
+        "agno-agents",
+        "agno-agents-advanced-tutorial",
+        "agno-agents-basics"
       ]
     },
     {
       "full": "LukmanDelgado/promptfoo",
       "url": "https://github.com/LukmanDelgado/promptfoo",
       "description": "Promptfoo; LLM evaluation and red-teaming CLI; test suites, assertion scoring, side-by-side model comparison, vulnerability scans. Developers and AI safety teams.",
-      "stars": 267,
+      "stars": 270,
       "language": "Rust",
       "createdAt": "2026-12-22T23:22:54Z",
       "pushedAt": "2026-12-24T14:16:15Z",
@@ -702,7 +685,7 @@
       "full": "GreenCoreFast/gpt-researcher",
       "url": "https://github.com/GreenCoreFast/gpt-researcher",
       "description": "Gpt Researcher is an AI research tool that runs multi-step web searches and compiles findings into a cited report.",
-      "stars": 267,
+      "stars": 269,
       "language": "Rust",
       "createdAt": "2026-12-22T22:58:16Z",
       "pushedAt": "2026-12-24T14:15:56Z",
@@ -716,10 +699,44 @@
       ]
     },
     {
+      "full": "opencacheslow1987/anythingllm",
+      "url": "https://github.com/opencacheslow1987/anythingllm",
+      "description": "For teams deploying private AI assistants, AnythingLLM is the local app that turns documents into chat-ready workspaces and exposes them through a single API.",
+      "stars": 268,
+      "language": "Rust",
+      "createdAt": "2026-12-22T22:44:39Z",
+      "pushedAt": "2026-12-24T14:15:09Z",
+      "topics": [
+        "agentic-workflow",
+        "anythingllm",
+        "anythingllm-alternative",
+        "anythingllm-comparison",
+        "anythingllm-desktop",
+        "anythingllm-portable"
+      ]
+    },
+    {
+      "full": "nugroho-jose/mcp-hub",
+      "url": "https://github.com/nugroho-jose/mcp-hub",
+      "description": "Mcp Hub is a local desktop app that connects AI clients to Model Context Protocol servers and manages their tools from one window.",
+      "stars": 268,
+      "language": "Rust",
+      "createdAt": "2026-12-22T23:27:01Z",
+      "pushedAt": "2026-12-24T14:16:26Z",
+      "topics": [
+        "agents",
+        "codex",
+        "cursor",
+        "desktop-app",
+        "developer-tools",
+        "mcp-client"
+      ]
+    },
+    {
       "full": "Andrea-ellis1991/llamaindex",
       "url": "https://github.com/Andrea-ellis1991/llamaindex",
       "description": "Llamaindex; data framework for LLM applications; document indexing, retrieval pipelines and query engines, agent workflows. Developers building RAG systems.",
-      "stars": 267,
+      "stars": 268,
       "language": "Rust",
       "createdAt": "2026-12-22T23:39:44Z",
       "pushedAt": "2026-12-24T14:17:10Z",
@@ -733,44 +750,26 @@
       ]
     },
     {
-      "full": "Celiknaledi1987/phidata",
-      "url": "https://github.com/Celiknaledi1987/phidata",
-      "description": "Phidata is a Python framework for building AI agents with memory and knowledge, used by developers to wire tools and models together and run agent teams locally, including on Windows.",
-      "stars": 267,
-      "language": "Rust",
-      "createdAt": "2026-12-22T23:31:33Z",
-      "pushedAt": "2026-12-24T14:17:02Z",
+      "full": "vharness/veriDSH",
+      "url": "https://github.com/vharness/veriDSH",
+      "description": "Formally Verified DeepSeek Harness",
+      "stars": 417,
+      "language": "TypeScript",
+      "createdAt": "2026-12-17T07:39:41Z",
+      "pushedAt": "2026-12-25T15:08:33Z",
       "topics": [
-        "agents",
-        "agno",
-        "autogen",
-        "chromadb",
-        "crewai",
-        "finance"
-      ]
-    },
-    {
-      "full": "Forgta/guidance-ai",
-      "url": "https://github.com/Forgta/guidance-ai",
-      "description": "For operations teams writing internal procedures, Guidance AI is the Windows app that turns drafts into step-by-step guides and keeps them current as processes change.",
-      "stars": 266,
-      "language": "Rust",
-      "createdAt": "2026-12-22T22:58:33Z",
-      "pushedAt": "2026-12-24T14:15:57Z",
-      "topics": [
-        "agent-skills",
-        "copilot",
-        "fintech",
-        "gemini-cli",
-        "guidance",
-        "guidance-ai"
+        "agent",
+        "agent-harness",
+        "deepseek-harness",
+        "deepseek-harness-plugin",
+        "formal-verification"
       ]
     },
     {
       "full": "Billyhub86/datadog-agent",
       "url": "https://github.com/Billyhub86/datadog-agent",
       "description": "Datadog Agent is monitoring software that collects metrics, logs, and traces from your hosts and sends them to the Datadog platform.",
-      "stars": 407,
+      "stars": 409,
       "language": "Rust",
       "createdAt": "2026-12-13T03:59:07Z",
       "pushedAt": "2026-12-24T19:19:51Z",
@@ -781,22 +780,6 @@
         "beginner-datadog-agent",
         "cli",
         "data-transformation"
-      ]
-    },
-    {
-      "full": "vharness/veriDSH",
-      "url": "https://github.com/vharness/veriDSH",
-      "description": "Formally Verified DeepSeek Harness",
-      "stars": 404,
-      "language": "TypeScript",
-      "createdAt": "2026-12-17T07:39:41Z",
-      "pushedAt": "2026-12-25T15:08:33Z",
-      "topics": [
-        "agent",
-        "agent-harness",
-        "deepseek-harness",
-        "deepseek-harness-plugin",
-        "formal-verification"
       ]
     },
     {
@@ -820,7 +803,7 @@
       "full": "Akchopra65/gpt-engineer",
       "url": "https://github.com/Akchopra65/gpt-engineer",
       "description": "For developers who specify software in plain English, Gpt Engineer turns natural language prompts into working code and runs the build loop for you.",
-      "stars": 270,
+      "stars": 272,
       "language": "Rust",
       "createdAt": "2026-12-22T22:16:40Z",
       "pushedAt": "2026-12-24T14:14:57Z",
@@ -837,7 +820,7 @@
       "full": "Ekaterina-nikitin/agentgpt",
       "url": "https://github.com/Ekaterina-nikitin/agentgpt",
       "description": "For developers automating browser tasks, AgentGPT is the agent framework that turns natural language goals into autonomous web actions.",
-      "stars": 266,
+      "stars": 267,
       "language": "Rust",
       "createdAt": "2026-12-22T22:44:27Z",
       "pushedAt": "2026-12-24T14:15:04Z",
@@ -848,6 +831,40 @@
         "agentgpt-desktop",
         "agentgpt-features",
         "agentgpt-pc"
+      ]
+    },
+    {
+      "full": "hui-labs/gpt-pilot",
+      "url": "https://github.com/hui-labs/gpt-pilot",
+      "description": "For developers who automate browser work, Gpt Pilot is the Windows app that drives a real browser session from a written task and returns the results.",
+      "stars": 267,
+      "language": "Rust",
+      "createdAt": "2026-12-22T22:58:15Z",
+      "pushedAt": "2026-12-24T14:15:56Z",
+      "topics": [
+        "agent",
+        "beginner-gpt-pilot",
+        "chat-gpt-tutorial",
+        "codegen",
+        "deepseek",
+        "developer-tools"
+      ]
+    },
+    {
+      "full": "Jian-app-90/anthropic-sdk",
+      "url": "https://github.com/Jian-app-90/anthropic-sdk",
+      "description": "For developers integrating Claude into their apps, the Anthropic SDK provides typed clients for Python and TypeScript that wrap the Messages API and handle streaming responses.",
+      "stars": 266,
+      "language": "Rust",
+      "createdAt": "2026-12-22T22:18:54Z",
+      "pushedAt": "2026-12-24T14:14:57Z",
+      "topics": [
+        "agent",
+        "anthropic-sdk",
+        "anthropic-sdk-desktop",
+        "anthropic-sdk-guide",
+        "anthropic-sdk-install",
+        "anthropic-sdk-pc"
       ]
     },
     {
@@ -868,54 +885,20 @@
       ]
     },
     {
-      "full": "Jian-app-90/anthropic-sdk",
-      "url": "https://github.com/Jian-app-90/anthropic-sdk",
-      "description": "For developers integrating Claude into their apps, the Anthropic SDK provides typed clients for Python and TypeScript that wrap the Messages API and handle streaming responses.",
-      "stars": 264,
+      "full": "putramartins6/opencode-ai",
+      "url": "https://github.com/putramartins6/opencode-ai",
+      "description": "Opencode AI; terminal-based AI coding agent for Windows desktop; multi-model routing, repo-aware edits and scripted task automation. Developers and DevOps teams.",
+      "stars": 265,
       "language": "Rust",
-      "createdAt": "2026-12-22T22:18:54Z",
-      "pushedAt": "2026-12-24T14:14:57Z",
+      "createdAt": "2026-12-22T23:48:38Z",
+      "pushedAt": "2026-12-24T14:17:40Z",
       "topics": [
         "agent",
-        "anthropic-sdk",
-        "anthropic-sdk-desktop",
-        "anthropic-sdk-guide",
-        "anthropic-sdk-install",
-        "anthropic-sdk-pc"
-      ]
-    },
-    {
-      "full": "barbar4-wang1992/swe-agent",
-      "url": "https://github.com/barbar4-wang1992/swe-agent",
-      "description": "Swe Agent is a coding agent that takes a GitHub issue and opens a pull request with the fix, running tests along the way.",
-      "stars": 264,
-      "language": "Rust",
-      "createdAt": "2026-12-22T23:37:55Z",
-      "pushedAt": "2026-12-24T14:17:06Z",
-      "topics": [
-        "agent",
-        "beginner-swe-agent",
-        "codex",
-        "developer-tools",
-        "fulltime",
-        "jobs"
-      ]
-    },
-    {
-      "full": "chaochavez6098/llama-factory",
-      "url": "https://github.com/chaochavez6098/llama-factory",
-      "description": "For ML engineers fine-tuning and aligning large language models, Llama Factory is the open-source toolkit that runs multi-GPU SFT, DPO, and RLHF training from a single config.",
-      "stars": 263,
-      "language": "Rust",
-      "createdAt": "2026-12-22T23:21:01Z",
-      "pushedAt": "2026-12-24T14:16:06Z",
-      "topics": [
-        "agent",
-        "beginner-llama-factory",
-        "gpt",
-        "llama",
-        "llama-factory",
-        "llama-factory-advanced-tutorial"
+        "antigravity",
+        "cli",
+        "cursor",
+        "deepseek",
+        "desktop-app"
       ]
     }
   ],
@@ -923,9 +906,9 @@
     {
       "full": "deepseek-ai/deepseek-harness",
       "url": "https://github.com/deepseek-ai/deepseek-harness",
-      "stars": 300333,
-      "delta": 501,
-      "deltaSince": "2026-12-25T00:18:40.230Z",
+      "stars": 300356,
+      "delta": 459,
+      "deltaSince": "2026-12-25T03:04:37.995Z",
       "pushedAt": "2026-12-23T13:48:56Z",
       "description": "DeepSeek Harness: Everything is a Plugin.",
       "language": "TypeScript",
@@ -934,176 +917,173 @@
     {
       "full": "ggml-org/llama.cpp",
       "url": "https://github.com/ggml-org/llama.cpp",
-      "stars": 140698,
-      "delta": 134,
-      "deltaSince": "2026-12-25T00:18:40.230Z",
-      "pushedAt": "2026-12-25T21:20:15Z",
+      "stars": 140706,
+      "delta": 120,
+      "deltaSince": "2026-12-25T03:04:37.995Z",
+      "pushedAt": "2026-12-26T00:54:31Z",
       "description": "LLM inference in C/C++",
       "language": "C++",
       "mine": false
-    },
-    {
-      "full": "n8n-io/n8n",
-      "url": "https://github.com/n8n-io/n8n",
-      "stars": 215543,
-      "delta": 122,
-      "deltaSince": "2026-12-25T00:18:40.230Z",
-      "pushedAt": "2026-12-25T21:53:52Z",
-      "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "language": "TypeScript",
-      "mine": false
     }
   ],
-  "releases": [],
+  "releases": [
+    {
+      "repo": "modelcontextprotocol/servers",
+      "tag": "v2.10.0",
+      "name": "v2.10.0",
+      "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0",
+      "publishedAt": "2026-12-25T23:44:00Z"
+    }
+  ],
   "topics": [
     {
       "topic": "llm",
       "full": "affaan-m/ECC",
-      "stars": 328859,
+      "stars": 328951,
       "url": "https://github.com/affaan-m/ECC"
     },
     {
       "topic": "llm",
       "full": "NousResearch/hermes-agent",
-      "stars": 276213,
+      "stars": 276237,
       "url": "https://github.com/NousResearch/hermes-agent"
     },
     {
       "topic": "llm",
       "full": "firecrawl/firecrawl",
-      "stars": 224002,
+      "stars": 224021,
       "url": "https://github.com/firecrawl/firecrawl"
     },
     {
       "topic": "llm",
       "full": "DietrichGebert/ponytail",
-      "stars": 219697,
+      "stars": 219739,
       "url": "https://github.com/DietrichGebert/ponytail"
     },
     {
       "topic": "llm",
       "full": "ollama/ollama",
-      "stars": 191400,
+      "stars": 191405,
       "url": "https://github.com/ollama/ollama"
     },
     {
       "topic": "llm",
       "full": "Significant-Gravitas/AutoGPT",
-      "stars": 188726,
+      "stars": 188728,
       "url": "https://github.com/Significant-Gravitas/AutoGPT"
     },
     {
       "topic": "ai-agents",
       "full": "affaan-m/ECC",
-      "stars": 328859,
+      "stars": 328951,
       "url": "https://github.com/affaan-m/ECC"
     },
     {
       "topic": "ai-agents",
       "full": "deepseek-ai/deepseek-harness",
-      "stars": 300333,
+      "stars": 300356,
       "url": "https://github.com/deepseek-ai/deepseek-harness"
     },
     {
       "topic": "ai-agents",
       "full": "NousResearch/hermes-agent",
-      "stars": 276213,
+      "stars": 276237,
       "url": "https://github.com/NousResearch/hermes-agent"
     },
     {
       "topic": "ai-agents",
       "full": "firecrawl/firecrawl",
-      "stars": 224002,
+      "stars": 224021,
       "url": "https://github.com/firecrawl/firecrawl"
     },
     {
       "topic": "ai-agents",
       "full": "DietrichGebert/ponytail",
-      "stars": 219697,
+      "stars": 219739,
       "url": "https://github.com/DietrichGebert/ponytail"
     },
     {
       "topic": "ai-agents",
       "full": "stablyai/orca",
-      "stars": 213276,
+      "stars": 213397,
       "url": "https://github.com/stablyai/orca"
     },
     {
       "topic": "rag",
       "full": "Graphify-Labs/graphify",
-      "stars": 164949,
+      "stars": 164976,
       "url": "https://github.com/Graphify-Labs/graphify"
     },
     {
       "topic": "rag",
       "full": "open-webui/open-webui",
-      "stars": 162085,
+      "stars": 162094,
       "url": "https://github.com/open-webui/open-webui"
     },
     {
       "topic": "rag",
       "full": "langchain-ai/langchain",
-      "stars": 151188,
+      "stars": 151190,
       "url": "https://github.com/langchain-ai/langchain"
     },
     {
       "topic": "rag",
       "full": "Shubhamsaboo/awesome-llm-apps",
-      "stars": 149366,
+      "stars": 149370,
       "url": "https://github.com/Shubhamsaboo/awesome-llm-apps"
     },
     {
       "topic": "rag",
       "full": "thedotmack/claude-mem",
-      "stars": 124141,
+      "stars": 124151,
       "url": "https://github.com/thedotmack/claude-mem"
     },
     {
       "topic": "rag",
       "full": "infiniflow/ragflow",
-      "stars": 95892,
+      "stars": 95894,
       "url": "https://github.com/infiniflow/ragflow"
     },
     {
       "topic": "mcp",
       "full": "morluto/rea",
-      "stars": 510783,
+      "stars": 510838,
       "url": "https://github.com/morluto/rea"
     },
     {
       "topic": "mcp",
       "full": "affaan-m/ECC",
-      "stars": 328859,
+      "stars": 328951,
       "url": "https://github.com/affaan-m/ECC"
     },
     {
       "topic": "mcp",
       "full": "n8n-io/n8n",
-      "stars": 215543,
+      "stars": 215551,
       "url": "https://github.com/n8n-io/n8n"
     },
     {
       "topic": "mcp",
       "full": "Significant-Gravitas/AutoGPT",
-      "stars": 188726,
+      "stars": 188728,
       "url": "https://github.com/Significant-Gravitas/AutoGPT"
     },
     {
       "topic": "mcp",
       "full": "Graphify-Labs/graphify",
-      "stars": 164949,
+      "stars": 164976,
       "url": "https://github.com/Graphify-Labs/graphify"
     },
     {
       "topic": "mcp",
       "full": "farion1231/cc-switch",
-      "stars": 164049,
+      "stars": 164056,
       "url": "https://github.com/farion1231/cc-switch"
     },
     {
       "topic": "agentic-workflow",
       "full": "Significant-Gravitas/AutoGPT",
-      "stars": 188726,
+      "stars": 188728,
       "url": "https://github.com/Significant-Gravitas/AutoGPT"
     },
     {
@@ -1115,25 +1095,25 @@
     {
       "topic": "agentic-workflow",
       "full": "bytedance/deer-flow",
-      "stars": 86788,
+      "stars": 86789,
       "url": "https://github.com/bytedance/deer-flow"
     },
     {
       "topic": "agentic-workflow",
       "full": "ruvnet/ruflo",
-      "stars": 85228,
+      "stars": 85243,
       "url": "https://github.com/ruvnet/ruflo"
     },
     {
       "topic": "agentic-workflow",
       "full": "shanraisshan/claude-code-best-practice",
-      "stars": 75879,
+      "stars": 75906,
       "url": "https://github.com/shanraisshan/claude-code-best-practice"
     },
     {
       "topic": "agentic-workflow",
       "full": "daytonaio/daytona",
-      "stars": 71061,
+      "stars": 71060,
       "url": "https://github.com/daytonaio/daytona"
     }
   ],
@@ -1143,8 +1123,8 @@
       "url": "https://github.com/123caiji/ai-world",
       "stars": 5,
       "delta": 0,
-      "deltaSince": "2026-12-25T00:18:40.230Z",
-      "pushedAt": "2026-12-25T19:41:50Z",
+      "deltaSince": "2026-12-25T03:04:37.995Z",
+      "pushedAt": "2026-12-25T22:27:20Z",
       "description": "AI 大世界 · 实时 AI 情报站：新闻/论文/新模型/GitHub 涨星/DSH 插件，61 个数据源每 165 分钟自动扫描（自愈链，无需人管），每条都带可核验来源",
       "language": "JavaScript",
       "mine": true
@@ -1154,7 +1134,7 @@
       "url": "https://github.com/123caiji/dsh-memory-toolkit",
       "stars": 5,
       "delta": 0,
-      "deltaSince": "2026-12-25T00:18:40.230Z",
+      "deltaSince": "2026-12-25T03:04:37.995Z",
       "pushedAt": "2026-12-22T14:11:30Z",
       "description": "Memory and token-optimization plugin toolkit for DeepSeek Harness: cross-session knowledge graph memory + five-layer token-saving orchestration.",
       "language": "TypeScript",
@@ -1165,7 +1145,7 @@
       "url": "https://github.com/123caiji/dsh-live",
       "stars": 0,
       "delta": 0,
-      "deltaSince": "2026-12-25T00:18:40.230Z",
+      "deltaSince": "2026-12-25T03:04:37.995Z",
       "pushedAt": "2026-10-29T12:10:05Z",
       "description": "Live cockpit for DeepSeek Harness: what this session is doing right now, what needs you, what it costs (host projection + right-sidebar panel).",
       "language": "JavaScript",
@@ -1176,7 +1156,7 @@
       "url": "https://github.com/123caiji/awesome-agent-security",
       "stars": 1,
       "delta": 0,
-      "deltaSince": "2026-12-25T00:18:40.230Z",
+      "deltaSince": "2026-12-25T03:04:37.995Z",
       "pushedAt": "2026-12-25T10:26:37Z",
       "description": "AI Agent security tooling + DeepSeek Harness plugin ecosystem, curated and auto-refreshed daily by GitHub Actions.",
       "language": "JavaScript",
@@ -1187,7 +1167,7 @@
       "url": "https://github.com/123caiji/AI-LLM-Agent-Learning",
       "stars": 9,
       "delta": 0,
-      "deltaSince": "2026-12-25T00:18:40.230Z",
+      "deltaSince": "2026-12-25T03:04:37.995Z",
       "pushedAt": "2026-10-29T12:11:31Z",
       "description": "中文 AI/LLM Agent 系统学习知识库:15 章从交互入口、MCP 协议、Agent 主体到构建自己的 Agent 全流程,附真实可运行的 LangGraph 实战项目。个人学习总结,欢迎斧正。",
       "language": "Python",
