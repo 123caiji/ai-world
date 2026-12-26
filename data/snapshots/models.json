@@ -907,10 +907,6 @@
     "created": 1784215858,
     "name": "MoonshotAI: Kimi K3 (batch)"
   },
-  "moonshotai/kimi-k3:tee": {
-    "created": 1784215858,
-    "name": "MoonshotAI: Kimi K3 (TEE)"
-  },
   "meta/muse-spark-1.1": {
     "created": 1784215741,
     "name": "Meta: Muse Spark 1.1"
@@ -1126,10 +1122,6 @@
   "~moonshotai/kimi-latest": {
     "created": 1777318428,
     "name": "MoonshotAI: Kimi Latest"
-  },
-  "~moonshotai/kimi-latest:tee": {
-    "created": 1777318428,
-    "name": "MoonshotAI: Kimi Latest (TEE)"
   },
   "~google/gemini-flash-latest": {
     "created": 1777318398,
@@ -1571,6 +1563,10 @@
     "created": 1759794476,
     "name": "Qwen: Qwen3 VL 30B A3B Instruct"
   },
+  "qwen/qwen3-vl-30b-a3b-instruct:tee": {
+    "created": 1759794476,
+    "name": "Qwen: Qwen3 VL 30B A3B Instruct (TEE)"
+  },
   "z-ai/glm-4.6": {
     "created": 1759235576,
     "name": "Z.ai: GLM 4.6"
@@ -1902,6 +1898,10 @@
   "mistralai/mistral-nemo": {
     "created": 1721347200,
     "name": "Mistral: Mistral Nemo"
+  },
+  "mistralai/mistral-nemo:tee": {
+    "created": 1721347200,
+    "name": "Mistral: Mistral Nemo (TEE)"
   },
   "openai/gpt-4o-mini": {
     "created": 1721260800,

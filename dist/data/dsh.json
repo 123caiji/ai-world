@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-26T17:43:50.878Z",
-  "total": 9195,
+  "generatedAt": "2026-12-26T20:29:25.037Z",
+  "total": 9192,
   "newCount": 0,
   "firstRun": false,
   "categories": [
     {
       "name": "ui",
-      "count": 1705
+      "count": 1704
     },
     {
       "name": "tools",
@@ -22,7 +22,7 @@
     },
     {
       "name": "dev",
-      "count": 527
+      "count": 525
     },
     {
       "name": "model",
@@ -98,7 +98,7 @@
       "url": "https://awesome-dsh-plugin.com/p/wuwo1979/dsh-qqbot-muu/",
       "repo": "https://github.com/wuwo1979/dsh-qqbot-muu",
       "category": "identity",
-      "description": "v0.1.32 修 0.1.31 在 Linux CI 的四个测试假设失败，并让非 Windows 不再尝试 ComfyUI 自启、别的机器人的消息不再被当成自己的；Strata 配置在运行时副本上解析、不再写回包内；v0.1.31 修 Windows 启动器反复弹「无法找到脚本文件」（.vbs 改纯…",
+      "description": "v0.1.37 修复特别关心群与个人权限显示、会话轮换与承接、附件隔离、扩展工具热更新和陪伴交互。v0.1.32 修 0.1.31 在 Linux CI 的四个测试假设失败，并让非 Windows 不再尝试 ComfyUI 自启、别的机器人的消息不再被当成自己的；Strata…",
       "version": "0.1.36",
       "publishedAt": "2026-12-26T02:29:45.000Z"
     },
@@ -248,7 +248,7 @@
       "url": "https://awesome-dsh-plugin.com/p/taoziliyouchong/dsh-plc-decode/",
       "repo": "https://github.com/taoziliyouchong/dsh-plc-decode",
       "category": "tools",
-      "description": "在 DSH 里读并受控修改工控工程：把 CoDeSys、台达、西门子 S7-200 SMART 的 PLC 工程（.project/.dvp/.smart/.smartlib）与常见触摸屏工程解成可读报告、语义导航与结构化表，程序还能在侧栏按块速览；三个解码程序现在都能部分改——CoDeSys .project…",
+      "description": "在 DSH 里读并受控修改工控工程：把 CoDeSys、台达、西门子 S7-200 SMART、欧姆龙 CX-Programmer 的 PLC 工程（.project/.dvp/.smart/.smartlib/.cxp/.cxt）与常见触摸屏工程解成可读报告、语义导航与结构化表，程序还能在侧栏按块速览；三个解码程序都…",
       "version": "0.4.8",
       "publishedAt": "2026-12-26T02:16:09.000Z"
     },
@@ -358,7 +358,7 @@
       "url": "https://awesome-dsh-plugin.com/p/wwweeerrr123/scidata-pipeline--dsh-plugin/",
       "repo": "https://github.com/wwweeerrr123/scidata-pipeline",
       "category": "tools",
-      "description": "在 DSH 里跑 SciData-Pipeline：用现有 Python CLI 清洗仿真/实验日志 CSV（中位数或均值填充缺失，iqr/mad/zscore/percentile 截断离群值），写出 cleaned.csv 与 summary.json（样本数、均值、标准差、耗时、填充与截断个数），并支持跑批前校验…",
+      "description": "在 DSH 里跑 SciData-Pipeline：用现有 Python CLI 清洗仿真/实验日志 CSV（中位数或均值填充缺失，iqr/mad/zscore/percentile 截断离群值），写出 cleaned.csv 与 summary.json，并支持跑批前校验配置。提供…",
       "version": "0.3.6",
       "publishedAt": "2026-12-26T01:56:26.000Z"
     },
@@ -368,7 +368,7 @@
       "url": "https://awesome-dsh-plugin.com/p/chaot363/dsh-notification-focus/",
       "repo": "https://github.com/chaot363/dsh-notification-focus",
       "category": "notify",
-      "description": "面向 DSH Desktop 的跨平台专注感知通知：Windows / macOS / Linux + Web 回退，支持六语（EN / 简中 / 繁中 / 日本語 / 한국어 / Русский）。任务完成、审批、待输入、出错与空闲提醒；点击跳回会话、可选通知内审批（拒绝 / 去 DSH /…",
+      "description": "面向 DSH Desktop 的跨平台专注感知通知：Windows / macOS / Linux + Web，支持六语（EN / 简中 / 繁中 / 日本語 / 한국어 / Русский）。四分区设置页、可选离席元数据 Webhook（8 种模板）、最短时长过滤、配置 JSON 备份、DSH 0.4…",
       "version": "0.7.1",
       "publishedAt": "2026-12-26T01:53:51.000Z"
     },
