@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T14:57:49.110Z",
+  "generatedAt": "2026-12-26T17:43:50.878Z",
   "total": 9195,
   "newCount": 0,
   "firstRun": false,
@@ -62,6 +62,16 @@
     }
   ],
   "recent": [
+    {
+      "name": "dsh-session-split",
+      "title": "lfslang/dsh-session-split",
+      "url": "https://awesome-dsh-plugin.com/p/lfslang/dsh-session-split/",
+      "repo": "https://github.com/lfslang/dsh-session-split",
+      "category": "ui",
+      "description": "将 DSH 会话区域分割为最多 6 列 × 6 行共 36 个实时会话窗格并共用一个输入框，支持聚焦模式、逐格会话切换/新建/重命名、历史进退、关闭窗格和状态提醒。",
+      "version": "0.5.2",
+      "publishedAt": "2026-12-26T05:30:58.000Z"
+    },
     {
       "name": "dsh-ide-code",
       "title": "learnerssl/dsh-ide-code",
@@ -451,16 +461,6 @@
       "description": "面向 DeepSeek Harness 的 Windows 桌面操控：用语音或文字下达指令，把截图交给已配置的视觉模型，由模型逐步执行鼠标或键盘动作，在悬浮 HUD 显示进度，按 F9 急停。注：注册了未接入 DSH 路由准入的 HTTP 路由。",
       "version": "2.4.12",
       "publishedAt": "2026-12-26T01:33:45.000Z"
-    },
-    {
-      "name": "@kenz1117/dsh-engram",
-      "title": "kenz1117/dsh-engram",
-      "url": "https://awesome-dsh-plugin.com/p/kenz1117/dsh-engram/",
-      "repo": "https://github.com/kenz1117/dsh-engram",
-      "category": "agi",
-      "description": "跨会话长期记忆，纯本地 SQLite：双层分库（用户级 + 按 git origin 隔离的项目级）、FTS5 + 本地向量 RRF 融合检索、强制给出充分性判定的证据门、来源审计链、SM-2 间隔重复复习、巩固蒸馏与衰减遗忘，以及九视图「记忆宫殿」侧栏面板。22 个窄参数工具，无外部服务、无 API Key、无…",
-      "version": "0.13.23",
-      "publishedAt": "2026-12-26T01:32:29.000Z"
     }
   ]
 }
