@@ -40,16 +40,16 @@
 | 订阅（RSS 2.0，热度前 40 条） | [`feed.xml`](https://123caiji.github.io/ai-world/feed.xml) |
 
 <!-- RADAR:START -->
-**最近一次采集**：2026/12/26 17:26:59 · 库内 900 条 · 本轮新增 590 条 · 数据源 57/59 正常（另有 2 个待配置凭据）
+**最近一次采集**：2026/12/26 20:12:33 · 库内 900 条 · 本轮新增 555 条 · 数据源 57/59 正常（另有 2 个待配置凭据）
 
 | 热度 | 条目 | 来源 |
 | ---: | --- | --- |
 | 205 | [ccch1mneyyy/dsh-Go · 今日 +2375 ⭐](https://github.com/ccch1mneyyy/dsh-Go) | GitHub 每日趋势 |
-| 193 | [deepseek-ai/deepseek-harness 涨 392 星](https://github.com/deepseek-ai/deepseek-harness) | GitHub 涨星榜 |
-| 178 | [context-dot-dev/blood-browser · 883 stars](https://github.com/context-dot-dev/blood-browser) | GitHub 新仓库 |
-| 178 | [google-gemini/demolab · 今日 +870 ⭐](https://github.com/google-gemini/demolab) | GitHub 每日趋势 |
-| 178 | [pingdotgg/t3code · 今日 +1281 ⭐](https://github.com/pingdotgg/t3code) | GitHub 每日趋势 |
-| 178 | [stablyai/orca · 今日 +3035 ⭐](https://github.com/stablyai/orca) | GitHub 每日趋势 |
+| 202 | [meta/astryx · 今日 +271 ⭐](https://github.com/meta/astryx) | GitHub 每日趋势 |
+| 193 | [deepseek-ai/deepseek-harness 涨 378 星](https://github.com/deepseek-ai/deepseek-harness) | GitHub 涨星榜 |
+| 190 | [future-agi/future-agi · 今日 +1180 ⭐](https://github.com/future-agi/future-agi) | GitHub 每日趋势 |
+| 183 | [anthropics/claude-code-action · 今日 +251 ⭐](https://github.com/anthropics/claude-code-action) | GitHub 每日趋势 |
+| 178 | [0x0funky/agent-sprite-forge · 今日 +519 ⭐](https://github.com/0x0funky/agent-sprite-forge) | GitHub 每日趋势 |
 <!-- RADAR:END -->
 
 ## 一条情报长什么样
