@@ -40,12 +40,12 @@
 | 订阅（RSS 2.0，热度前 40 条） | [`feed.xml`](https://123caiji.github.io/ai-world/feed.xml) |
 
 <!-- RADAR:START -->
-**最近一次采集**：2026/12/27 15:32:52 · 库内 900 条 · 本轮新增 584 条 · 数据源 57/59 正常（另有 2 个待配置凭据）
+**最近一次采集**：2026/12/27 18:18:24 · 库内 900 条 · 本轮新增 585 条 · 数据源 57/59 正常（另有 2 个待配置凭据）
 
 | 热度 | 条目 | 来源 |
 | ---: | --- | --- |
 | 205 | [ccch1mneyyy/dsh-Go · 今日 +2375 ⭐](https://github.com/ccch1mneyyy/dsh-Go) | GitHub 每日趋势 |
-| 193 | [deepseek-ai/deepseek-harness 涨 371 星](https://github.com/deepseek-ai/deepseek-harness) | GitHub 涨星榜 |
+| 193 | [deepseek-ai/deepseek-harness 涨 374 星](https://github.com/deepseek-ai/deepseek-harness) | GitHub 涨星榜 |
 | 186 | [meta/astryx · 今日 +183 ⭐](https://github.com/meta/astryx) | GitHub 每日趋势 |
 | 179 | [This isn't AI regulation, this is a fucking watch list for Open Source users & developers. Lmao.... ok yes more infromation than I need to...](https://partyon.xyz/@nullagent/117856532810580357) | Mastodon（联邦宇宙） |
 | 178 | [google-gemini/demolab · 今日 +740 ⭐](https://github.com/google-gemini/demolab) | GitHub 每日趋势 |
