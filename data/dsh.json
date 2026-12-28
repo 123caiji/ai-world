@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-28T16:40:57.216Z",
-  "total": 9339,
+  "generatedAt": "2026-12-28T19:27:01.858Z",
+  "total": 9337,
   "newCount": 0,
   "firstRun": false,
   "categories": [
     {
       "name": "ui",
-      "count": 1734
+      "count": 1733
     },
     {
       "name": "tools",
@@ -308,7 +308,7 @@
       "url": "https://awesome-dsh-plugin.com/p/rigelmansid/dsh-flick/",
       "repo": "https://github.com/rigelmansid/dsh-flick",
       "category": "notify",
-      "description": "macOS 菜单栏里的 DSH 伴侣：查看最近会话，并在主界面不可见时直接允许或拒绝权限请求。",
+      "description": "DeepSeek Harness 的 macOS 菜单栏 / Windows 10/11 系统托盘伴侣：主窗口不可见时查看权限请求并选择允许一次或拒绝，还能打开 DSH、新建会话和跳转最近会话。",
       "version": "0.4.0",
       "publishedAt": "2026-12-28T02:20:21.000Z"
     },
@@ -438,7 +438,7 @@
       "url": "https://awesome-dsh-plugin.com/p/Koicik/dsh-auto-effort-think/",
       "repo": "https://github.com/Koicik/dsh-auto-effort-think",
       "category": "model",
-      "description": "本地规则自动判定 DeepSeek Harness 的思考强度档位，按模型声明的档位词表钳位，依据本机历史被重发记录保守上调至多一档，并把会话标题、上下文压缩等廉价宿主调用降到可配置的廉价档（默认 off）。",
+      "description": "本地规则自动判定 DeepSeek Harness 的思考强度档位，按模型声明的档位词表钳位，依据本机历史被重发记录保守上调至多一档，并把会话标题、上下文压缩等廉价宿主调用降到可配置的廉价档（默认 off）。同时修复提示式工具调用泄漏：后端解析器漏掉（接在正文之后）的 tool_call…",
       "version": "0.1.9",
       "publishedAt": "2026-12-28T02:12:00.000Z"
     },
