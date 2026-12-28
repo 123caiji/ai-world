@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T13:55:23.511Z",
+  "generatedAt": "2026-12-28T16:40:57.216Z",
   "total": 9339,
   "newCount": 0,
   "firstRun": false,
@@ -62,6 +62,36 @@
     }
   ],
   "recent": [
+    {
+      "name": "dsh-desktop-remote",
+      "title": "cjb1234567/dsh-desktop-remote",
+      "url": "https://awesome-dsh-plugin.com/p/cjb1234567/dsh-desktop-remote/",
+      "repo": "https://github.com/cjb1234567/dsh-desktop-remote",
+      "category": "remote",
+      "description": "通过可信局域网，从另一台已安装 Harness 的电脑进入远程主机的原生 DeepSeek Harness 界面、工作区与会话，并可操作主机上的 CodeX 与 ACP Agent 工作区；支持连接 URL 导入、Noise IK 业务流量加密、受限文件传输与 Host 本地控制的终端。 插件 0.3.x 要求…",
+      "version": "0.3.8",
+      "publishedAt": "2026-12-28T07:32:02.000Z"
+    },
+    {
+      "name": "@beacon-ai-labs/dsh-explore",
+      "title": "beacon-ai-labs/dsh-explore",
+      "url": "https://awesome-dsh-plugin.com/p/beacon-ai-labs/dsh-explore/",
+      "repo": "https://github.com/beacon-ai-labs/dsh-explore",
+      "category": "tools",
+      "description": "DSH Explore 让你在 DeepSeek Harness 对话里搜索互动作品，在侧栏试玩 AI 游戏、3D 场景和图表，并为支持改编的作品起草带作者署名和原作链接的 Remix 提示词。",
+      "version": "0.6.21",
+      "publishedAt": "2026-12-28T06:15:38.000Z"
+    },
+    {
+      "name": "@aniu66y/dsh-tool-call-guard",
+      "title": "aniu66y-source/dsh-tool-call-guard",
+      "url": "https://awesome-dsh-plugin.com/p/aniu66y-source/dsh-tool-call-guard/",
+      "repo": "https://github.com/aniu66y-source/dsh-tool-call-guard",
+      "category": "security",
+      "description": "在工具调用的 id 或名称为空时，于其进入会话历史前整体拦截，按可配置的有限次数自动重试，并在插件页实时显示拦截统计。",
+      "version": "0.1.7",
+      "publishedAt": "2026-12-28T03:01:08.000Z"
+    },
     {
       "name": "@yulaiz/dsh-quip",
       "title": "YuLaiZ/dsh-quip",
@@ -431,36 +461,6 @@
       "description": "采用 MIT 许可的 DSH 适配器，通过另行安装的官方 Codex CLI 提供对话、DSH 工具及图片输入。",
       "version": "0.2.52",
       "publishedAt": "2026-12-28T02:10:53.000Z"
-    },
-    {
-      "name": "dsh-remote-bridge",
-      "title": "westanke/dsh-remote-bridge",
-      "url": "https://awesome-dsh-plugin.com/p/westanke/dsh-remote-bridge/",
-      "repo": "https://github.com/westanke/dsh-remote-bridge",
-      "category": "remote",
-      "description": "把 DSH 内核的私有 remote 协议翻译成版本化 REST 接口（聊天、会话、文件、设备），供 Android 客户端 dsh-companion 等受信任客户端使用；桌面端在 DSH 设置里提供「手机设置」面板：主列表五张卡（远程访问 / 外网隧道 / 设备 / 回收站 / App…",
-      "version": "4.5.1",
-      "publishedAt": "2026-12-28T02:07:09.000Z"
-    },
-    {
-      "name": "dsh-cgss-idol-theme",
-      "title": "AlyceStocking/dsh-cgss-idol-theme",
-      "url": "https://awesome-dsh-plugin.com/p/AlyceStocking/dsh-cgss-idol-theme/",
-      "repo": "https://github.com/AlyceStocking/dsh-cgss-idol-theme",
-      "category": "theme",
-      "description": "CGSS 偶像主题，提供多角色 Web 配色与卡面、沉浸阅读和可选的 Windows 桌宠。",
-      "version": "1.6.0",
-      "publishedAt": "2026-12-28T02:06:30.000Z"
-    },
-    {
-      "name": "@lienze/dsh-subagent-model-policy",
-      "title": "ChenMuDX/dsh-subagent-model-policy",
-      "url": "https://awesome-dsh-plugin.com/p/ChenMuDX/dsh-subagent-model-policy/",
-      "repo": "https://github.com/ChenMuDX/dsh-subagent-model-policy",
-      "category": "model",
-      "description": "管理子智能体的模型选择：同一工作区共享一套策略库与候选模型池，会话与项目各自选一条策略（固定模型或 Agent 自选），执行洞察记录创建时捕获的策略及实际响应的模型。",
-      "version": "0.7.0",
-      "publishedAt": "2026-12-28T02:05:07.000Z"
     }
   ]
 }
