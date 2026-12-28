@@ -40,16 +40,16 @@
 | 订阅（RSS 2.0，热度前 40 条） | [`feed.xml`](https://123caiji.github.io/ai-world/feed.xml) |
 
 <!-- RADAR:START -->
-**最近一次采集**：2026/12/29 03:27:43 · 库内 900 条 · 本轮新增 583 条 · 数据源 56/59 正常（另有 2 个待配置凭据）
+**最近一次采集**：2026/12/29 06:13:16 · 库内 900 条 · 本轮新增 563 条 · 数据源 57/59 正常（另有 2 个待配置凭据）
 
 | 热度 | 条目 | 来源 |
 | ---: | --- | --- |
 | 205 | [thisnick/agent-wechat · 今日 +873 ⭐](https://github.com/thisnick/agent-wechat) | GitHub 每日趋势 |
 | 205 | [yushui2022/Moltskin-Browser · 今日 +532 ⭐](https://github.com/yushui2022/Moltskin-Browser) | GitHub 每日趋势 |
-| 196 | [deepseek-ai/deepseek-harness 涨 535 星](https://github.com/deepseek-ai/deepseek-harness) | GitHub 涨星榜 |
+| 203 | [ollama/ollama 涨 120 星](https://github.com/ollama/ollama) | GitHub 涨星榜 |
+| 196 | [deepseek-ai/deepseek-harness 涨 526 星](https://github.com/deepseek-ai/deepseek-harness) | GitHub 涨星榜 |
 | 186 | [meta/astryx · 今日 +183 ⭐](https://github.com/meta/astryx) | GitHub 每日趋势 |
 | 179 | [This isn't AI regulation, this is a fucking watch list for Open Source users & developers. Lmao.... ok yes more infromation than I need to...](https://partyon.xyz/@nullagent/117856532810580357) | Mastodon（联邦宇宙） |
-| 178 | [BitterSecurity/Decepticon · 今日 +1547 ⭐](https://github.com/BitterSecurity/Decepticon) | GitHub 每日趋势 |
 <!-- RADAR:END -->
 
 ## 一条情报长什么样
