@@ -40,16 +40,16 @@
 | 订阅（RSS 2.0，热度前 40 条） | [`feed.xml`](https://123caiji.github.io/ai-world/feed.xml) |
 
 <!-- RADAR:START -->
-**最近一次采集**：2026/12/29 22:47:53 · 库内 900 条 · 本轮新增 539 条 · 数据源 57/59 正常（另有 2 个待配置凭据）
+**最近一次采集**：2026/12/30 01:33:27 · 库内 900 条 · 本轮新增 524 条 · 数据源 57/59 正常（另有 2 个待配置凭据）
 
 | 热度 | 条目 | 来源 |
 | ---: | --- | --- |
 | 205 | [thisnick/agent-wechat · 今日 +1875 ⭐](https://github.com/thisnick/agent-wechat) | GitHub 每日趋势 |
-| 205 | [yushui2022/Moltskin-Browser · 今日 +532 ⭐](https://github.com/yushui2022/Moltskin-Browser) | GitHub 每日趋势 |
 | 203 | [ollama/ollama 涨 120 星](https://github.com/ollama/ollama) | GitHub 涨星榜 |
 | 199 | [infiniflow/ragflow · 今日 +273 ⭐](https://github.com/infiniflow/ragflow) | GitHub 每日趋势 |
-| 196 | [deepseek-ai/deepseek-harness 涨 513 星](https://github.com/deepseek-ai/deepseek-harness) | GitHub 涨星榜 |
-| 196 | [andrew-babo/gflow4ai · 1705 stars](https://github.com/andrew-babo/gflow4ai) | GitHub 新仓库 |
+| 196 | [deepseek-ai/deepseek-harness 涨 550 星](https://github.com/deepseek-ai/deepseek-harness) | GitHub 涨星榜 |
+| 192 | [andrew-babo/gflow4ai · 2057 stars](https://github.com/andrew-babo/gflow4ai) | GitHub 新仓库 |
+| 178 | [Panniantong/Agent-Reach · 今日 +1682 ⭐](https://github.com/Panniantong/Agent-Reach) | GitHub 每日趋势 |
 <!-- RADAR:END -->
 
 ## 一条情报长什么样

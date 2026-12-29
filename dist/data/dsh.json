@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T14:47:37.373Z",
+  "generatedAt": "2026-12-29T17:33:10.991Z",
   "total": 9427,
   "newCount": 0,
   "firstRun": false,
@@ -62,6 +62,26 @@
     }
   ],
   "recent": [
+    {
+      "name": "dsh-del-chat",
+      "title": "SLZ2025/dsh-del-chat",
+      "url": "https://awesome-dsh-plugin.com/p/SLZ2025/dsh-del-chat/",
+      "repo": "https://github.com/SLZ2025/dsh-del-chat",
+      "category": "session",
+      "description": "在侧栏会话右键菜单里加「删除归档」：确认框先显示日志体积与投影缓存状态，确认后把已归档会话的 JSONL 日志、投影缓存和工作区记录从磁盘删除。未归档的会话不显示这一项；附件（跨会话共享）与成本账本不动。两条路由都是 DSH 认证 API 通道上的 exact 路由：未认证的调用者得 401，非属主 Peer 得…",
+      "version": "0.4.1",
+      "publishedAt": "2026-12-29T12:03:59.000Z"
+    },
+    {
+      "name": "dsh-open-code-workspace",
+      "title": "SLZ2025/dsh-open-code-workspace",
+      "url": "https://awesome-dsh-plugin.com/p/SLZ2025/dsh-open-code-workspace/",
+      "repo": "https://github.com/SLZ2025/dsh-open-code-workspace",
+      "category": "ui",
+      "description": "在「工作区」标题旁加一个按钮：选择 .code-workspace 文件后，把其中的目录链接成一个多根工作区并在其中新开会话（Windows 用 junction，其他平台用软链接，聚合目录位于 $DSH_HOME/multiroot）。Host 只读取你选中的文件，两条 HTTP 路由都要求 DSH…",
+      "version": "0.2.0",
+      "publishedAt": "2026-12-29T12:01:52.000Z"
+    },
     {
       "name": "dsh-notify-xc",
       "title": "xchannel1987/dsh-notify-xc",
@@ -441,26 +461,6 @@
       "description": "补充任务切换、侧栏会话跳转、Shift+Tab 推理强度切换、工作区文件与内容搜索、当前文件引用，并在快捷键设置页放开单修饰键录制。",
       "version": "2.11.2",
       "publishedAt": "2026-12-29T02:06:57.000Z"
-    },
-    {
-      "name": "@lidaiyue/dsh-ai-news",
-      "title": "lidaiyue/dsh-ai-news",
-      "url": "https://awesome-dsh-plugin.com/p/lidaiyue/dsh-ai-news/",
-      "repo": "https://github.com/lidaiyue/dsh-ai-news",
-      "category": "ui",
-      "description": "在 DSH 会话标题栏展示 Today for AI 轮播快讯，悬浮面板列出前 5 条热点与最新 AI 动态。",
-      "version": "0.1.5",
-      "publishedAt": "2026-12-29T02:06:53.000Z"
-    },
-    {
-      "name": "dsh-acp-client",
-      "title": "lidaiyue/dsh-acp-client",
-      "url": "https://awesome-dsh-plugin.com/p/lidaiyue/dsh-acp-client/",
-      "repo": "https://github.com/lidaiyue/dsh-acp-client",
-      "category": "model",
-      "description": "在智能体预设里选择 CodeBuddy、Claude、Codex、Grok、Antigravity、Kimi Code、GLM、MiniMax Code 或 Qwen Code，主会话通过对应代理的 ACP stdio 进程运行。预设不加载 DSH 工具——工具与权限确认由代理自身提供；同时提供各代理额度提示，并对全部…",
-      "version": "0.5.4",
-      "publishedAt": "2026-12-29T02:06:41.000Z"
     }
   ]
 }
