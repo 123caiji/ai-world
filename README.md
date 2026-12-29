@@ -40,16 +40,16 @@
 | 订阅（RSS 2.0，热度前 40 条） | [`feed.xml`](https://123caiji.github.io/ai-world/feed.xml) |
 
 <!-- RADAR:START -->
-**最近一次采集**：2026/12/29 17:16:25 · 库内 900 条 · 本轮新增 649 条 · 数据源 57/59 正常（另有 2 个待配置凭据）
+**最近一次采集**：2026/12/29 20:02:19 · 库内 900 条 · 本轮新增 557 条 · 数据源 57/59 正常（另有 2 个待配置凭据）
 
 | 热度 | 条目 | 来源 |
 | ---: | --- | --- |
-| 205 | [thisnick/agent-wechat · 今日 +841 ⭐](https://github.com/thisnick/agent-wechat) | GitHub 每日趋势 |
+| 213 | [andrew-babo/gflow4ai · 1081 stars](https://github.com/andrew-babo/gflow4ai) | GitHub 新仓库 |
+| 211 | [infiniflow/ragflow · 今日 +273 ⭐](https://github.com/infiniflow/ragflow) | GitHub 每日趋势 |
+| 205 | [thisnick/agent-wechat · 今日 +1875 ⭐](https://github.com/thisnick/agent-wechat) | GitHub 每日趋势 |
 | 205 | [yushui2022/Moltskin-Browser · 今日 +532 ⭐](https://github.com/yushui2022/Moltskin-Browser) | GitHub 每日趋势 |
 | 203 | [ollama/ollama 涨 120 星](https://github.com/ollama/ollama) | GitHub 涨星榜 |
-| 195 | [deepseek-ai/deepseek-harness 涨 483 星](https://github.com/deepseek-ai/deepseek-harness) | GitHub 涨星榜 |
-| 178 | [opendatalab/MinerU · 今日 +1071 ⭐](https://github.com/opendatalab/MinerU) | GitHub 每日趋势 |
-| 178 | [sergebulaev/linkedin-skills · 今日 +910 ⭐](https://github.com/sergebulaev/linkedin-skills) | GitHub 每日趋势 |
+| 195 | [deepseek-ai/deepseek-harness 涨 493 星](https://github.com/deepseek-ai/deepseek-harness) | GitHub 涨星榜 |
 <!-- RADAR:END -->
 
 ## 一条情报长什么样
