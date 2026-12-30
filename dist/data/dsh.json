@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-30T15:39:20.386Z",
-  "total": 9501,
-  "newCount": 0,
+  "generatedAt": "2026-12-30T18:25:26.907Z",
+  "total": 9500,
+  "newCount": 1,
   "firstRun": false,
   "categories": [
     {
@@ -22,11 +22,11 @@
     },
     {
       "name": "dev",
-      "count": 540
+      "count": 539
     },
     {
       "name": "model",
-      "count": 506
+      "count": 505
     },
     {
       "name": "usage",
@@ -62,6 +62,16 @@
     }
   ],
   "recent": [
+    {
+      "name": "dsh-ai-visual-data-report",
+      "title": "data-ai-platform/dsh-ai-visual-data-report",
+      "url": "https://awesome-dsh-plugin.com/p/data-ai-platform/dsh-ai-visual-data-report/",
+      "repo": "https://github.com/data-ai-platform/dsh-ai-visual-data-report",
+      "category": "docs",
+      "description": "把 AI 数据分析接入 DeepSeek Harness：查数据、做分析，把结论做成 PPT、HTML 和插画报告。",
+      "version": "1.2.4",
+      "publishedAt": "2026-12-30T08:57:04.000Z"
+    },
     {
       "name": "@oxmumu3/dot-dsh-management",
       "title": "oxmumu3/dot-dsh-connector#dot-dsh-management",
@@ -158,7 +168,7 @@
       "url": "https://awesome-dsh-plugin.com/p/fangqiuci/dsh-feiyu-call-tools/",
       "repo": "https://github.com/fangqiuci/dsh-feiyu-call-tools",
       "category": "voice",
-      "description": "在 DSH 侧栏加入“大肥鱼通话”原生面板（通话状态、最近总结、延迟、说话、挂断、换造型、自动接听）、15 秒开机动画入口（进入形象衣橱后点 Console）和本机 MCP 工具；需要本机运行大肥鱼 QQ 通话运行时 r31 或更新版本。",
+      "description": "在 DSH 侧栏加入“大肥鱼通话”原生面板（状态、总结、延迟、说话、挂断、换造型、自动接听、离线保护的完整 Console 入口）、约 18.4 秒带 3D 体积人物的开机动画（进入形象衣橱后点 Console）、12 个本机 MCP 工具（含大肥鱼主动拨打电话）和联动鱼脑的通话记忆；需要本机运行大肥鱼 QQ…",
       "version": "0.7.0",
       "publishedAt": "2026-12-30T02:30:19.000Z"
     },
@@ -451,16 +461,6 @@
       "description": "在 DSH 会话里管理 OneClickVirt 的虚拟机、容器与节点：跨 Proxmox VE、LXD、Incus、Docker、Podman、Containerd、QEMU 与 KubeVirt 列出并查看实例，并对其执行生命周期操作。",
       "version": "20261230.15743.0",
       "publishedAt": "2026-12-30T02:06:45.000Z"
-    },
-    {
-      "name": "@linxin666/dsh-web-all",
-      "title": "zhu1090093659/dsh-web#packages/dsh-web-all",
-      "url": "https://awesome-dsh-plugin.com/p/zhu1090093659/dsh-web--packages-dsh-web-all/",
-      "repo": "https://github.com/zhu1090093659/dsh-web",
-      "category": "ui",
-      "description": "DSH Web UI 插件与皮肤合集：任务看板、git 图、右侧面板、远程移动端 UI、桌宠、实时 token 统计与皮肤中心。",
-      "version": "0.4.43",
-      "publishedAt": "2026-12-30T02:06:37.000Z"
     }
   ]
 }
