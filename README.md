@@ -40,16 +40,16 @@
 | 订阅（RSS 2.0，热度前 40 条） | [`feed.xml`](https://123caiji.github.io/ai-world/feed.xml) |
 
 <!-- RADAR:START -->
-**最近一次采集**：2026/12/30 18:07:56 · 库内 900 条 · 本轮新增 586 条 · 数据源 58/59 正常（另有 2 个待配置凭据）
+**最近一次采集**：2026/12/30 20:54:00 · 库内 900 条 · 本轮新增 553 条 · 数据源 57/59 正常（另有 2 个待配置凭据）
 
 | 热度 | 条目 | 来源 |
 | ---: | --- | --- |
-| 217 | [thisnick/agent-wechat · 今日 +1877 ⭐](https://github.com/thisnick/agent-wechat) | GitHub 每日趋势 |
+| 216 | [yushui2022/Moltskin-Browser · 今日 +480 ⭐](https://github.com/yushui2022/Moltskin-Browser) | GitHub 每日趋势 |
+| 205 | [coreyhaines31/marketingskills · 今日 +375 ⭐](https://github.com/coreyhaines31/marketingskills) | GitHub 每日趋势 |
+| 205 | [infiniflow/ragflow · 今日 +626 ⭐](https://github.com/infiniflow/ragflow) | GitHub 每日趋势 |
 | 203 | [ollama/ollama 涨 120 星](https://github.com/ollama/ollama) | GitHub 涨星榜 |
-| 199 | [infiniflow/ragflow · 今日 +280 ⭐](https://github.com/infiniflow/ragflow) | GitHub 每日趋势 |
-| 196 | [deepseek-ai/deepseek-harness 涨 640 星](https://github.com/deepseek-ai/deepseek-harness) | GitHub 涨星榜 |
-| 190 | [BitterSecurity/Decepticon · 今日 +2508 ⭐](https://github.com/BitterSecurity/Decepticon) | GitHub 每日趋势 |
-| 178 | [0x0funky/agent-sprite-forge · 今日 +2086 ⭐](https://github.com/0x0funky/agent-sprite-forge) | GitHub 每日趋势 |
+| 196 | [deepseek-ai/deepseek-harness 涨 624 星](https://github.com/deepseek-ai/deepseek-harness) | GitHub 涨星榜 |
+| 189 | [firecrawl/firecrawl · 今日 +504 ⭐](https://github.com/firecrawl/firecrawl) | GitHub 每日趋势 |
 <!-- RADAR:END -->
 
 ## 一条情报长什么样
