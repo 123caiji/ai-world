@@ -40,16 +40,16 @@
 | 订阅（RSS 2.0，热度前 40 条） | [`feed.xml`](https://123caiji.github.io/ai-world/feed.xml) |
 
 <!-- RADAR:START -->
-**最近一次采集**：2026/12/31 19:03:12 · 库内 900 条 · 本轮新增 532 条 · 数据源 58/59 正常（另有 2 个待配置凭据）
+**最近一次采集**：2026/12/31 21:48:50 · 库内 900 条 · 本轮新增 531 条 · 数据源 58/59 正常（另有 2 个待配置凭据）
 
 | 热度 | 条目 | 来源 |
 | ---: | --- | --- |
 | 205 | [yushui2022/Moltskin-Browser · 今日 +520 ⭐](https://github.com/yushui2022/Moltskin-Browser) | GitHub 每日趋势 |
-| 194 | [deepseek-ai/deepseek-harness 涨 444 星](https://github.com/deepseek-ai/deepseek-harness) | GitHub 涨星榜 |
+| 193 | [deepseek-ai/deepseek-harness 涨 387 星](https://github.com/deepseek-ai/deepseek-harness) | GitHub 涨星榜 |
 | 191 | [coreyhaines31/marketingskills · 今日 +313 ⭐](https://github.com/coreyhaines31/marketingskills) | GitHub 每日趋势 |
-| 190 | [mattpocock/skills · 今日 +1689 ⭐](https://github.com/mattpocock/skills) | GitHub 每日趋势 |
-| 183 | [Claude Users Never Said Yes To This](https://www.youtube.com/watch?v=wcggb08BiX4) | YouTube · Two Minute Papers |
-| 178 | [firecrawl/firecrawl · 今日 +515 ⭐](https://github.com/firecrawl/firecrawl) | GitHub 每日趋势 |
+| 178 | [mattpocock/skills · 今日 +1482 ⭐](https://github.com/mattpocock/skills) | GitHub 每日趋势 |
+| 178 | [opendatalab/MinerU · 今日 +971 ⭐](https://github.com/opendatalab/MinerU) | GitHub 每日趋势 |
+| 178 | [firecrawl/firecrawl · 今日 +1192 ⭐](https://github.com/firecrawl/firecrawl) | GitHub 每日趋势 |
 <!-- RADAR:END -->
 
 ## 一条情报长什么样
