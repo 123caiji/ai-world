@@ -40,16 +40,16 @@
 | 订阅（RSS 2.0，热度前 40 条） | [`feed.xml`](https://123caiji.github.io/ai-world/feed.xml) |
 
 <!-- RADAR:START -->
-**最近一次采集**：2026/12/31 10:44:42 · 库内 900 条 · 本轮新增 553 条 · 数据源 57/59 正常（另有 2 个待配置凭据）
+**最近一次采集**：2026/12/31 13:31:47 · 库内 900 条 · 本轮新增 552 条 · 数据源 56/59 正常（另有 2 个待配置凭据）
 
 | 热度 | 条目 | 来源 |
 | ---: | --- | --- |
 | 205 | [yushui2022/Moltskin-Browser · 今日 +520 ⭐](https://github.com/yushui2022/Moltskin-Browser) | GitHub 每日趋势 |
 | 205 | [infiniflow/ragflow · 今日 +635 ⭐](https://github.com/infiniflow/ragflow) | GitHub 每日趋势 |
-| 196 | [deepseek-ai/deepseek-harness 涨 543 星](https://github.com/deepseek-ai/deepseek-harness) | GitHub 涨星榜 |
+| 195 | [deepseek-ai/deepseek-harness 涨 491 星](https://github.com/deepseek-ai/deepseek-harness) | GitHub 涨星榜 |
 | 191 | [coreyhaines31/marketingskills · 今日 +313 ⭐](https://github.com/coreyhaines31/marketingskills) | GitHub 每日趋势 |
+| 187 | [opendatalab/MinerU · 今日 +403 ⭐](https://github.com/opendatalab/MinerU) | GitHub 每日趋势 |
 | 178 | [firecrawl/firecrawl · 今日 +515 ⭐](https://github.com/firecrawl/firecrawl) | GitHub 每日趋势 |
-| 178 | [thisnick/agent-wechat · 今日 +1024 ⭐](https://github.com/thisnick/agent-wechat) | GitHub 每日趋势 |
 <!-- RADAR:END -->
 
 ## 一条情报长什么样
