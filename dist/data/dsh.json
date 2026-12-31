@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-31T16:34:08.486Z",
-  "total": 9585,
-  "newCount": 1,
+  "generatedAt": "2026-12-31T19:19:47.932Z",
+  "total": 9583,
+  "newCount": 0,
   "firstRun": false,
   "categories": [
     {
@@ -10,7 +10,7 @@
     },
     {
       "name": "tools",
-      "count": 1528
+      "count": 1527
     },
     {
       "name": "session",
@@ -26,7 +26,7 @@
     },
     {
       "name": "model",
-      "count": 512
+      "count": 511
     },
     {
       "name": "usage",
@@ -118,7 +118,7 @@
       "url": "https://awesome-dsh-plugin.com/p/Qthinoyy/dsh-dispatch/",
       "repo": "https://github.com/Qthinoyy/dsh-dispatch",
       "category": "agi",
-      "description": "把一个任务分发给多个独立顶层对话并行执行：并发队列、depends_on 依赖、按钮卡片审批与系统 Toast、可核对的缺口汇总、失败诊断、Token 用量、子代理可见计数与侧边栏「贪心包工头任务看板」；权限只继承收窄、写范围预检。",
+      "description": "把一个任务分发给多个独立顶层对话并行执行：并发队列、depends_on 依赖、按钮卡片审批与系统 Toast、可核对的缺口汇总、失败诊断、Token 用量、子代理可见计数、侧边栏「贪心包工头任务看板」、可复用能力库（自愈自成长）、分发者轻量协调守卫与主动压缩；权限只继承收窄、写范围预检。",
       "version": "0.7.8",
       "publishedAt": "2026-12-31T02:30:25.000Z"
     },
@@ -128,7 +128,7 @@
       "url": "https://awesome-dsh-plugin.com/p/KannaKuron/dsh-better-workspace/",
       "repo": "https://github.com/KannaKuron/dsh-better-workspace",
       "category": "ui",
-      "description": "DSH 侧边栏「工作区」列表的层级树插件：工作区与会话名称中的 / 即虚拟分组（任意多级），添加工作区的目录流附带「所属分组」弹窗，重命名即时重排；每层行均支持右键操作与外观自定义（颜色、文字发光、字体粗细、原版图标库图标）。",
+      "description": "在 DSH 侧栏按目录和多级分组管理工作区与会话，支持工作区或分组标签切换、树形与平铺视图、按状态筛选、新会话自动归组、拖拽排序和外观自定义。",
       "version": "0.57.0",
       "publishedAt": "2026-12-31T02:29:39.000Z"
     },
@@ -308,7 +308,7 @@
       "url": "https://awesome-dsh-plugin.com/p/feifandiv/dsh-unread-badge/",
       "repo": "https://github.com/feifandiv/dsh-unread-badge",
       "category": "notify",
-      "description": "未读提醒：Dock 图标数字角标，加上工作区标题行的彩色点（红=出错、绿=完成未读、蓝=运行中），折叠也可见；不出声，可与通知类插件共存。",
+      "description": "在侧栏或悬浮球查看同一宿主的跨端任务和全部未读，单列本机历史，并提供 Dock 数字角标和工作区提醒点。",
       "version": "0.4.1",
       "publishedAt": "2026-12-31T02:13:04.000Z"
     },
@@ -358,7 +358,7 @@
       "url": "https://awesome-dsh-plugin.com/p/gehennawu/dsh-acp-agy--plugin/",
       "repo": "https://github.com/gehennawu/dsh-acp-agy",
       "category": "ui",
-      "description": "非官方的 DSH Web 单用户 Antigravity ACP 侧栏聊天客户端，连接本机 agy CLI，支持多会话聊天、操作审批、离线历史记录、终端交接与套餐额度查看，不注册 DSH 模型提供方。注：注册了未接入 DSH 路由准入的 HTTP 路由。",
+      "description": "非官方的 DSH Web 单用户 Antigravity ACP 侧栏聊天客户端，连接本机 agy CLI，支持多会话聊天、操作审批、离线历史记录、终端交接与套餐额度查看，不注册 DSH 模型提供方。",
       "version": "0.5.7",
       "publishedAt": "2026-12-31T02:10:20.000Z"
     },
@@ -428,7 +428,7 @@
       "url": "https://awesome-dsh-plugin.com/p/NoCandles/dsh-stock-bar/",
       "repo": "https://github.com/NoCandles/dsh-stock-bar",
       "category": "ui",
-      "description": "钉在 DSH 窗口顶部的常驻行情条（可折叠成标题栏胶囊，与其它顶栏插件自动排队）：自选与持仓（股数、成本、按币种分开的盈亏）、K 线与分时图（MA、成交量、十字光标、成本线）、五档盘口与委比、交易流水与已实现盈亏、价格预警。AI 复盘可选数据包（日K、分时、多日资金流、ETF…",
+      "description": "钉在 DSH 窗口顶部的股票行情条：自选、持仓盈亏、K 线与盘口、价格预警；带独立模拟盘（AI / 规则自动交易）、量化回测和 AI 复盘。注：注册了未接入 DSH 路由准入的 HTTP 路由。",
       "version": "1.16.13",
       "publishedAt": "2026-12-31T02:01:26.000Z"
     },
@@ -448,7 +448,7 @@
       "url": "https://awesome-dsh-plugin.com/p/johnson-learn/learn.dpharness.tasklist/",
       "repo": "https://github.com/johnson-learn/learn.dpharness.tasklist",
       "category": "workflow",
-      "description": "在输入框上方添加支持多任务的“任务弹窗”，按会话跟踪任务与子任务，支持行内编辑、将新消息草稿按内容分流，并可按配置自动续跑未完成的手工计划。",
+      "description": "npm 包名为 dsh-task-window-popup。在输入框上方添加支持多任务的“任务弹窗”，按会话跟踪任务与子任务，支持行内编辑、将新消息草稿按内容分流，并可按配置自动续跑未完成的手工计划。关键字：任务列表，工作流程，任务窗口，任务编辑。注：注册了未接入 DSH 路由准入的 HTTP 路由。",
       "version": "0.5.4",
       "publishedAt": "2026-12-31T02:00:03.000Z"
     },
