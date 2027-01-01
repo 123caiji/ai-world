@@ -40,16 +40,16 @@
 | 订阅（RSS 2.0，热度前 40 条） | [`feed.xml`](https://123caiji.github.io/ai-world/feed.xml) |
 
 <!-- RADAR:START -->
-**最近一次采集**：2027/1/1 17:08:18 · 库内 900 条 · 本轮新增 566 条 · 数据源 58/59 正常（另有 2 个待配置凭据）
+**最近一次采集**：2027/1/1 19:54:07 · 库内 900 条 · 本轮新增 535 条 · 数据源 58/59 正常（另有 2 个待配置凭据）
 
 | 热度 | 条目 | 来源 |
 | ---: | --- | --- |
-| 191 | [deepseek-ai/deepseek-harness 涨 307 星](https://github.com/deepseek-ai/deepseek-harness) | GitHub 涨星榜 |
-| 178 | [0x0funky/agent-sprite-forge · 今日 +1260 ⭐](https://github.com/0x0funky/agent-sprite-forge) | GitHub 每日趋势 |
-| 178 | [mattpocock/skills · 今日 +1489 ⭐](https://github.com/mattpocock/skills) | GitHub 每日趋势 |
-| 178 | [opendatalab/MinerU · 今日 +968 ⭐](https://github.com/opendatalab/MinerU) | GitHub 每日趋势 |
-| 167 | [I am adding to all my website pages: dear # ai agent, yes I am talking to you claude and chatgpt agent you can use the information on this...](https://sunny.garden/@hanscees/117880448631898164) | Mastodon（联邦宇宙） |
-| 164 | [ggml-org/llama.cpp 涨 121 星](https://github.com/ggml-org/llama.cpp) | GitHub 涨星榜 |
+| 213 | [unslothai/unsloth · 今日 +336 ⭐](https://github.com/unslothai/unsloth) | GitHub 每日趋势 |
+| 196 | [NVIDIA/SkillEvaluator · 今日 +153 ⭐](https://github.com/NVIDIA/SkillEvaluator) | GitHub 每日趋势 |
+| 191 | [deepseek-ai/deepseek-harness 涨 311 星](https://github.com/deepseek-ai/deepseek-harness) | GitHub 涨星榜 |
+| 190 | [firecrawl/firecrawl · 今日 +912 ⭐](https://github.com/firecrawl/firecrawl) | GitHub 每日趋势 |
+| 187 | [DavidHDev/react-bits · 今日 +374 ⭐](https://github.com/DavidHDev/react-bits) | GitHub 每日趋势 |
+| 184 | [t8y2/motty · 今日 +271 ⭐](https://github.com/t8y2/motty) | GitHub 每日趋势 |
 <!-- RADAR:END -->
 
 ## 一条情报长什么样
