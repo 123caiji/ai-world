@@ -40,16 +40,16 @@
 | 订阅（RSS 2.0，热度前 40 条） | [`feed.xml`](https://123caiji.github.io/ai-world/feed.xml) |
 
 <!-- RADAR:START -->
-**最近一次采集**：2027/1/1 11:37:08 · 库内 900 条 · 本轮新增 590 条 · 数据源 58/59 正常（另有 2 个待配置凭据）
+**最近一次采集**：2027/1/1 14:22:43 · 库内 900 条 · 本轮新增 575 条 · 数据源 58/59 正常（另有 2 个待配置凭据）
 
 | 热度 | 条目 | 来源 |
 | ---: | --- | --- |
 | 205 | [yushui2022/Moltskin-Browser · 今日 +520 ⭐](https://github.com/yushui2022/Moltskin-Browser) | GitHub 每日趋势 |
-| 192 | [deepseek-ai/deepseek-harness 涨 348 星](https://github.com/deepseek-ai/deepseek-harness) | GitHub 涨星榜 |
+| 191 | [deepseek-ai/deepseek-harness 涨 314 星](https://github.com/deepseek-ai/deepseek-harness) | GitHub 涨星榜 |
 | 191 | [coreyhaines31/marketingskills · 今日 +313 ⭐](https://github.com/coreyhaines31/marketingskills) | GitHub 每日趋势 |
+| 190 | [0x0funky/agent-sprite-forge · 今日 +1260 ⭐](https://github.com/0x0funky/agent-sprite-forge) | GitHub 每日趋势 |
 | 178 | [mattpocock/skills · 今日 +1489 ⭐](https://github.com/mattpocock/skills) | GitHub 每日趋势 |
 | 178 | [opendatalab/MinerU · 今日 +968 ⭐](https://github.com/opendatalab/MinerU) | GitHub 每日趋势 |
-| 178 | [firecrawl/firecrawl · 今日 +1189 ⭐](https://github.com/firecrawl/firecrawl) | GitHub 每日趋势 |
 <!-- RADAR:END -->
 
 ## 一条情报长什么样
