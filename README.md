@@ -40,12 +40,12 @@
 | 订阅（RSS 2.0，热度前 40 条） | [`feed.xml`](https://123caiji.github.io/ai-world/feed.xml) |
 
 <!-- RADAR:START -->
-**最近一次采集**：2027/1/2 01:25:13 · 库内 900 条 · 本轮新增 527 条 · 数据源 58/59 正常（另有 2 个待配置凭据）
+**最近一次采集**：2027/1/2 04:10:54 · 库内 900 条 · 本轮新增 513 条 · 数据源 58/59 正常（另有 2 个待配置凭据）
 
 | 热度 | 条目 | 来源 |
 | ---: | --- | --- |
 | 198 | [unslothai/unsloth · 今日 +244 ⭐](https://github.com/unslothai/unsloth) | GitHub 每日趋势 |
-| 191 | [deepseek-ai/deepseek-harness 涨 313 星](https://github.com/deepseek-ai/deepseek-harness) | GitHub 涨星榜 |
+| 191 | [deepseek-ai/deepseek-harness 涨 320 星](https://github.com/deepseek-ai/deepseek-harness) | GitHub 涨星榜 |
 | 184 | [NVIDIA/SkillEvaluator · 今日 +153 ⭐](https://github.com/NVIDIA/SkillEvaluator) | GitHub 每日趋势 |
 | 178 | [firecrawl/firecrawl · 今日 +912 ⭐](https://github.com/firecrawl/firecrawl) | GitHub 每日趋势 |
 | 178 | [0x0funky/agent-sprite-forge · 今日 +1260 ⭐](https://github.com/0x0funky/agent-sprite-forge) | GitHub 每日趋势 |
