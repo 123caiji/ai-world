@@ -1,36 +1,36 @@
 {
-  "generatedAt": "2027-01-01T06:22:26.720Z",
-  "total": 9580,
-  "newCount": 0,
+  "generatedAt": "2027-01-01T09:08:02.307Z",
+  "total": 9643,
+  "newCount": 66,
   "firstRun": false,
   "categories": [
     {
       "name": "ui",
-      "count": 1792
+      "count": 1805
     },
     {
       "name": "tools",
-      "count": 1526
+      "count": 1535
     },
     {
       "name": "session",
-      "count": 764
+      "count": 768
     },
     {
       "name": "workflow",
-      "count": 712
+      "count": 722
     },
     {
       "name": "dev",
-      "count": 544
+      "count": 547
     },
     {
       "name": "model",
-      "count": 511
+      "count": 515
     },
     {
       "name": "usage",
-      "count": 449
+      "count": 450
     },
     {
       "name": "memory",
@@ -38,409 +38,89 @@
     },
     {
       "name": "theme",
-      "count": 295
+      "count": 298
     },
     {
       "name": "skill",
-      "count": 293
+      "count": 294
     },
     {
       "name": "remote",
-      "count": 286
+      "count": 287
     },
     {
       "name": "fun",
-      "count": 276
+      "count": 279
     },
     {
       "name": "notify",
-      "count": 261
+      "count": 262
     },
     {
       "name": "security",
-      "count": 250
+      "count": 254
     }
   ],
   "recent": [
     {
-      "name": "dsh-index-dedupe",
-      "title": "luyu-go/dsh-index-dedupe",
-      "url": "https://awesome-dsh-plugin.com/p/luyu-go/dsh-index-dedupe/",
-      "repo": "https://github.com/luyu-go/dsh-index-dedupe",
-      "category": "market",
-      "description": "聚合并去重多个 DSH 插件市场索引源，支持增量更新，并通过本地服务加速插件 README 与图标加载。",
-      "version": "1.1.13",
-      "publishedAt": "2026-12-31T15:03:23.000Z"
-    },
-    {
-      "name": "@beacon-ai-labs/dsh-explore",
-      "title": "beacon-ai-labs/dsh-explore",
-      "url": "https://awesome-dsh-plugin.com/p/beacon-ai-labs/dsh-explore/",
-      "repo": "https://github.com/beacon-ai-labs/dsh-explore",
-      "category": "tools",
-      "description": "DSH Explore 是 Beacon AI Labs 为 DeepSeek Harness 开发的 AI 作品库插件。在对话里搜索 AI 游戏、AI App 交互和数据可视化案例，在侧栏试玩小游戏、探索 3D 场景或看交互图表。可为支持改编的互动作品起草带署名和原作链接的 Remix 提示词。",
-      "version": "0.6.22",
-      "publishedAt": "2026-12-31T08:09:29.000Z"
-    },
-    {
-      "name": "dsh-dongleya",
-      "title": "beacon-ai-labs/dsh-dongleya#html5-courseware-game-3d-picturebook",
-      "url": "https://awesome-dsh-plugin.com/p/beacon-ai-labs/dsh-dongleya/",
-      "repo": "https://github.com/beacon-ai-labs/dsh-dongleya",
-      "category": "tools",
-      "description": "懂了鸭官方互动创作插件：免登录即可创作多端自适应单文件动态课件、3D演示、知识小游戏与绘本并执行本地静态检查，支持一键浏览器授权连接账号、上传及管理云端草稿。",
-      "version": "0.2.5",
-      "publishedAt": "2026-12-31T02:35:24.000Z"
-    },
-    {
-      "name": "dsh-voice-engine",
-      "title": "AIcivilization/dsh-voice-engine",
-      "url": "https://awesome-dsh-plugin.com/p/AIcivilization/dsh-voice-engine/",
-      "repo": "https://github.com/AIcivilization/dsh-voice-engine",
-      "category": "voice",
-      "description": "AI 驱动的声音工作台：说要什么，AI 交改动单，你试听、挑方案、拍板。配音、按角色配音的有声书、按字幕时间重新配音、加背景音乐和音效、克隆声音、转写、实时发音；讯飞、Edge、本机 Ming、小米 MiMo、DeepSeek 语音和任何 OpenAI 兼容的语音免费收费任选，也给别的软件用。",
-      "version": "0.12.1",
-      "publishedAt": "2026-12-31T02:34:12.000Z"
-    },
-    {
-      "name": "dsh-ide-window",
-      "title": "simons-jiang/dsh-ide-window",
-      "url": "https://awesome-dsh-plugin.com/p/simons-jiang/dsh-ide-window/",
-      "repo": "https://github.com/simons-jiang/dsh-ide-window",
-      "category": "ui",
-      "description": "把 DSH 中央面板变成代码工作区：工作区文件树、编辑标签页、带语法高亮的实时源码、LSP 跳转与截图编辑器；打开时自动收起左侧导航栏。",
-      "version": "0.7.7",
-      "publishedAt": "2026-12-31T02:31:26.000Z"
-    },
-    {
-      "name": "@ouyangqiusheng/dsh-dispatch",
-      "title": "Qthinoyy/dsh-dispatch",
-      "url": "https://awesome-dsh-plugin.com/p/Qthinoyy/dsh-dispatch/",
-      "repo": "https://github.com/Qthinoyy/dsh-dispatch",
-      "category": "agi",
-      "description": "把一个任务分发给多个独立顶层对话并行执行：并发队列、depends_on 依赖、按钮卡片审批与系统 Toast、可核对的缺口汇总、失败诊断、Token 用量、子代理可见计数、侧边栏「贪心包工头任务看板」、可复用能力库（自愈自成长）、分发者轻量协调守卫与主动压缩；权限只继承收窄、写范围预检。",
-      "version": "0.7.8",
-      "publishedAt": "2026-12-31T02:30:25.000Z"
-    },
-    {
-      "name": "dsh-better-workspace",
-      "title": "KannaKuron/dsh-better-workspace",
-      "url": "https://awesome-dsh-plugin.com/p/KannaKuron/dsh-better-workspace/",
-      "repo": "https://github.com/KannaKuron/dsh-better-workspace",
-      "category": "ui",
-      "description": "在 DSH 侧栏按目录和多级分组管理工作区与会话，支持工作区或分组标签切换、树形与平铺视图、按状态筛选、新会话自动归组、拖拽排序和外观自定义。",
-      "version": "0.57.0",
-      "publishedAt": "2026-12-31T02:29:39.000Z"
-    },
-    {
-      "name": "@yanglaofish/dsh-skill-manager",
-      "title": "yanglaofish/dsh-skill-manager",
-      "url": "https://awesome-dsh-plugin.com/p/yanglaofish/dsh-skill-manager/",
-      "repo": "https://github.com/yanglaofish/dsh-skill-manager",
-      "category": "skill",
-      "description": "DeepSeek Harness 技能生命周期管理：技能库（纯技能池）、工作区启用白名单、会话勾选三层模型；Web 设置面板与对话页内嵌视图，支持技能文件浏览/编辑、zip 与文件夹批量导入、引擎实际加载校验。",
-      "version": "4.4.0",
-      "publishedAt": "2026-12-31T02:29:14.000Z"
-    },
-    {
-      "name": "dsh-token-bar",
-      "title": "LobotomyCorporation/dsh-token-bar",
-      "url": "https://awesome-dsh-plugin.com/p/LobotomyCorporation/dsh-token-bar/",
-      "repo": "https://github.com/LobotomyCorporation/dsh-token-bar",
-      "category": "usage",
-      "description": "在每条回复的图标行里画一条单轮用量条：灰/黄/绿分段条配百分比图例，显示该轮未缓存输入、缓存读取与输出的拆分与各自占比。",
-      "version": "0.2.8",
-      "publishedAt": "2026-12-31T02:23:13.000Z"
-    },
-    {
-      "name": "dsh-tokenbank-provider",
-      "title": "skillpie/dsh-plugins#dsh-tokenbank-provider",
-      "url": "https://awesome-dsh-plugin.com/p/skillpie/dsh-plugins--dsh-tokenbank-provider/",
-      "repo": "https://github.com/skillpie/dsh-plugins",
-      "category": "model",
-      "description": "DSH免费模型、SKILL创作变现、查券助手，SkillPie 旗下TokenBank、技能市场、微小券一键装机。注：注册了未接入 DSH 路由准入的 HTTP 路由。",
-      "version": "2.0.26",
-      "publishedAt": "2026-12-31T02:22:59.000Z"
-    },
-    {
-      "name": "dsh-cost-meter",
-      "title": "Han-1413141/dsh-cost-meter",
-      "url": "https://awesome-dsh-plugin.com/p/Han-1413141/dsh-cost-meter/",
-      "repo": "https://github.com/Han-1413141/dsh-cost-meter",
-      "category": "usage",
-      "description": "会话与当日 API 费用统计、预算图框（已用%）、官方余额、历史看板，支持峰谷计价与官方价格一键同步。",
-      "version": "1.9.146",
-      "publishedAt": "2026-12-31T02:22:31.000Z"
-    },
-    {
-      "name": "dsh-undo-delete-file-snapshot-undovault",
-      "title": "gifts1912/undo-delete-file-snapshot-undovault#harness",
-      "url": "https://awesome-dsh-plugin.com/p/gifts1912/undo-delete-file-snapshot-undovault--packages-harness/",
-      "repo": "https://github.com/gifts1912/undo-delete-file-snapshot-undovault",
-      "category": "tools",
-      "description": "AI误删恢复与文件快照回滚 · UndoVault：agent 用命令删除、移动、覆盖文件前，先自动给受影响的文件拍快照；删错了打开时间线，看清哪些文件没了、改了什么，一键恢复原位。不依赖 git，快照只存本机。",
-      "version": "0.1.26",
-      "publishedAt": "2026-12-31T02:22:11.000Z"
-    },
-    {
-      "name": "dsh-ai-humanizer-chinese-rewrite-plaintone",
-      "title": "gifts1912/ai-humanizer-chinese-rewrite-plaintone#harness",
-      "url": "https://awesome-dsh-plugin.com/p/gifts1912/ai-humanizer-chinese-rewrite-plaintone--packages-harness/",
-      "repo": "https://github.com/gifts1912/ai-humanizer-chinese-rewrite-plaintone",
-      "category": "tools",
-      "description": "去AI味改写与文章润色 · PlainTone：逐句标出AI腔和套话（空话开头、排比堆叠），只改这些句子，做文案润色并把套话改得更口语化，核对数字和引语，输出带修订痕迹的 Word；检测在本机运行。",
-      "version": "0.3.29",
-      "publishedAt": "2026-12-31T02:21:44.000Z"
-    },
-    {
-      "name": "dsh-pdf-word-excel-ppt-docx-wps-office-document-viewer-preview-docpeek",
-      "title": "gifts1912/pdf-word-excel-ppt-docx-wps-office-document-viewer-preview-docpeek#harness",
-      "url": "https://awesome-dsh-plugin.com/p/gifts1912/pdf-word-excel-ppt-docx-wps-office-document-viewer-preview-docpeek--packages-harness/",
-      "repo": "https://github.com/gifts1912/pdf-word-excel-ppt-docx-wps-office-document-viewer-preview-docpeek",
-      "category": "docs",
-      "description": "Office文档预览与PDF预览 · DocPeek：Word预览、Excel预览、PPT预览、WPS文档预览，Pages、Numbers、Keynote也能开，Excel图表正常显示；Pages转Word、WPS转Office。本机处理。",
-      "version": "0.1.13",
-      "publishedAt": "2026-12-31T02:21:36.000Z"
-    },
-    {
-      "name": "@joekytc/dsh-swarm",
-      "title": "joekytc/dsh-swarm",
-      "url": "https://awesome-dsh-plugin.com/p/joekytc/dsh-swarm/",
-      "repo": "https://github.com/joekytc/dsh-swarm",
+      "name": "dsh-yaoking-company-office",
+      "title": "YaoJunhaoya/dsh-yaoking-company-office",
+      "url": "https://awesome-dsh-plugin.com/p/YaoJunhaoya/dsh-yaoking-company-office/",
+      "repo": "https://github.com/YaoJunhaoya/dsh-yaoking-company-office",
       "category": "workflow",
-      "description": "一个受管的智能体蜂群（swarm）：六种专职 DSH 智能体——编排、规划、知识库桥接、开发，以及方案评审与代码评审——把需求转化为严格阶段流水线；每阶段交付必须先以结构化证据自证，下一阶段才放行；评审只读、代码仅评审通过后合并，追加式事件日志支持全程回放与审计，实时看板同步展示。其设计灵感源自 Hermes…",
-      "version": "0.5.9",
-      "publishedAt": "2026-12-31T02:20:01.000Z"
+      "description": "DSH 插件，把单人 AI 会话变成带项目经理和并行工作区的开发团队。",
+      "version": "1.9.0",
+      "publishedAt": "2027-01-01T02:36:46.000Z"
     },
     {
-      "name": "dsh-kaogong",
-      "title": "xuanyuanchumo/dsh-kaogong",
-      "url": "https://awesome-dsh-plugin.com/p/xuanyuanchumo/dsh-kaogong/",
-      "repo": "https://github.com/xuanyuanchumo/dsh-kaogong",
-      "category": "tools",
-      "description": "离线公务员备考整合平台，整合 16 个上游开源题库（全量约 2.2 GB）：跨源去重的统一题库池（87,434 题，FTS5 中文全文检索 + 跨源聚合检索，一次看清一个考点在各语料库里的不同讲法），1,683 套真题卷支持限时模考/逐题学习/全卷自答对照三模式，提供 SRS…",
-      "version": "1.56.6",
-      "publishedAt": "2026-12-31T02:18:52.000Z"
-    },
-    {
-      "name": "dsh-finishing-bell",
-      "title": "ComplicatedWinds/dsh-finishing-bell",
-      "url": "https://awesome-dsh-plugin.com/p/ComplicatedWinds/dsh-finishing-bell/",
-      "repo": "https://github.com/ComplicatedWinds/dsh-finishing-bell",
-      "category": "notify",
-      "description": "为任务完成、等待审批和工作出错提供独立的应用内提示音，支持自定义铃声、审批延迟提醒及仅后台提醒。",
-      "version": "0.1.4",
-      "publishedAt": "2026-12-31T02:18:49.000Z"
-    },
-    {
-      "name": "dsh-scidata-plugin",
-      "title": "wwweeerrr123/scidata-pipeline#dsh-plugin",
-      "url": "https://awesome-dsh-plugin.com/p/wwweeerrr123/scidata-pipeline--dsh-plugin/",
-      "repo": "https://github.com/wwweeerrr123/scidata-pipeline",
-      "category": "tools",
-      "description": "SciData-Pipeline 的 DSH 只读审计插件：内嵌纯视频数据面板+悬浮审计窗，仅识别当前对话真实数据，单列表倒序展示，派生结果确认删除、原始输入只读保护。",
-      "version": "0.3.30",
-      "publishedAt": "2026-12-31T02:16:11.000Z"
-    },
-    {
-      "name": "dsh-feishu-link",
-      "title": "lanbohello163/dsh-feishu-link",
-      "url": "https://awesome-dsh-plugin.com/p/lanbohello163/dsh-feishu-link/",
-      "repo": "https://github.com/lanbohello163/dsh-feishu-link",
-      "category": "remote",
-      "description": "把飞书国内版单聊接入本地 DeepSeek Harness：支持流式回复、工具审批、提问卡片、技能调用、文件收发、运行中会话同步反馈与任务通知。",
-      "version": "0.3.6",
-      "publishedAt": "2026-12-31T02:16:00.000Z"
-    },
-    {
-      "name": "@fanfan4589/dsh-skill-cn",
-      "title": "feifandiv/dsh-skill-cn",
-      "url": "https://awesome-dsh-plugin.com/p/feifandiv/dsh-skill-cn/",
-      "repo": "https://github.com/feifandiv/dsh-skill-cn",
-      "category": "ui",
-      "description": "在 `/` 菜单里按中文技能名搜索：输入 `/与神对话` 命中 `ff-yushen-duihua`，选中插入真实英文技能名。",
-      "version": "1.0.1",
-      "publishedAt": "2026-12-31T02:15:33.000Z"
-    },
-    {
-      "name": "@lingxiao-daniel/dsh-personal-workbench",
-      "title": "lingxiao-daniel/dsh-personal-workbench-zentao",
-      "url": "https://awesome-dsh-plugin.com/p/lingxiao-daniel/dsh-personal-workbench-zentao/",
-      "repo": "https://github.com/lingxiao-daniel/dsh-personal-workbench-zentao",
-      "category": "tools",
-      "description": "禅道个人工作台：把我创建的或指派给我的需求、缺陷、任务与线下任务汇总到一个面板，带可配置的风险引擎（逾期、临近到期、停滞、阻塞排序），并注册 7 个工具供 Agent 读写。",
-      "version": "0.1.6",
-      "publishedAt": "2026-12-31T02:15:01.000Z"
-    },
-    {
-      "name": "@fanfan4589/dsh-md-live-edit",
-      "title": "feifandiv/dsh-md-live-edit",
-      "url": "https://awesome-dsh-plugin.com/p/feifandiv/dsh-md-live-edit/",
-      "repo": "https://github.com/feifandiv/dsh-md-live-edit",
-      "category": "docs",
-      "description": "在右侧边栏的 Markdown 预览里直接编辑：点文本块就地改，⌘/Ctrl+Enter 保存写回文件；随时可切回内置只读渲染。",
-      "version": "1.1.3",
-      "publishedAt": "2026-12-31T02:13:37.000Z"
-    },
-    {
-      "name": "@fanfan4589/dsh-annotation",
-      "title": "feifandiv/dsh-annotation",
-      "url": "https://awesome-dsh-plugin.com/p/feifandiv/dsh-annotation/",
-      "repo": "https://github.com/feifandiv/dsh-annotation",
-      "category": "ui",
-      "description": "给 DeepSeek Harness 的回复和侧边栏文档加划词标注，聚合成输入框卡片并一键发给 AI，右侧边栏可查看列表。",
-      "version": "2.7.1",
-      "publishedAt": "2026-12-31T02:13:27.000Z"
-    },
-    {
-      "name": "dsh-ide-code",
-      "title": "learnerssl/dsh-ide-code",
-      "url": "https://awesome-dsh-plugin.com/p/learnerssl/dsh-ide-code/",
-      "repo": "https://github.com/learnerssl/dsh-ide-code",
-      "category": "dev",
-      "description": "给 DeepSeek Harness 的 IDE 模式：把主面板变成 Monaco 工作台，左侧文件树、Git、SSH 与真实终端，右侧保留官方会话。",
-      "version": "1.19.16",
-      "publishedAt": "2026-12-31T02:13:05.000Z"
-    },
-    {
-      "name": "@fanfan4589/dsh-unread-badge",
-      "title": "feifandiv/dsh-unread-badge",
-      "url": "https://awesome-dsh-plugin.com/p/feifandiv/dsh-unread-badge/",
-      "repo": "https://github.com/feifandiv/dsh-unread-badge",
-      "category": "notify",
-      "description": "在侧栏或悬浮球查看同一宿主的跨端任务和全部未读，单列本机历史，并提供 Dock 数字角标和工作区提醒点。",
-      "version": "0.4.1",
-      "publishedAt": "2026-12-31T02:13:04.000Z"
-    },
-    {
-      "name": "@fanfan4589/dsh-skins",
-      "title": "feifandiv/dsh-skins",
-      "url": "https://awesome-dsh-plugin.com/p/feifandiv/dsh-skins/",
-      "repo": "https://github.com/feifandiv/dsh-skins",
-      "category": "theme",
-      "description": "两套全局皮肤（暖纸象牙白 / 墨暖炭黑），开关在「设置 → 通用 → 皮肤」；只改颜色变量，不动布局、字号与功能，关掉即回官方外观。",
-      "version": "1.1.1",
-      "publishedAt": "2026-12-31T02:12:59.000Z"
-    },
-    {
-      "name": "dsh-soul-shaper",
-      "title": "74sharlock/dsh-soul-shaper",
-      "url": "https://awesome-dsh-plugin.com/p/74sharlock/dsh-soul-shaper/",
-      "repo": "https://github.com/74sharlock/dsh-soul-shaper",
+      "name": "dsh-aiyayi",
+      "title": "BayiHY/dsh-aiyayi",
+      "url": "https://awesome-dsh-plugin.com/p/BayiHY/dsh-aiyayi/",
+      "repo": "https://github.com/BayiHY/dsh-aiyayi",
       "category": "identity",
-      "description": "DSH 角色卡插件：给每个对话一个长期角色。每张卡包含名称、描述、性格、示例对话、主提示和后置指令六个字段，每个会话独立选角，每轮都按卡提醒，聊多少轮都不漂移；改卡和切换下一轮即生效。",
-      "version": "0.1.3",
-      "publishedAt": "2026-12-31T02:12:57.000Z"
+      "description": "陪伴人格预设：持久记忆、在线状态心跳、主动问候更新，并附带内置 fetch 与 CDP 联网工具的小伙伴子代理。",
+      "version": "1.39.3",
+      "publishedAt": "2027-01-01T02:30:48.000Z"
     },
     {
-      "name": "dsh-my-notion",
-      "title": "zyggood/dsh-my-notion",
-      "url": "https://awesome-dsh-plugin.com/p/zyggood/dsh-my-notion/",
-      "repo": "https://github.com/zyggood/dsh-my-notion",
-      "category": "docs",
-      "description": "基于本地 SQLite 的 Notion 风格知识库与多视图数据库插件，支持嵌套页面、块编辑、[[页面链接]]、FTS5 全文检索与按需懒加载 TipTap 编辑器。",
-      "version": "0.3.2",
-      "publishedAt": "2026-12-31T02:12:51.000Z"
-    },
-    {
-      "name": "dsh-remote",
-      "title": "flymysql/dsh-remote",
-      "url": "https://awesome-dsh-plugin.com/p/flymysql/dsh-remote/",
-      "repo": "https://github.com/flymysql/dsh-remote",
-      "category": "remote",
-      "description": "DSH 的 SSH 远程工作区：多主机项目并行、文件浏览与编辑、递归搜索、终端、Git 差异，以及 Agent 远程编辑、构建与测试；可选 IDE 布局。",
-      "version": "2.8.2",
-      "publishedAt": "2026-12-31T02:12:41.000Z"
-    },
-    {
-      "name": "dsh-acp-agy",
-      "title": "gehennawu/dsh-acp-agy#plugin",
-      "url": "https://awesome-dsh-plugin.com/p/gehennawu/dsh-acp-agy--plugin/",
-      "repo": "https://github.com/gehennawu/dsh-acp-agy",
-      "category": "ui",
-      "description": "非官方的 DSH Web 单用户 Antigravity ACP 侧栏聊天客户端，连接本机 agy CLI，支持多会话聊天、操作审批、离线历史记录、终端交接与套餐额度查看，不注册 DSH 模型提供方。",
-      "version": "0.5.7",
-      "publishedAt": "2026-12-31T02:10:20.000Z"
-    },
-    {
-      "name": "@dely0/dsh-personal-workbench",
-      "title": "Dely0/dsh-personal-workbench",
-      "url": "https://awesome-dsh-plugin.com/p/Dely0/dsh-personal-workbench/",
-      "repo": "https://github.com/Dely0/dsh-personal-workbench",
-      "category": "workflow",
-      "description": "日历 + 层级任务个人工作台：AI 辅助澄清、咨询、拆解、执行（用户验收）与复盘，支持到期提醒与按任务组织的 AI 会话工作区。",
-      "version": "1.19.0",
-      "publishedAt": "2026-12-31T02:09:37.000Z"
-    },
-    {
-      "name": "feiyu-brain",
-      "title": "fangqiuci/feiyu-brain",
-      "url": "https://awesome-dsh-plugin.com/p/fangqiuci/feiyu-brain/",
-      "repo": "https://github.com/fangqiuci/feiyu-brain",
-      "category": "memory",
-      "description": "以人设为身份、思维与模型 1:1 的大脑内核（3.1.8，23 个工具）：会褪色的六层记忆、五激素情绪、五源人格漂移；思维层改成静态协议 + 动态判断，鱼脑内知道时间和节日、意义问用户学；支持冷启动、换模型回放、主动找人、记得回过谁；DSH / AstrBot / MaiBot 适配 + 可离开 DSH 的 HTTP…",
-      "version": "3.7.1",
-      "publishedAt": "2026-12-31T02:09:20.000Z"
-    },
-    {
-      "name": "@mugencomic/dsh-comfyui",
-      "title": "mugencomic/dsh-comfyui",
-      "url": "https://awesome-dsh-plugin.com/p/mugencomic/dsh-comfyui/",
-      "repo": "https://github.com/mugencomic/dsh-comfyui",
-      "category": "tools",
-      "description": "把本机 ComfyUI 工作流注册成 DSH 工具，用来生图、图像编辑、扩图、视频与语音，并带资产画廊、按工作流挂的提示词技能和多图输入。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。",
-      "version": "1.0.2",
-      "publishedAt": "2026-12-31T02:08:33.000Z"
-    },
-    {
-      "name": "dsh-test-framework",
-      "title": "liujianqiao701/dsh-test-framework",
-      "url": "https://awesome-dsh-plugin.com/p/liujianqiao701/dsh-test-framework/",
-      "repo": "https://github.com/liujianqiao701/dsh-test-framework",
-      "category": "workflow",
-      "description": "DSH 测试工作框架：把空文件夹初始化为产品、模块、版本、报告与归档目录树，注册 7 个 test_framework_* 工具与 4 个运行时技能，并提供提示词级闸门——开测前报告需求文档拆分、版本、跨文档关联与环境账密中尚未登记的部分。需先配置 playwright MCP（无替代路径）。",
-      "version": "0.4.1",
-      "publishedAt": "2026-12-31T02:07:30.000Z"
-    },
-    {
-      "name": "dsh-small-mcp-server",
-      "title": "liujianqiao701/dsh-small-mcp-server",
-      "url": "https://awesome-dsh-plugin.com/p/liujianqiao701/dsh-small-mcp-server/",
-      "repo": "https://github.com/liujianqiao701/dsh-small-mcp-server",
-      "category": "ui",
-      "description": "DSH 设置面板里的 MCP 服务管理器：列出 / 新增 / 编辑 / 删除 / 启停 mcp-client loader 条目；每个中间状态各自显示，且未保存的草稿不会被悄悄提交。",
-      "version": "0.4.0",
-      "publishedAt": "2026-12-31T02:05:00.000Z"
-    },
-    {
-      "name": "dsh-control-workbench",
-      "title": "shalockcurry-sketch/dsh-study-workbench#dsh-control-workbench",
-      "url": "https://awesome-dsh-plugin.com/p/shalockcurry-sketch/dsh-study-workbench--plugin-dsh-control-workbench/",
-      "repo": "https://github.com/shalockcurry-sketch/dsh-study-workbench",
-      "category": "workflow",
-      "description": "面向任意专业的 DSH 学习工作台：通用核心提供五个分支页签与独立的课表日历、15 个功能开关（8 个学习技能 + 7 个行为开关）、本地学习台账与 AI 家教入口，内置控制专业包作为可替换示例。",
-      "version": "1.14.0",
-      "publishedAt": "2026-12-31T02:01:33.000Z"
-    },
-    {
-      "name": "dsh-stock-bar",
-      "title": "NoCandles/dsh-stock-bar",
-      "url": "https://awesome-dsh-plugin.com/p/NoCandles/dsh-stock-bar/",
-      "repo": "https://github.com/NoCandles/dsh-stock-bar",
-      "category": "ui",
-      "description": "钉在 DSH 窗口顶部的股票行情条：自选、持仓盈亏、K 线与盘口、价格预警；带独立模拟盘（AI / 规则自动交易）、量化回测和 AI 复盘。注：注册了未接入 DSH 路由准入的 HTTP 路由。",
-      "version": "1.16.13",
-      "publishedAt": "2026-12-31T02:01:26.000Z"
-    },
-    {
-      "name": "dsh-superagent-fleet",
-      "title": "geyonder/dsh-superagent-fleet#package",
-      "url": "https://awesome-dsh-plugin.com/p/geyonder/dsh-superagent-fleet--package/",
-      "repo": "https://github.com/geyonder/dsh-superagent-fleet",
+      "name": "dsh-my-prompt",
+      "title": "RayW999/dsh-my-prompt",
+      "url": "https://awesome-dsh-plugin.com/p/RayW999/dsh-my-prompt/",
+      "repo": "https://github.com/RayW999/dsh-my-prompt",
       "category": "session",
-      "description": "给 DeepSeek Harness 装上个人助理、智能调度和跨工具记忆——一个入口管完你所有的 AI 工作（零依赖纯本地 · 支持 DSH 0.3.0）：4 层可遗忘纯 Markdown 个人记忆、0-Token 桌面提醒与可选 Webhook、只读跨项目委托、一句话路由选模型与手机单手控场。",
-      "version": "0.16.1",
-      "publishedAt": "2026-12-31T02:00:34.000Z"
+      "description": "1. 归档你在当前 DSH 中发过的历史提示词，支持搜索、筛选、去重、屏蔽、一键复制和打开来源会话。 2. “我的提示词”统一收藏：支持分类、标签、备注、标星、搜索，以及导入导出。 3. 内置 12 个场景、328 条精选提示词（写需求、头脑风暴、分析决策、代码审查、设计、计划与规划、写作、沟通、学习、调研、角色模拟、…",
+      "version": "0.6.1",
+      "publishedAt": "2027-01-01T02:29:27.000Z"
+    },
+    {
+      "name": "dsh-connect-doubao",
+      "title": "Wahwayhale/dsh-connect-doubao",
+      "url": "https://awesome-dsh-plugin.com/p/Wahwayhale/dsh-connect-doubao/",
+      "repo": "https://github.com/Wahwayhale/dsh-connect-doubao",
+      "category": "model",
+      "description": "在 Windows x64 上通过官方豆包 CLI 接入 DeepSeek Harness，支持多模型流式对话、读图、Seedream 生图与改图、按权限启用工具、积分明细和云端会话管理，可按需开启云端会话同步删除。",
+      "version": "3.1.0",
+      "publishedAt": "2027-01-01T02:29:09.000Z"
+    },
+    {
+      "name": "dsh-global-todo",
+      "title": "LUgABeEEE/dsh-global-todo",
+      "url": "https://awesome-dsh-plugin.com/p/LUgABeEEE/dsh-global-todo/",
+      "repo": "https://github.com/LUgABeEEE/dsh-global-todo",
+      "category": "ui",
+      "description": "侧边栏里的全局跨会话待办清单，人和 agent 共用同一份：十个 global_todo_* 工具可在任意会话中新增、批量抓取、修改、挂文档与链接、追加进展记录、标记完成；每条待办可按四种方式交给 agent 会话，派发结果记回条目本身。清单存成一个 JSON 文件。",
+      "version": "0.23.13",
+      "publishedAt": "2027-01-01T02:22:53.000Z"
+    },
+    {
+      "name": "dsh-cnb",
+      "title": "useragent-1/dsh-cnb",
+      "url": "https://awesome-dsh-plugin.com/p/useragent-1/dsh-cnb/",
+      "repo": "https://github.com/useragent-1/dsh-cnb",
+      "category": "model",
+      "description": "在 DSH 里管理 CNB（cnb.cool），共八个页签：微信扫码登录与多账户凭证库、仓库与云原生开发环境管理、1600+ 模板市场（一键部署会自动配好数据库、端口与登录凭据）、组织用量统计、NPC 任务派发、CNB AI 网关接入，以及针对平台存活上限的保活规划。它的 HTTP 路由没有 DSH…",
+      "version": "0.35.3",
+      "publishedAt": "2027-01-01T02:22:19.000Z"
     },
     {
       "name": "dsh-task-window-popup",
@@ -449,18 +129,338 @@
       "repo": "https://github.com/johnson-learn/learn.dpharness.tasklist",
       "category": "workflow",
       "description": "npm 包名为 dsh-task-window-popup。在输入框上方添加支持多任务的“任务弹窗”，按会话跟踪任务与子任务，支持行内编辑、将新消息草稿按内容分流，并可按配置自动续跑未完成的手工计划。关键字：任务列表，工作流程，任务窗口，任务编辑。注：注册了未接入 DSH 路由准入的 HTTP 路由。",
-      "version": "0.5.4",
-      "publishedAt": "2026-12-31T02:00:03.000Z"
+      "version": "0.5.14",
+      "publishedAt": "2027-01-01T02:22:13.000Z"
     },
     {
-      "name": "@kenz1117/dsh-ui-usage-billing",
-      "title": "kenz1117/dsh-ui-usage-billing",
-      "url": "https://awesome-dsh-plugin.com/p/kenz1117/dsh-ui-usage-billing/",
-      "repo": "https://github.com/kenz1117/dsh-ui-usage-billing",
+      "name": "@ztqing4agents/dsh-notify",
+      "title": "Ztqing4Agents/dsh-notify",
+      "url": "https://awesome-dsh-plugin.com/p/Ztqing4Agents/dsh-notify/",
+      "repo": "https://github.com/Ztqing4Agents/dsh-notify",
+      "category": "notify",
+      "description": "DeepSeek Harness 原生桌面通知插件，保留应用原生图标，支持多窗口去重与插件详情页设置。注：注册了 auth: 'anonymous' 的 HTTP 路由（不经过 DSH 宿主登录态准入）。",
+      "version": "0.2.1",
+      "publishedAt": "2027-01-01T02:21:57.000Z"
+    },
+    {
+      "name": "dsh-multitab",
+      "title": "xiaonerner0821/dsh-multi-session",
+      "url": "https://awesome-dsh-plugin.com/p/xiaonerner0821/dsh-multi-session/",
+      "repo": "https://github.com/xiaonerner0821/dsh-multi-session",
+      "category": "ui",
+      "description": "DSH Web 与桌面端的会话标签栏：像浏览器标签一样同时打开多个会话，可把标签归入可折叠的彩色工作区、固定与拖拽排序，带四态状态点、最近关闭与撤销；Windows 桌面端还可放在标题栏里。npm 包名为 dsh-multitab。",
+      "version": "0.9.20",
+      "publishedAt": "2027-01-01T02:17:41.000Z"
+    },
+    {
+      "name": "dsh-pixel-mascots",
+      "title": "DumiFlex/pixel-mascots#plugin",
+      "url": "https://awesome-dsh-plugin.com/p/DumiFlex/pixel-mascots--plugin/",
+      "repo": "https://github.com/DumiFlex/pixel-mascots",
+      "category": "fun",
+      "description": "在输入框旁放置八只像素风动态桌宠，跟随会话状态变化并在需要你时提醒，支持喂食、换装以及加入自制桌宠。注：注册了未接入 DSH 路由准入的 HTTP 路由。",
+      "version": "1.9.1",
+      "publishedAt": "2027-01-01T02:15:01.000Z"
+    },
+    {
+      "name": "dsh-metaontic-cgi",
+      "title": "wxsimon2022/dsh-metaontic-cgi",
+      "url": "https://awesome-dsh-plugin.com/p/wxsimon2022/dsh-metaontic-cgi/",
+      "repo": "https://github.com/wxsimon2022/dsh-metaontic-cgi",
+      "category": "workflow",
+      "description": "根据商品简报设计 CGI 广告分镜、核对商品声明依据并生成 Seedance 逐镜提示词（需 DSH ≥ 0.2.0、Node.js ≥ 22.12.0）。",
+      "version": "0.1.67",
+      "publishedAt": "2027-01-01T02:09:12.000Z"
+    },
+    {
+      "name": "@v587d/capital-generation",
+      "title": "v587d/capital-generation",
+      "url": "https://awesome-dsh-plugin.com/p/v587d/capital-generation/",
+      "repo": "https://github.com/v587d/capital-generation",
+      "category": "tools",
+      "description": "中国 A 股金融数据 MCP server：11 个 fin_data__* 工具（行情/K线/财务/日历/特色数据/公告/EDB/对账/基金/指数），同花顺免费官方 REST 主干 + AKShare 兜底 + Wind 独家域，降级全程可观测；上下文压缩（实测结果侧 -72.2%）；离线 10 年数据湖；BYOK…",
+      "version": "2.45.0",
+      "publishedAt": "2027-01-01T02:08:17.000Z"
+    },
+    {
+      "name": "dsh-auto-archive-cleaner",
+      "title": "dafeiyu-dev-coder/dsh-auto-archive-cleaner",
+      "url": "https://awesome-dsh-plugin.com/p/dafeiyu-dev-coder/dsh-auto-archive-cleaner/",
+      "repo": "https://github.com/dafeiyu-dev-coder/dsh-auto-archive-cleaner",
+      "category": "session",
+      "description": "定时删除已归档的 DSH 会话：每 10 分钟检查归档集合，过期后删会话目录、清归档注册表与投影缓存，并收走空分组。支持 dryRun 与 24 小时后悔期，绝不碰活跃或未归档会话。面板 HTTP 路由已接入宿主的 connection 准入校验（connection.requestRejection），宿主没有该服务…",
+      "version": "2.22.1",
+      "publishedAt": "2027-01-01T02:06:19.000Z"
+    },
+    {
+      "name": "dsh-feishu-prompt-library",
+      "title": "bytedd/dsh-feishu-prompt-library",
+      "url": "https://awesome-dsh-plugin.com/p/bytedd/dsh-feishu-prompt-library/",
+      "repo": "https://github.com/bytedd/dsh-feishu-prompt-library",
+      "category": "tools",
+      "description": "本地优先的 DSH 提示词库，支持正文原样复制和飞书/Lark 多维表格同步。",
+      "version": "3.1.4",
+      "publishedAt": "2027-01-01T01:55:13.000Z"
+    },
+    {
+      "name": "dsh-openrouter-providers",
+      "title": "MoRanYue/dsh-openrouter-providers",
+      "url": "https://awesome-dsh-plugin.com/p/MoRanYue/dsh-openrouter-providers/",
+      "repo": "https://github.com/MoRanYue/dsh-openrouter-providers",
+      "category": "model",
+      "description": "配置 OpenRouter 请求使用的提供商列表与量化位数上限，注入 provider.only/order（allow_fallbacks）与 provider.quantizations 路由参数。",
+      "version": "1.8.5",
+      "publishedAt": "2027-01-01T01:51:41.000Z"
+    },
+    {
+      "name": "@hui-xu-ai/dsh-wensu",
+      "title": "hui-xu-ai/wensu#dsh-wensu",
+      "url": "https://awesome-dsh-plugin.com/p/hui-xu-ai/wensu--packages-dsh-wensu/",
+      "repo": "https://github.com/hui-xu-ai/wensu",
+      "category": "tools",
+      "description": "只读的文献检索与全文读取：十个 MCP 工具通过原生消息桥驱动你自己的 Edge/Chrome，检索知网与 Web of Science、导出 RIS/EndNote 文本，并把已打开的论文页存成 MHTML 供离线转 Markdown。不下载 PDF/CAJ，最小间隔 900 毫秒，每日上限 300 次。需要先…",
+      "version": "0.20.7",
+      "publishedAt": "2027-01-01T01:51:41.000Z"
+    },
+    {
+      "name": "dsh-plugin-zotero",
+      "title": "peijiping/dsh-plugin-zotero",
+      "url": "https://awesome-dsh-plugin.com/p/peijiping/dsh-plugin-zotero/",
+      "repo": "https://github.com/peijiping/dsh-plugin-zotero",
+      "category": "tools",
+      "description": "把 Zotero 文献库映射进 DSH：用AI管理操作Zotero，读文献时让AI辅助你。右侧栏按分类与标签浏览，双击即在 DSH 内精读 PDF，划词摘录、标注、笔记或整篇文献一键引用进对话；从综述、方法对比、数据提取到检索整理、导入论文、回挂译文，都可由模型代劳。首次使用需在 Zotero 装集成 MCP…",
+      "version": "2.1.5",
+      "publishedAt": "2027-01-01T01:51:14.000Z"
+    },
+    {
+      "name": "dsh-screenkit",
+      "title": "MarcoHoo/dsh-screenkit",
+      "url": "https://awesome-dsh-plugin.com/p/MarcoHoo/dsh-screenkit/",
+      "repo": "https://github.com/MarcoHoo/dsh-screenkit",
+      "category": "tools",
+      "description": "在 Windows 10/11 x64 上用 DSH 配置的模型划词翻译，标注截图并置顶贴图，或将选区录制为 MP4 视频或 GIF 动图。连续按 Alt+W 可从新到旧逐张找回本地历史截图。",
+      "version": "1.4.1",
+      "publishedAt": "2027-01-01T01:50:45.000Z"
+    },
+    {
+      "name": "dsh-smart-reminder",
+      "title": "a792883583/dsh-smart-reminder",
+      "url": "https://awesome-dsh-plugin.com/p/a792883583/dsh-smart-reminder/",
+      "repo": "https://github.com/a792883583/dsh-smart-reminder",
+      "category": "notify",
+      "description": "智能日程与待办助手：农历节气、macOS/Windows 原生桌面弹窗、企微多平台推送与拖拽改期。",
+      "version": "0.1.36",
+      "publishedAt": "2027-01-01T01:45:03.000Z"
+    },
+    {
+      "name": "dsh-skydive-voice",
+      "title": "mumu1001ai-jpg/dsh-skydive-voice",
+      "url": "https://awesome-dsh-plugin.com/p/mumu1001ai-jpg/dsh-skydive-voice/",
+      "repo": "https://github.com/mumu1001ai-jpg/dsh-skydive-voice",
+      "category": "voice",
+      "description": "Windows 语音控制插件：本地 X-ASR 流式/离线识别，可选本地导入的 Qwen3-ASR / GLM-ASR 模型，支持唤醒词和长记忆、基于 WASAPI 回环与 WebRTC AEC 的媒体声源隔离、当前应用内音乐搜索与播放、OCR 辅助的桌面操作、持续锁定的前台应用上下文与白名单 Windows 动作。",
+      "version": "0.1.4",
+      "publishedAt": "2027-01-01T01:44:26.000Z"
+    },
+    {
+      "name": "dsh-recent-deliverables",
+      "title": "FelixJiashengFu/dsh-recent-deliverables",
+      "url": "https://awesome-dsh-plugin.com/p/FelixJiashengFu/dsh-recent-deliverables/",
+      "repo": "https://github.com/FelixJiashengFu/dsh-recent-deliverables",
+      "category": "ui",
+      "description": "DSH Web 的可拖动最近成品面板，合并已声明交付的文件与工作区最近修改的文件，支持文件名搜索、类型筛选、PDF/HTML/图片/文本内嵌预览，以及用桌面应用打开或在文件管理器中定位。",
+      "version": "1.11.1",
+      "publishedAt": "2027-01-01T01:43:17.000Z"
+    },
+    {
+      "name": "dsh-honeygui-designer",
+      "title": "realmcu/dsh-honeygui-designer",
+      "url": "https://awesome-dsh-plugin.com/p/realmcu/dsh-honeygui-designer/",
+      "repo": "https://github.com/realmcu/dsh-honeygui-designer",
+      "category": "ui",
+      "description": "在 DSH 右侧栏打开 HoneyGUI 浏览器可视化设计器，直接编辑本机 HoneyGUI 界面文件（.hml）：画布拖拽、组件库、属性面板与组件树，拖控件改完自动写回磁盘。插件用 DSH 原生工具（不需要 MCP）打通 AI 闭环：读取面板实时选区改设计 → 校验 HML（结构、引擎支持、资源、点击目标尺寸、出屏与…",
+      "version": "0.1.4",
+      "publishedAt": "2027-01-01T01:42:51.000Z"
+    },
+    {
+      "name": "dsh-sansheng-libu",
+      "title": "jasonbenw/dsh-sansheng-libu",
+      "url": "https://awesome-dsh-plugin.com/p/jasonbenw/dsh-sansheng-libu/",
+      "repo": "https://github.com/jasonbenw/dsh-sansheng-libu",
+      "category": "workflow",
+      "description": "三省六部多智能体工作台，支持朝堂下旨、君臣密奏、六部并行协作、御案看板、Word 多轮修订与长批注核阅、签收定稿和交付打包。注：注册了显式匿名的 HTTP 路由（auth: 'anonymous'），绕过 DSH 路由准入。",
+      "version": "3.2.0",
+      "publishedAt": "2027-01-01T01:42:29.000Z"
+    },
+    {
+      "name": "dsh-live-compact-x",
+      "title": "Raysnows/dsh-live-compact-x",
+      "url": "https://awesome-dsh-plugin.com/p/Raysnows/dsh-live-compact-x/",
+      "repo": "https://github.com/Raysnows/dsh-live-compact-x",
+      "category": "session",
+      "description": "DeepSeek Harness 的上下文压缩：把较早的对话收成一张摘要卡，同时保留最近几轮和已缓存的前缀；可选当前模型或本地摘要。提供上下文与缓存占用视图、单会话和全部会话统计、可检索找回的压缩历史、中英文面板，以及只切换本插件文字的语言开关。",
+      "version": "1.7.7",
+      "publishedAt": "2027-01-01T01:42:04.000Z"
+    },
+    {
+      "name": "dsh-usage-balance-card",
+      "title": "H-ATK/dsh-usage",
+      "url": "https://awesome-dsh-plugin.com/p/H-ATK/dsh-usage/",
+      "repo": "https://github.com/H-ATK/dsh-usage",
       "category": "usage",
-      "description": "侧边栏计费仪表盘：从会话日志聚合真实用量（按模型/按日统计调用、Token、缓存），按最新多厂商官方价格估算人民币费用，订阅套餐（coding/token/agent）通道豁免计费，并带各厂商健康状态圆点。",
-      "version": "1.8.19",
-      "publishedAt": "2026-12-31T01:59:30.000Z"
+      "description": "DSH 使用量与费用统计：按工作区、模型和渠道拆分 Token 与消费，包含逐轮记录、价格表以及 CSV/Excel 导出。",
+      "version": "1.15.10",
+      "publishedAt": "2027-01-01T01:41:16.000Z"
+    },
+    {
+      "name": "dsh-save-button",
+      "title": "hanbernate/dsh-save-button",
+      "url": "https://awesome-dsh-plugin.com/p/hanbernate/dsh-save-button/",
+      "repo": "https://github.com/hanbernate/dsh-save-button",
+      "category": "ui",
+      "description": "在 DSH Web GUI 交付卡片上增加下载按钮，present 交付的文件可直接从浏览器下载。",
+      "version": "0.2.0",
+      "publishedAt": "2027-01-01T01:38:53.000Z"
+    },
+    {
+      "name": "@lornatang/dsh-github",
+      "title": "Lornatang/dsh-plugin#dsh-github",
+      "url": "https://awesome-dsh-plugin.com/p/Lornatang/dsh-plugin--packages-integrations-dsh-github/",
+      "repo": "https://github.com/Lornatang/dsh-plugin",
+      "category": "git",
+      "description": "将 DeepSeek Harness 连接到 GitHub MCP，提供仓库、Issue、Pull Request 和 Actions 工具。",
+      "version": "0.2.2",
+      "publishedAt": "2027-01-01T01:36:35.000Z"
+    },
+    {
+      "name": "dsh-expert",
+      "title": "jiuaiwo/dsh-expert",
+      "url": "https://awesome-dsh-plugin.com/p/jiuaiwo/dsh-expert/",
+      "repo": "https://github.com/jiuaiwo/dsh-expert",
+      "category": "agi",
+      "description": "DeepSeek Harness 的专家名册：22 个分类、636 位专家，中文名与简介全量覆盖；从 @ 菜单或由模型经 list_t_experts / summon_t_expert / summon_t_experts 三个工具召唤为子代理，另可自建专家，并带一个技能开关。",
+      "version": "0.5.42",
+      "publishedAt": "2027-01-01T01:28:50.000Z"
+    },
+    {
+      "name": "dsh-task-discovery",
+      "title": "FuLuTang/dsh-task-discovery",
+      "url": "https://awesome-dsh-plugin.com/p/FuLuTang/dsh-task-discovery/",
+      "repo": "https://github.com/FuLuTang/dsh-task-discovery",
+      "category": "workflow",
+      "description": "在输入框上方展示下一步建议（点击填入提示词）：定时检查脚本与渠道 Agent 巡视你的 DSH 对话，以及通过 DSH 工具、MCP 服务或本机 CLI 可访问的来源，由主对话结合汇报与每日线索回顾整理成提醒与发现。",
+      "version": "0.7.1",
+      "publishedAt": "2027-01-01T01:25:11.000Z"
+    },
+    {
+      "name": "sage-mem",
+      "title": "gezi-wen/sage-mem",
+      "url": "https://awesome-dsh-plugin.com/p/gezi-wen/sage-mem/",
+      "repo": "https://github.com/gezi-wen/sage-mem",
+      "category": "memory",
+      "description": "稳定的工程级自动化记忆系统。被动记忆 + 主动回忆 + 自动做梦：自动选取并注入命中的记忆段落，过时的一节裁去归档。白盒可见可修改 —— 记忆是本机 md 文件，零额外服务；类型化记忆（用户 / 反馈 / 项目 / 参考）+ 自定义 tags，每份最多 20 个。",
+      "version": "3.6.4",
+      "publishedAt": "2027-01-01T01:24:13.000Z"
+    },
+    {
+      "name": "@gooftoken/dsh-rewind",
+      "title": "sparkjokerben/dsh-rewind",
+      "url": "https://awesome-dsh-plugin.com/p/sparkjokerben/dsh-rewind/",
+      "repo": "https://github.com/sparkjokerben/dsh-rewind",
+      "category": "session",
+      "description": "按轮次为 Git 工作树留检查点，提供就地 `/rewind` 选择器，可还原文件、模型可见对话或两者，也能压缩某轮范围并撤销上一次回退。",
+      "version": "1.1.13",
+      "publishedAt": "2027-01-01T01:12:07.000Z"
+    },
+    {
+      "name": "@gooftoken/dsh-update",
+      "title": "sparkjokerben/dsh-update",
+      "url": "https://awesome-dsh-plugin.com/p/sparkjokerben/dsh-update/",
+      "repo": "https://github.com/sparkjokerben/dsh-update",
+      "category": "market",
+      "description": "在插件页增加「全部更新」标签页，升级当前 profile 中已安装的第三方 npm 插件，并在需要时分别确认刷新一次 Web UI 或重启 DSH。",
+      "version": "0.1.4",
+      "publishedAt": "2027-01-01T01:11:51.000Z"
+    },
+    {
+      "name": "@evomap/dsh-evolver",
+      "title": "EvoMap/evolver-agent-plugin#dist",
+      "url": "https://awesome-dsh-plugin.com/p/EvoMap/evolver-agent-plugin--hosts-dsh-dist/",
+      "repo": "https://github.com/EvoMap/evolver-agent-plugin",
+      "category": "memory",
+      "description": "越用越聪明的 harness，告别金鱼记忆。每条 prompt 前，Evolver 从本地经验和 EvoMap 网络召回一条验证过的策略；回合结束后，它凭测试结果、改动是否被保留、你的下一句反馈给策略打分，再回报网络按证据加权。每一次成功都变成下一次的捷径，每一次失败都变成下一次的避坑指南。",
+      "version": "1.0.29",
+      "publishedAt": "2027-01-01T01:11:43.000Z"
+    },
+    {
+      "name": "@gooftoken/dsh-proactive-compact",
+      "title": "sparkjokerben/dsh-proactive-compact",
+      "url": "https://awesome-dsh-plugin.com/p/sparkjokerben/dsh-proactive-compact/",
+      "repo": "https://github.com/sparkjokerben/dsh-proactive-compact",
+      "category": "session",
+      "description": "提供模型可调用的 `summary` 工具：第一次调用预览上下文占用，下一步再次调用才把较早历史压成摘要并继续当前任务，支持可选续跑备注、摘要重点与右侧栏调用记录。",
+      "version": "0.2.21",
+      "publishedAt": "2027-01-01T01:09:38.000Z"
+    },
+    {
+      "name": "@gooftoken/dsh-instructions",
+      "title": "sparkjokerben/dsh-instructions",
+      "url": "https://awesome-dsh-plugin.com/p/sparkjokerben/dsh-instructions/",
+      "repo": "https://github.com/sparkjokerben/dsh-instructions",
+      "category": "ui",
+      "description": "在对话视图增加「指令」页签，列出、预览并编辑当前会话加载的 AGENTS.md、CLAUDE.md 及 *.local.md 文件，在允许范围内创建缺失的 AGENTS.md，并只读查看当前会话已提交的系统提示词。",
+      "version": "0.1.7",
+      "publishedAt": "2027-01-01T01:09:31.000Z"
+    },
+    {
+      "name": "@gooftoken/dsh-gun-mu",
+      "title": "sparkjokerben/dsh-gun-mu",
+      "url": "https://awesome-dsh-plugin.com/p/sparkjokerben/dsh-gun-mu/",
+      "repo": "https://github.com/sparkjokerben/dsh-gun-mu",
+      "category": "identity",
+      "description": "在系统提示词中加入固定的「滚木」用语说明：助手可用「滚木」表达「不存在」「空白」或「无内容」，并按相同含义理解「棍母」「棍木」等同音说法。",
+      "version": "0.1.4",
+      "publishedAt": "2027-01-01T01:09:04.000Z"
+    },
+    {
+      "name": "@gooftoken/dsh-gooftoken-plugin",
+      "title": "sparkjokerben/dsh-gooftoken-plugin",
+      "url": "https://awesome-dsh-plugin.com/p/sparkjokerben/dsh-gooftoken-plugin/",
+      "repo": "https://github.com/sparkjokerben/dsh-gooftoken-plugin",
+      "category": "model",
+      "description": "面向 DeepSeek Harness 的「若智词元」侧栏面板：账号与额度、模型目录与网页搜索配置，以及宿主级远控——经中继把完整 WebUI 直出到微信小程序。",
+      "version": "1.2.15",
+      "publishedAt": "2027-01-01T01:08:23.000Z"
+    },
+    {
+      "name": "@gooftoken/dsh-codex",
+      "title": "sparkjokerben/dsh-codex",
+      "url": "https://awesome-dsh-plugin.com/p/sparkjokerben/dsh-codex/",
+      "repo": "https://github.com/sparkjokerben/dsh-codex",
+      "category": "dev",
+      "description": "为 DeepSeek Harness 增加两个 Codex 风格编程预设，分别通过 PTC JavaScript 编排工具和直接调用 DSH 原生工具。",
+      "version": "0.1.12",
+      "publishedAt": "2027-01-01T01:07:05.000Z"
+    },
+    {
+      "name": "@gooftoken/dsh-gooftoken-ui",
+      "title": "sparkjokerben/dsh-gooftoken-ui",
+      "url": "https://awesome-dsh-plugin.com/p/sparkjokerben/dsh-gooftoken-ui/",
+      "repo": "https://github.com/sparkjokerben/dsh-gooftoken-ui",
+      "category": "ui",
+      "description": "Gooftoken 插件共用的 Web UI 库：通过 ctx.gooftokenUi.history 适配原生会话历史（对话记录、回合导航与压缩卡片），并提供底部提示服务 ctx.gooftokenUi.toast。",
+      "version": "0.1.8",
+      "publishedAt": "2027-01-01T01:07:02.000Z"
+    },
+    {
+      "name": "@gooftoken/dsh-async-ask",
+      "title": "sparkjokerben/dsh-async-ask",
+      "url": "https://awesome-dsh-plugin.com/p/sparkjokerben/dsh-async-ask/",
+      "repo": "https://github.com/sparkjokerben/dsh-async-ask",
+      "category": "workflow",
+      "description": "将根 Agent 的原生 `ask_user_question` 默认改为异步。调用立即返回 `pending`，问题仍可在原生界面回答，只有显式把 `timeout` 设为 `-1` 才同步等待。",
+      "version": "0.1.9",
+      "publishedAt": "2027-01-01T01:05:06.000Z"
     }
   ]
 }
