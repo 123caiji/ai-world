@@ -40,16 +40,16 @@
 | 订阅（RSS 2.0，热度前 40 条） | [`feed.xml`](https://123caiji.github.io/ai-world/feed.xml) |
 
 <!-- RADAR:START -->
-**最近一次采集**：2027/1/2 20:44:08 · 库内 900 条 · 本轮新增 534 条 · 数据源 58/59 正常（另有 2 个待配置凭据）
+**最近一次采集**：2027/1/2 23:29:44 · 库内 900 条 · 本轮新增 543 条 · 数据源 58/59 正常（另有 2 个待配置凭据）
 
 | 热度 | 条目 | 来源 |
 | ---: | --- | --- |
 | 203 | [unslothai/unsloth · 今日 +454 ⭐](https://github.com/unslothai/unsloth) | GitHub 每日趋势 |
 | 196 | [NVIDIA/SkillEvaluator · 今日 +783 ⭐](https://github.com/NVIDIA/SkillEvaluator) | GitHub 每日趋势 |
-| 193 | [deepseek-ai/deepseek-harness 涨 389 星](https://github.com/deepseek-ai/deepseek-harness) | GitHub 涨星榜 |
+| 194 | [deepseek-ai/deepseek-harness 涨 424 星](https://github.com/deepseek-ai/deepseek-harness) | GitHub 涨星榜 |
 | 181 | [Wow: Hello, Robot, it is dark - v4 of the Fast, friendly KDE-first email client Mailove released. And yes, now you can (or don't!) use MCP...](https://fosstodon.org/@dusoft/117892155475864377) | Mastodon（联邦宇宙） |
-| 178 | [monicahq/monica · 今日 +149 ⭐](https://github.com/monicahq/monica) | GitHub 每日趋势 |
 | 178 | [firecrawl/firecrawl · 今日 +1120 ⭐](https://github.com/firecrawl/firecrawl) | GitHub 每日趋势 |
+| 178 | [t8y2/motty · 今日 +644 ⭐](https://github.com/t8y2/motty) | GitHub 每日趋势 |
 <!-- RADAR:END -->
 
 ## 一条情报长什么样
